@@ -240,6 +240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582418080837": {
+      "uid": "bl4582418080837",
+      "name": "JACKALL TIMON PaniCra SR",
+      "price": 891,
+      "link": "https://www.backlash.co.jp/e/item/4582418080837/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571169083877": {
       "uid": "bl4571169083877",
       "name": "Rodio Craft Chacha",
@@ -2453,14 +2461,6 @@
       "name": "JACKALL TIMON Panicura DR [1]",
       "price": 891,
       "link": "https://www.backlash.co.jp/e/item/4560212121512/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418080837": {
-      "uid": "bl4582418080837",
-      "name": "JACKALL TIMON PaniCra SR",
-      "price": 891,
-      "link": "https://www.backlash.co.jp/e/item/4582418080837/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-29T12:11:25+03:00"
+  "last_check": "2026-11-29T12:16:56+03:00"
 }
