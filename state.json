@@ -18883,7 +18883,7 @@
     "bl4589789549819": {
       "uid": "bl4589789549819",
       "name": "rob lure　BABEL　ZERO",
-      "price": 450,
+      "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4589789549819/",
       "shop": "BackLash",
       "stock": true
@@ -28800,6 +28800,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4548393303149": {
+      "uid": "bl4548393303149",
+      "name": "Disprout Laura light1.0L-2 Silver Matte",
+      "price": 400,
+      "link": "https://www.backlash.co.jp/e/item/4548393303149/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393303156": {
       "uid": "bl4548393303156",
       "name": "Disprout Lola light1.0L-3 Pink Purple",
@@ -30761,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-11-29T10:36:19+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Disprout Laura light1.0L-2 Silver Matte\n  ¥400\n  https://www.backlash.co.jp/e/item/4548393303149/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-11-29T10:41:47+03:00"
 }
