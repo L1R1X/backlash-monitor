@@ -18872,6 +18872,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4548393385510": {
+      "uid": "bl4548393385510",
+      "name": "【BackLash Special Order】Daysprout Eagle Player 50 Slim GJ【Meister Color】",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4548393385510/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580363858228": {
       "uid": "bl4580363858228",
       "name": "DLIVE x GATE Medium Crappie GS2",
@@ -20501,14 +20509,6 @@
       "name": "[BACKLASH Original Color] Mukai Fishing Tremo Smash! 25 HF WG HIBISEED (Color supervised by Master Hibiki Ikeda)",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4513907455638/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4548393385510": {
-      "uid": "bl4548393385510",
-      "name": "【BackLash Special Order】Daysprout Eagle Player 50 Slim GJ【Meister Color】",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4548393385510/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-29T04:46:29+03:00"
+  "last_check": "2026-11-29T04:51:49+03:00"
 }
