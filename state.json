@@ -240,6 +240,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571385594324": {
+      "uid": "bl4571385594324",
+      "name": "Rodio Craft NOA",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571385594324/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571385594577": {
+      "uid": "bl4571385594577",
+      "name": "Rodio Craft NOA",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571385594577/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151242156": {
+      "uid": "bl4573151242156",
+      "name": "Rodio Craft NOA",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151242156/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570150695860": {
       "uid": "bl4570150695860",
       "name": "Anglers System Dohna Heros Color",
@@ -6936,14 +6960,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571385594577": {
-      "uid": "bl4571385594577",
-      "name": "Rodio Craft NOA",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385594577/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl5580109258243": {
       "uid": "bl5580109258243",
       "name": "Shonan Zero R134　1.3g【1】",
@@ -7581,14 +7597,6 @@
       "name": "Rodio Craft NOA Jr",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571385599510/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151242156": {
-      "uid": "bl4573151242156",
-      "name": "Rodio Craft NOA",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151242156/",
       "shop": "BackLash",
       "stock": true
     },
@@ -9013,14 +9021,6 @@
       "name": "Rodio Craft NOA Jr",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571169081873/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385594324": {
-      "uid": "bl4571385594324",
-      "name": "Rodio Craft NOA",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385594324/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-29T06:11:32+03:00"
+  "last_check": "2026-11-29T06:16:40+03:00"
 }
