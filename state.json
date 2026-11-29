@@ -240,6 +240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4544565232019": {
+      "uid": "bl4544565232019",
+      "name": "deps BUZZJET TROUT MODEL",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4544565232019/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582418080837": {
       "uid": "bl4582418080837",
       "name": "JACKALL TIMON PaniCra SR",
@@ -3677,14 +3685,6 @@
       "name": "ValkeIN RIOLA",
       "price": 1100,
       "link": "https://www.backlash.co.jp/e/item/4582671297751/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4544565232019": {
-      "uid": "bl4544565232019",
-      "name": "deps BUZZJET TROUT MODEL",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4544565232019/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-29T12:36:15+03:00"
+  "last_check": "2026-11-29T12:41:36+03:00"
 }
