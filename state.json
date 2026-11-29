@@ -240,6 +240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571169083877": {
+      "uid": "bl4571169083877",
+      "name": "Rodio Craft Chacha",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571169083877/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4560295826137": {
       "uid": "bl4560295826137",
       "name": "rob lure　BABEL GT",
@@ -9509,14 +9517,6 @@
       "name": "Rodio Craft Nyan Pup Rattle",
       "price": 1650,
       "link": "https://www.backlash.co.jp/e/item/4573151267906/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571169083877": {
-      "uid": "bl4571169083877",
-      "name": "Rodio Craft Chacha",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571169083877/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-29T10:41:47+03:00"
+  "last_check": "2026-11-29T10:46:42+03:00"
 }
