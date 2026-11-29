@@ -18872,6 +18872,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782653170": {
+      "uid": "bl4582782653170",
+      "name": "[BACKLASH Original Color] Deep Paradox Gravity Meister Color",
+      "price": 630,
+      "link": "https://www.backlash.co.jp/e/item/4582782653170/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782654948": {
+      "uid": "bl4582782654948",
+      "name": "[BACKLASH Original Color] Deep Paradox, Kid Daddy, Meister Color",
+      "price": 630,
+      "link": "https://www.backlash.co.jp/e/item/4582782654948/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393385510": {
       "uid": "bl4548393385510",
       "name": "【BackLash Special Order】Daysprout Eagle Player 50 Slim GJ【Meister Color】",
@@ -20533,22 +20549,6 @@
       "name": "Jackson Athlete Ayu 90mm Floating",
       "price": 1320,
       "link": "https://www.backlash.co.jp/e/item/4511729701179/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782654948": {
-      "uid": "bl4582782654948",
-      "name": "[BACKLASH Original Color] Deep Paradox, Kid Daddy, Meister Color",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4582782654948/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782653170": {
-      "uid": "bl4582782653170",
-      "name": "[BACKLASH Original Color] Deep Paradox Gravity Meister Color",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4582782653170/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-29T05:51:21+03:00"
+  "last_check": "2026-11-29T05:56:34+03:00"
 }
