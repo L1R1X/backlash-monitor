@@ -240,6 +240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671353518": {
+      "uid": "bl4582671353518",
+      "name": "[BackLash Exclusive Color] ValkeIN Hi-Burst / Shaila / Astral - Meister Color (BackLash Special Edition)",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4582671353518/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4544565232019": {
       "uid": "bl4544565232019",
       "name": "deps BUZZJET TROUT MODEL",
@@ -5789,14 +5797,6 @@
       "name": "Rodio Craft Ussa XS Non Rattle 【2】",
       "price": 1700,
       "link": "https://www.backlash.co.jp/e/item/4573151271170/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671353518": {
-      "uid": "bl4582671353518",
-      "name": "[BackLash Exclusive Color] ValkeIN Hi-Burst / Shaila / Astral - Meister Color (BackLash Special Edition)",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4582671353518/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-30T09:11:28+03:00"
+  "last_check": "2026-11-30T09:16:32+03:00"
 }
