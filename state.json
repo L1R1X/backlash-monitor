@@ -9848,14 +9848,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570027039018": {
-      "uid": "bl4570027039018",
-      "name": "ValkeIN　ICE FAKE",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4570027039018/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571385597707": {
       "uid": "bl4571385597707",
       "name": "Rodio Craft Shadow Attacker",
@@ -19232,6 +19224,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589934376529": {
+      "uid": "bl4589934376529",
+      "name": "ValkeIN Ice Fake 1.6g Limited Color",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4589934376529/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562299491809": {
+      "uid": "bl4562299491809",
+      "name": "ValkeIN Ice Fake 1.6g Limited Color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4562299491809/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562299491878": {
       "uid": "bl4562299491878",
       "name": "ValkeIN Ice Fake 1.1g Limited Color",
@@ -19245,6 +19253,14 @@
       "name": "ValkeIN Ice Fake 1.1g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4562299495487/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562299491588": {
+      "uid": "bl4562299491588",
+      "name": "ValkeIN Ice Fake 1.6g [2]",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4562299491588/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21061,6 +21077,14 @@
       "name": "【BackLash Special Order】Disprout Pico Eagle Player F G2【Meister Color】",
       "price": 1545,
       "link": "https://www.backlash.co.jp/e/item/4548393385619/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570027039018": {
+      "uid": "bl4570027039018",
+      "name": "ValkeIN　ICE FAKE",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4570027039018/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30745,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-11-30T13:51:32+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• ValkeIN Ice Fake 1.6g Limited Color\n  ¥477\n  https://www.backlash.co.jp/e/item/4589934376529/\n\n• ValkeIN Ice Fake 1.6g Limited Color\n  ¥450\n  https://www.backlash.co.jp/e/item/4562299491809/\n\n• ValkeIN Ice Fake 1.6g [2]\n  ¥450\n  https://www.backlash.co.jp/e/item/4562299491588/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-11-30T13:56:33+03:00"
 }
