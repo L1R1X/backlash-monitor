@@ -12416,14 +12416,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4969363476418": {
-      "uid": "bl4969363476418",
-      "name": "SHIMANO　CARDIFF　SOKOTORO　30S",
-      "price": 961,
-      "link": "https://www.backlash.co.jp/e/item/4969363476418/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589454441516": {
       "uid": "bl4589454441516",
       "name": "[10 colors available] KHOR Flare 0.7g",
@@ -22304,6 +22296,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4969363476418": {
+      "uid": "bl4969363476418",
+      "name": "SHIMANO　CARDIFF　SOKOTORO　30S",
+      "price": 961,
+      "link": "https://www.backlash.co.jp/e/item/4969363476418/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628188132": {
       "uid": "bl4537628188132",
       "name": "Forest 14NEW Mu 5g 03",
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-30T14:56:29+03:00"
+  "last_check": "2026-11-30T15:02:10+03:00"
 }
