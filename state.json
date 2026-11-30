@@ -7968,14 +7968,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918061869": {
-      "uid": "bl4525918061869",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447303854": {
       "uid": "bl4514447303854",
       "name": "Lucky Craft Wah 65 Long Max Slow Sinking",
@@ -30770,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-30T04:21:47+03:00"
+  "last_check": "2026-11-30T04:26:28+03:00"
 }
