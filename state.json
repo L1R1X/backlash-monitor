@@ -2936,14 +2936,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807327694": {
-      "uid": "bl4525807327694",
-      "name": "Jackall Timon MICRO PANICRA MR-SS",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807327694/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671349764": {
       "uid": "bl4582671349764",
       "name": "VALKEIN Snazer Floating",
@@ -30770,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-30T05:51:38+03:00"
+  "last_check": "2026-11-30T05:56:17+03:00"
 }
