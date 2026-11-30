@@ -20720,6 +20720,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918061869": {
+      "uid": "bl4525918061869",
+      "name": "DUO SPEARHEAD RYUKI [1]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511729701247": {
       "uid": "bl4511729701247",
       "name": "Jackson Athlete Ayu 90mm Sinking",
@@ -30761,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-11-30T04:26:28+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• DUO SPEARHEAD RYUKI [1]\n  ¥1,125\n  https://www.backlash.co.jp/e/item/4525918061869/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-11-30T04:31:48+03:00"
 }
