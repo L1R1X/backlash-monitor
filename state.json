@@ -8032,6 +8032,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511729701247": {
+      "uid": "bl4511729701247",
+      "name": "Jackson Athlete Ayu 90mm Sinking",
+      "price": 1320,
+      "link": "https://www.backlash.co.jp/e/item/4511729701247/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570164767973": {
       "uid": "bl4570164767973",
       "name": "Rad Shivalry Rocca 1.05g / 1.3g – 2026 Limited Colors",
@@ -11584,14 +11592,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4949146032642": {
-      "uid": "bl4949146032642",
-      "name": "VAN FOOK RAbbit Leech",
-      "price": 405,
-      "link": "https://www.backlash.co.jp/e/item/4949146032642/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4949146026719": {
       "uid": "bl4949146026719",
       "name": "Van Fook LC-12BL Reach 1.2 Chart White",
@@ -12517,14 +12517,6 @@
       "name": "Forest Mew Native Series 4.2g Thick Plate 3",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4537628462034/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628462041": {
-      "uid": "bl4537628462041",
-      "name": "Forest Mu Native Series 4.2g Thick Plate 4",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628462041/",
       "shop": "BackLash",
       "stock": true
     },
@@ -20725,14 +20717,6 @@
       "name": "DUO SPEARHEAD RYUKI [1]",
       "price": 1125,
       "link": "https://www.backlash.co.jp/e/item/4525918061869/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511729701247": {
-      "uid": "bl4511729701247",
-      "name": "Jackson Athlete Ayu 90mm Sinking",
-      "price": 1320,
-      "link": "https://www.backlash.co.jp/e/item/4511729701247/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30754,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-11-30T06:11:43+03:00"
+  "last_check": "2026-11-30T06:16:49+03:00"
 }
