@@ -21920,6 +21920,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4949146032642": {
+      "uid": "bl4949146032642",
+      "name": "VAN FOOK RAbbit Leech",
+      "price": 405,
+      "link": "https://www.backlash.co.jp/e/item/4949146032642/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4949146026627": {
       "uid": "bl4949146026627",
       "name": "Van Fook LC-08BL Reach 0.8 Olive Black",
@@ -22317,6 +22325,14 @@
       "name": "Forest 14NEW Mu 5g 03",
       "price": 648,
       "link": "https://www.backlash.co.jp/e/item/4537628188132/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628462041": {
+      "uid": "bl4537628462041",
+      "name": "Forest Mu Native Series 4.2g Thick Plate 4",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628462041/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30753,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-11-30T06:21:41+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• VAN FOOK RAbbit Leech\n  ¥405\n  https://www.backlash.co.jp/e/item/4949146032642/\n\n• Forest Mu Native Series 4.2g Thick Plate 4\n  ¥540\n  https://www.backlash.co.jp/e/item/4537628462041/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-11-30T06:26:19+03:00"
 }
