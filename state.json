@@ -12424,6 +12424,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628188132": {
+      "uid": "bl4537628188132",
+      "name": "Forest 14NEW Mu 5g 03",
+      "price": 648,
+      "link": "https://www.backlash.co.jp/e/item/4537628188132/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628188156": {
       "uid": "bl4537628188156",
       "name": "FOREST 14NEW Mu 5g 05",
@@ -12456,14 +12464,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628462010": {
-      "uid": "bl4537628462010",
-      "name": "Forest Mew Native Series 4.2g Thick Plate 1",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628462010/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628462027": {
       "uid": "bl4537628462027",
       "name": "Forest Mew Native Series 4.2g Thick Plate 2",
@@ -12485,6 +12485,22 @@
       "name": "Forest Mew Native Series 4.2g Thick Plate 5",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4537628462058/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628462096": {
+      "uid": "bl4537628462096",
+      "name": "Forest Mu Native Series 4.2g Thick Plate 9",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628462096/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628462102": {
+      "uid": "bl4537628462102",
+      "name": "Forest Mew Native Series 4.2g Thick Plate 10",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628462102/",
       "shop": "BackLash",
       "stock": true
     },
@@ -12549,6 +12565,14 @@
       "name": "Forest Myu Native Abalone 4.2g Thick Plate 9",
       "price": 720,
       "link": "https://www.backlash.co.jp/e/item/4537628462195/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628462201": {
+      "uid": "bl4537628462201",
+      "name": "Forest Mew Native Abalone 4.2g Slab 10",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4537628462201/",
       "shop": "BackLash",
       "stock": true
     },
@@ -12784,6 +12808,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628147467": {
+      "uid": "bl4537628147467",
+      "name": "Forest Native Muw Abalone 3.5g 6",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4537628147467/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628147627": {
       "uid": "bl4537628147627",
       "name": "Forest Mew Native Series 3.5g 12",
@@ -12848,6 +12880,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628146675": {
+      "uid": "bl4537628146675",
+      "name": "Forest Pal 2.5g 7 Flash Blue",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146675/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628146682": {
       "uid": "bl4537628146682",
       "name": "Forest Pal 2.5g 8 Flash Green",
@@ -12880,11 +12920,51 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628146736": {
+      "uid": "bl4537628146736",
+      "name": "Forest Pal 2.5g 13 Light Pink",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146736/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146750": {
+      "uid": "bl4537628146750",
+      "name": "Forest Pal 2.5g 15 Strike Blue",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146750/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146767": {
+      "uid": "bl4537628146767",
+      "name": "Forest Pal 2.5g 16 Pastel Green",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146767/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628146781": {
       "uid": "bl4537628146781",
       "name": "Forest Pal 2.5g 18 Shiny Olive",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628146781/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146798": {
+      "uid": "bl4537628146798",
+      "name": "Forest Pal 2.5g 19 Marron",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146798/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146804": {
+      "uid": "bl4537628146804",
+      "name": "Forest Pal 2.5g 20 Light Pellets",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146804/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18464,14 +18544,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589948263945": {
-      "uid": "bl4589948263945",
-      "name": "HALSYON SYSTEM　 getchu　66MD",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4589948263945/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4905789042950": {
       "uid": "bl4905789042950",
       "name": "NORIES　WEEPER",
@@ -22296,11 +22368,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628188132": {
-      "uid": "bl4537628188132",
-      "name": "Forest 14NEW Mu 5g 03",
-      "price": 648,
-      "link": "https://www.backlash.co.jp/e/item/4537628188132/",
+    "bl4537628462010": {
+      "uid": "bl4537628462010",
+      "name": "Forest Mew Native Series 4.2g Thick Plate 1",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628462010/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22312,35 +22384,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628462096": {
-      "uid": "bl4537628462096",
-      "name": "Forest Mu Native Series 4.2g Thick Plate 9",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628462096/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628462102": {
-      "uid": "bl4537628462102",
-      "name": "Forest Mew Native Series 4.2g Thick Plate 10",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628462102/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628462171": {
       "uid": "bl4537628462171",
       "name": "Forest Myu native abalone 4.2g plate 7",
       "price": 720,
       "link": "https://www.backlash.co.jp/e/item/4537628462171/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628462201": {
-      "uid": "bl4537628462201",
-      "name": "Forest Mew Native Abalone 4.2g Slab 10",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4537628462201/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22544,14 +22592,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628147467": {
-      "uid": "bl4537628147467",
-      "name": "Forest Native Muw Abalone 3.5g 6",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4537628147467/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628134238": {
       "uid": "bl4537628134238",
       "name": "Forest Native Series Reallize 6.1g #3 Kurogane Orange Berry",
@@ -22680,14 +22720,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628146675": {
-      "uid": "bl4537628146675",
-      "name": "Forest Pal 2.5g 7 Flash Blue",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146675/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628146705": {
       "uid": "bl4537628146705",
       "name": "Forest Pal 2.5g 10 Fluorescent Green",
@@ -22704,51 +22736,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628146736": {
-      "uid": "bl4537628146736",
-      "name": "Forest Pal 2.5g 13 Light Pink",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146736/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628146743": {
       "uid": "bl4537628146743",
       "name": "Forest Pal 2.5g 14 Choco Pie",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628146743/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146750": {
-      "uid": "bl4537628146750",
-      "name": "Forest Pal 2.5g 15 Strike Blue",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146750/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146767": {
-      "uid": "bl4537628146767",
-      "name": "Forest Pal 2.5g 16 Pastel Green",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146767/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146798": {
-      "uid": "bl4537628146798",
-      "name": "Forest Pal 2.5g 19 Marron",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146798/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146804": {
-      "uid": "bl4537628146804",
-      "name": "Forest Pal 2.5g 20 Light Pellets",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146804/",
       "shop": "BackLash",
       "stock": true
     },
@@ -29912,6 +29904,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589948263945": {
+      "uid": "bl4589948263945",
+      "name": "HALSYON SYSTEM　 getchu　66MD",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4589948263945/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582214583952": {
       "uid": "bl4582214583952",
       "name": "ITO.CRAFT BOWIE  42S Balsa minnow",
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T05:26:28+03:00"
+  "last_check": "2026-12-01T05:32:12+03:00"
 }
