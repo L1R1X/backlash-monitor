@@ -30088,14 +30088,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4560243868011": {
-      "uid": "bl4560243868011",
-      "name": "AIMS SPLASH HEAD 140F",
-      "price": 2070,
-      "link": "https://www.backlash.co.jp/e/item/4560243868011/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447296644": {
       "uid": "bl4514447296644",
       "name": "Lucky Craft x Arcas　 Deep crappie",
@@ -30770,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T06:41:54+03:00"
+  "last_check": "2026-12-01T06:47:09+03:00"
 }
