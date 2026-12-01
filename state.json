@@ -24960,38 +24960,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573435066058": {
-      "uid": "bl4573435066058",
-      "name": "Palms Spin Walk QR SPW-QR-4.7",
-      "price": 710,
-      "link": "https://www.backlash.co.jp/e/item/4573435066058/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562199819383": {
-      "uid": "bl4562199819383",
-      "name": "Palms Spin Walk Clevis SPW-CV-3",
-      "price": 710,
-      "link": "https://www.backlash.co.jp/e/item/4562199819383/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573435066157": {
-      "uid": "bl4573435066157",
-      "name": "Palms Spin Walk QR SPW-QR-6.5",
-      "price": 752,
-      "link": "https://www.backlash.co.jp/e/item/4573435066157/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562199807274": {
-      "uid": "bl4562199807274",
-      "name": "Palms Stroud SR-55F",
-      "price": 1183,
-      "link": "https://www.backlash.co.jp/e/item/4562199807274/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4562199811905": {
       "uid": "bl4562199811905",
       "name": "Palms Subream SU-40F",
@@ -28832,14 +28800,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4548393303156": {
-      "uid": "bl4548393303156",
-      "name": "Disprout Lola light1.0L-3 Pink Purple",
-      "price": 400,
-      "link": "https://www.backlash.co.jp/e/item/4548393303156/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393303170": {
       "uid": "bl4548393303170",
       "name": "Disprout Laura light1.0L-5 night chart",
@@ -30770,5 +30730,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T10:46:44+03:00"
+  "last_check": "2026-12-01T10:51:40+03:00"
 }
