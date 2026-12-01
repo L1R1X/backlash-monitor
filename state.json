@@ -1064,22 +1064,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573632511184": {
-      "uid": "bl4573632511184",
-      "name": "[BACKLASH Original Color] Rodio Craft Ussa S & Ussa XS Meister Color",
-      "price": 1700,
-      "link": "https://www.backlash.co.jp/e/item/4573632511184/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632511108": {
-      "uid": "bl4573632511108",
-      "name": "[BackLash Original Color] Rodeo Craft Mocha & Fat Mocha Jr. Meister Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573632511108/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632515472": {
       "uid": "bl4573632515472",
       "name": "[BackLash Original Color] Rodio Craft Mocha Fat Mocha Jr. MKW Color BackLash Original Color",
@@ -1112,35 +1096,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151277363": {
-      "uid": "bl4573151277363",
-      "name": "【BACKLASH Original Color】 Lucky Craft x Rodio Craft Deep Crappie LC MAX-F Meister Color, Backlash Custom Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573151277363/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151277356": {
       "uid": "bl4573151277356",
       "name": "[BACKLASH Original Color] Lucky Craft x Rodeo Craft Wow 37HF Backlash Custom Color",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4573151277356/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4514447319916": {
-      "uid": "bl4514447319916",
-      "name": "[BackLash Original Color] Lucky Craft Wow 33SDS Fuwa Meister Color - BackLash Special Order",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4514447319916/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4514447315925": {
-      "uid": "bl4514447315925",
-      "name": "[BACKLASH Original Color] Lucky Craft WAH 33F Meister Color （Backlash Custom Color）",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4514447315925/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5325,14 +5285,6 @@
       "name": "HALCYON Lapse 73S Native",
       "price": 1360,
       "link": "https://www.backlash.co.jp/e/item/4589948262504/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782654801": {
-      "uid": "bl4582782654801",
-      "name": "[BackLash Original Color] Deep Paradox Kid Meister Color",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4582782654801/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19568,22 +19520,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582782653170": {
-      "uid": "bl4582782653170",
-      "name": "[BACKLASH Original Color] Deep Paradox Gravity Meister Color",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4582782653170/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782654948": {
-      "uid": "bl4582782654948",
-      "name": "[BACKLASH Original Color] Deep Paradox, Kid Daddy, Meister Color",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4582782654948/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393385510": {
       "uid": "bl4548393385510",
       "name": "【BackLash Special Order】Daysprout Eagle Player 50 Slim GJ【Meister Color】",
@@ -19605,14 +19541,6 @@
       "name": "[BackLash Original Colors] Lucky Craft × Rodio Craft: WAH 37HF & WAH 37F2 Meister Colors Blue Dragon",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4573632513690/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4544447317837": {
-      "uid": "bl4544447317837",
-      "name": "[BackLash Original Color] Lucky Craft Wow 33S Fuwa Meister Color - BackLash Special Order",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4544447317837/",
       "shop": "BackLash",
       "stock": true
     },
@@ -24960,6 +24888,38 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573435066058": {
+      "uid": "bl4573435066058",
+      "name": "Palms Spin Walk QR SPW-QR-4.7",
+      "price": 710,
+      "link": "https://www.backlash.co.jp/e/item/4573435066058/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562199819383": {
+      "uid": "bl4562199819383",
+      "name": "Palms Spin Walk Clevis SPW-CV-3",
+      "price": 710,
+      "link": "https://www.backlash.co.jp/e/item/4562199819383/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573435066157": {
+      "uid": "bl4573435066157",
+      "name": "Palms Spin Walk QR SPW-QR-6.5",
+      "price": 752,
+      "link": "https://www.backlash.co.jp/e/item/4573435066157/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562199807274": {
+      "uid": "bl4562199807274",
+      "name": "Palms Stroud SR-55F",
+      "price": 1183,
+      "link": "https://www.backlash.co.jp/e/item/4562199807274/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562199811905": {
       "uid": "bl4562199811905",
       "name": "Palms Subream SU-40F",
@@ -28800,6 +28760,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4548393303156": {
+      "uid": "bl4548393303156",
+      "name": "Disprout Lola light1.0L-3 Pink Purple",
+      "price": 400,
+      "link": "https://www.backlash.co.jp/e/item/4548393303156/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393303170": {
       "uid": "bl4548393303170",
       "name": "Disprout Laura light1.0L-5 night chart",
@@ -30729,6 +30697,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-01T11:06:32+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (5)</b>\n\n• Palms Spin Walk QR SPW-QR-4.7\n  ¥710\n  https://www.backlash.co.jp/e/item/4573435066058/\n\n• Palms Spin Walk Clevis SPW-CV-3\n  ¥710\n  https://www.backlash.co.jp/e/item/4562199819383/\n\n• Palms Spin Walk QR SPW-QR-6.5\n  ¥752\n  https://www.backlash.co.jp/e/item/4573435066157/\n\n• Palms Stroud SR-55F\n  ¥1,183\n  https://www.backlash.co.jp/e/item/4562199807274/\n\n• Disprout Lola light1.0L-3 Pink Purple\n  ¥400\n  https://www.backlash.co.jp/e/item/4548393303156/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-01T11:11:42+03:00"
 }
