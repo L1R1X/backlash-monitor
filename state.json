@@ -8528,14 +8528,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589873977818": {
-      "uid": "bl4589873977818",
-      "name": "ValkeIN Circle BC 1.5g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4589873977818/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571385604078": {
       "uid": "bl4571385604078",
       "name": "Rodio Craft MOCA DR 2Hook  DR-SS",
@@ -20880,6 +20872,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589873977818": {
+      "uid": "bl4589873977818",
+      "name": "ValkeIN Circle BC 1.5g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4589873977818/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589873977986": {
       "uid": "bl4589873977986",
       "name": "ValkeIN Circle BC 1.5g",
@@ -30650,5 +30650,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T15:56:21+03:00"
+  "last_check": "2026-12-01T16:02:05+03:00"
 }
