@@ -240,6 +240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573399369240": {
+      "uid": "bl4573399369240",
+      "name": "sauribu　Shaath　2.3g",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573399369240/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671353518": {
       "uid": "bl4582671353518",
       "name": "[BackLash Exclusive Color] ValkeIN Hi-Burst / Shaila / Astral - Meister Color (BackLash Special Edition)",
@@ -8669,14 +8677,6 @@
       "name": "sauribu　Shaath　1.9g",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573399369189/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573399369240": {
-      "uid": "bl4573399369240",
-      "name": "sauribu　Shaath　2.3g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573399369240/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30770,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T07:41:33+03:00"
+  "last_check": "2026-12-01T07:46:41+03:00"
 }
