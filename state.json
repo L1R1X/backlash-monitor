@@ -19520,14 +19520,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4548393385510": {
-      "uid": "bl4548393385510",
-      "name": "【BackLash Special Order】Daysprout Eagle Player 50 Slim GJ【Meister Color】",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4548393385510/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580363858228": {
       "uid": "bl4580363858228",
       "name": "DLIVE x GATE Medium Crappie GS2",
@@ -20320,14 +20312,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447315574": {
-      "uid": "bl4514447315574",
-      "name": "[BACKLASH Original Color] Lucky Craft Wow 40SF Bell Plus Meister Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4514447315574/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573435086346": {
       "uid": "bl4573435086346",
       "name": "PALMS　FleshBack　80SP",
@@ -20429,14 +20413,6 @@
       "name": "ValkeIN HYDRAM nano S",
       "price": 1710,
       "link": "https://www.backlash.co.jp/e/item/4589873968519/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570150715483": {
-      "uid": "bl4570150715483",
-      "name": "[BackLash Original Colors] Anglers System Dohna Meister Color",
-      "price": 627,
-      "link": "https://www.backlash.co.jp/e/item/4570150715483/",
       "shop": "BackLash",
       "stock": true
     },
@@ -20789,14 +20765,6 @@
       "name": "1089 Kobo x Office Eucalyptus Sakasa Nyoro 60 FS   Eucalyptus Color",
       "price": 1650,
       "link": "https://www.backlash.co.jp/e/item/4570089786547/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4514447319336": {
-      "uid": "bl4514447319336",
-      "name": "[BackLash Original Color] Gate Deep Crappie GS2 Meister Color BackLash Special Order",
-      "price": 1760,
-      "link": "https://www.backlash.co.jp/e/item/4514447319336/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21221,14 +21189,6 @@
       "name": "khor khor 1.6g 1091 Color",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4589454445361/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4548393385619": {
-      "uid": "bl4548393385619",
-      "name": "【BackLash Special Order】Disprout Pico Eagle Player F G2【Meister Color】",
-      "price": 1545,
-      "link": "https://www.backlash.co.jp/e/item/4548393385619/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22317,14 +22277,6 @@
       "name": "Naburaya Exceed Dream Collaboration Color",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4573648243543/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513907455639": {
-      "uid": "bl4513907455639",
-      "name": "[BACKLASH Original Color] 　Tremo Quick25SR HF WG (Color supervised by Master Hibiki Ikeda)",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4513907455639/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30698,5 +30650,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T11:26:29+03:00"
+  "last_check": "2026-12-01T11:31:44+03:00"
 }
