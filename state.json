@@ -4784,6 +4784,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571393652290": {
+      "uid": "bl4571393652290",
+      "name": "Zact Craft x Tsuri Gen Senyoru Tornado",
+      "price": 585,
+      "link": "https://www.backlash.co.jp/e/item/4571393652290/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671349412": {
       "uid": "bl4582671349412",
       "name": "ValkeIN　 Black Blast 1.8g Taniyama Color",
@@ -5416,6 +5424,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474291178": {
+      "uid": "bl4511474291178",
+      "name": "SMITH D-INCITE 64",
+      "price": 1890,
+      "link": "https://www.backlash.co.jp/e/item/4511474291178/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474326665": {
+      "uid": "bl4511474326665",
+      "name": "Smith AR Spinner  Trout Model 3.5g",
+      "price": 792,
+      "link": "https://www.backlash.co.jp/e/item/4511474326665/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474263069": {
       "uid": "bl4511474263069",
       "name": "SMITH D-COMPACT 38",
@@ -5480,6 +5504,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474198941": {
+      "uid": "bl4511474198941",
+      "name": "SMITH D-DIRECT 55  [2]",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4511474198941/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474210452": {
       "uid": "bl4511474210452",
       "name": "SMITH D-COMPACT",
@@ -5533,6 +5565,14 @@
       "name": "SMITH D-CONTACT 85  [2]",
       "price": 2070,
       "link": "https://www.backlash.co.jp/e/item/4511474172453/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474191041": {
+      "uid": "bl4511474191041",
+      "name": "Smith AR Spinner  Trout Model 4.5g",
+      "price": 828,
+      "link": "https://www.backlash.co.jp/e/item/4511474191041/",
       "shop": "BackLash",
       "stock": true
     },
@@ -13696,6 +13736,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474291291": {
+      "uid": "bl4511474291291",
+      "name": "Smith F Select 64   (Trout Minnow)",
+      "price": 1665,
+      "link": "https://www.backlash.co.jp/e/item/4511474291291/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474291284": {
       "uid": "bl4511474291284",
       "name": "Smith F Select 51   (Trout Minnow)",
@@ -19024,6 +19072,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4560243868011": {
+      "uid": "bl4560243868011",
+      "name": "AIMS SPLASH HEAD 140F",
+      "price": 2070,
+      "link": "https://www.backlash.co.jp/e/item/4560243868011/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4550133431746": {
       "uid": "bl4550133431746",
       "name": "Daiwa Presso Mega Poppin Bug",
@@ -19920,14 +19976,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571393652290": {
-      "uid": "bl4571393652290",
-      "name": "Zact Craft x Tsuri Gen Senyoru Tornado",
-      "price": 585,
-      "link": "https://www.backlash.co.jp/e/item/4571393652290/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918111687": {
       "uid": "bl4525918111687",
       "name": "DUO　SPEARHEAD RYUKI　110S",
@@ -20096,14 +20144,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4511474291178": {
-      "uid": "bl4511474291178",
-      "name": "SMITH D-INCITE 64",
-      "price": 1890,
-      "link": "https://www.backlash.co.jp/e/item/4511474291178/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474308708": {
       "uid": "bl4511474308708",
       "name": "Smith AR Spinner  Trout Model Trick Color 4.5g",
@@ -20128,14 +20168,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4511474326665": {
-      "uid": "bl4511474326665",
-      "name": "Smith AR Spinner  Trout Model 3.5g",
-      "price": 792,
-      "link": "https://www.backlash.co.jp/e/item/4511474326665/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474326689": {
       "uid": "bl4511474326689",
       "name": "Smith AR Spinner  Trout Model 4.5g",
@@ -20152,14 +20184,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4511474198941": {
-      "uid": "bl4511474198941",
-      "name": "SMITH D-DIRECT 55  [2]",
-      "price": 1800,
-      "link": "https://www.backlash.co.jp/e/item/4511474198941/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474160573": {
       "uid": "bl4511474160573",
       "name": "SMITH NIAKIS 3g  [2]",
@@ -20173,14 +20197,6 @@
       "name": "Smith AR Spinner  Trout Model Trick Color 2.1g",
       "price": 810,
       "link": "https://www.backlash.co.jp/e/item/4511474209982/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474191041": {
-      "uid": "bl4511474191041",
-      "name": "Smith AR Spinner  Trout Model 4.5g",
-      "price": 828,
-      "link": "https://www.backlash.co.jp/e/item/4511474191041/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23197,14 +23213,6 @@
       "name": "DAYSPROUT x Ivy Line Rita DR-F",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4548393383585/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474291291": {
-      "uid": "bl4511474291291",
-      "name": "Smith F Select 64   (Trout Minnow)",
-      "price": 1665,
-      "link": "https://www.backlash.co.jp/e/item/4511474291291/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30761,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-01T06:56:22+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• AIMS SPLASH HEAD 140F\n  ¥2,070\n  https://www.backlash.co.jp/e/item/4560243868011/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-01T07:02:18+03:00"
 }
