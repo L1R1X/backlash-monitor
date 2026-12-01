@@ -2448,6 +2448,54 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807244083": {
+      "uid": "bl4525807244083",
+      "name": "JACKALL TIMON　Tricoroll GT　88DR-F",
+      "price": 1665,
+      "link": "https://www.backlash.co.jp/e/item/4525807244083/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807227215": {
+      "uid": "bl4525807227215",
+      "name": "Jackall Timon  Tricoroll GT 88MD-F  【2】",
+      "price": 1584,
+      "link": "https://www.backlash.co.jp/e/item/4525807227215/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807227239": {
+      "uid": "bl4525807227239",
+      "name": "JACKALL　TIMON Tricoroll GT　88SR-F【2】",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4525807227239/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807243987": {
+      "uid": "bl4525807243987",
+      "name": "JACKALL TIMON　Tricoroll GT 72DR-F",
+      "price": 1485,
+      "link": "https://www.backlash.co.jp/e/item/4525807243987/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807227192": {
+      "uid": "bl4525807227192",
+      "name": "JACKALL　TIMON Tricoroll GT　72MD-F 【2】",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4525807227192/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807227178": {
+      "uid": "bl4525807227178",
+      "name": "JACKALL　TIMON Tricoroll GT　72SR-F【2】",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4525807227178/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4595058475017": {
       "uid": "bl4595058475017",
       "name": "Umimasu Craft  Sea Trout Spiral Pro Right Handed 2.3g",
@@ -3816,6 +3864,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807270532": {
+      "uid": "bl4525807270532",
+      "name": "Jackall Timon Tricolor Ryushin Knocker 53HW",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4525807270532/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582418099266": {
       "uid": "bl4582418099266",
       "name": "Jackall Timon  Tricoroll GT 72MD-Fl [1]",
@@ -3853,6 +3909,14 @@
       "name": "Jackall Timon  Tricoroll GT 72SR-F [1]",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4582418099211/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807270778": {
+      "uid": "bl4525807270778",
+      "name": "Jackall Timon Tricolor Ryushin Knocker 70HW",
+      "price": 1521,
+      "link": "https://www.backlash.co.jp/e/item/4525807270778/",
       "shop": "BackLash",
       "stock": true
     },
@@ -3912,11 +3976,35 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582418099112": {
+      "uid": "bl4582418099112",
+      "name": "Jackall Timon  Tricoroll GT 88SR-F [1]",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4582418099112/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582418099310": {
       "uid": "bl4582418099310",
       "name": "Jackall TIMON Tricoroll GT [1]",
       "price": 1422,
       "link": "https://www.backlash.co.jp/e/item/4582418099310/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807190137": {
+      "uid": "bl4525807190137",
+      "name": "Tricolor Ryushin 63HW",
+      "price": 1386,
+      "link": "https://www.backlash.co.jp/e/item/4525807190137/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807271607": {
+      "uid": "bl4525807271607",
+      "name": "Tricolor  Ryushin  70HW【2】",
+      "price": 1386,
+      "link": "https://www.backlash.co.jp/e/item/4525807271607/",
       "shop": "BackLash",
       "stock": true
     },
@@ -3968,6 +4056,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807328479": {
+      "uid": "bl4525807328479",
+      "name": "Timon Tricolor 67HW",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4525807328479/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807328141": {
       "uid": "bl4525807328141",
       "name": "TIMON thin Tricoroll 44S",
@@ -3981,6 +4077,14 @@
       "name": "TIMON thin Tricoroll 61S",
       "price": 1575,
       "link": "https://www.backlash.co.jp/e/item/4525807328387/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807329629": {
+      "uid": "bl4525807329629",
+      "name": "Jackall Timon Tricolor Spoon Stem 8g",
+      "price": 810,
+      "link": "https://www.backlash.co.jp/e/item/4525807329629/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4680,123 +4784,19 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671349412": {
+      "uid": "bl4582671349412",
+      "name": "ValkeIN　 Black Blast 1.8g Taniyama Color",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4582671349412/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628147016": {
       "uid": "bl4537628147016",
       "name": "Forest MIU 3.5g",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628147016/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918157012": {
-      "uid": "bl4525918157012",
-      "name": "DUO SPEARHEAD RYUKI 80S",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4525918157012/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918129002": {
-      "uid": "bl4525918129002",
-      "name": "DUO SPEARHEAD RYUKI I [1]",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4525918129002/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918145736": {
-      "uid": "bl4525918145736",
-      "name": "DUO SPEARHEAD RYUKI 70S【2】",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4525918145736/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918128968": {
-      "uid": "bl4525918128968",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4525918128968/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918172763": {
-      "uid": "bl4525918172763",
-      "name": "DUO SPEARHEAD RYUKI  60S",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4525918172763/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918097875": {
-      "uid": "bl4525918097875",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4525918097875/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4544565232217": {
-      "uid": "bl4544565232217",
-      "name": "deps BUZZJET TROUT MODEL【2】",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4544565232217/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385597929": {
-      "uid": "bl4571385597929",
-      "name": "Rodio Craft Blind Flanker",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385597929/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573101636851": {
-      "uid": "bl4573101636851",
-      "name": "New Drawer Banna 1.4g",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4573101636851/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570164765351": {
-      "uid": "bl4570164765351",
-      "name": "New Drawer BANNA 1.4g 【2】",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4570164765351/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573101633980": {
-      "uid": "bl4573101633980",
-      "name": "New Drawer Banna 1.4g・1.7g・2.0g",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4573101633980/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513907460625": {
-      "uid": "bl4513907460625",
-      "name": "Mukai Fishing Tremo Pogo 38HS – Takumi Series",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4513907460625/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4931657021154": {
-      "uid": "bl4931657021154",
-      "name": "Golden Mean Light Riverfly Lure Set",
-      "price": 808,
-      "link": "https://www.backlash.co.jp/e/item/4931657021154/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582756423815": {
-      "uid": "bl4582756423815",
-      "name": "Sauribu Shaath 0.75g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4582756423815/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19288,54 +19288,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807244083": {
-      "uid": "bl4525807244083",
-      "name": "JACKALL TIMON　Tricoroll GT　88DR-F",
-      "price": 1665,
-      "link": "https://www.backlash.co.jp/e/item/4525807244083/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807227215": {
-      "uid": "bl4525807227215",
-      "name": "Jackall Timon  Tricoroll GT 88MD-F  【2】",
-      "price": 1584,
-      "link": "https://www.backlash.co.jp/e/item/4525807227215/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807227239": {
-      "uid": "bl4525807227239",
-      "name": "JACKALL　TIMON Tricoroll GT　88SR-F【2】",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4525807227239/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807243987": {
-      "uid": "bl4525807243987",
-      "name": "JACKALL TIMON　Tricoroll GT 72DR-F",
-      "price": 1485,
-      "link": "https://www.backlash.co.jp/e/item/4525807243987/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807227192": {
-      "uid": "bl4525807227192",
-      "name": "JACKALL　TIMON Tricoroll GT　72MD-F 【2】",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4525807227192/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807227178": {
-      "uid": "bl4525807227178",
-      "name": "JACKALL　TIMON Tricoroll GT　72SR-F【2】",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4525807227178/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525807342581": {
       "uid": "bl4525807342581",
       "name": "Timon Tricoroll 83HW",
@@ -19448,67 +19400,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807270532": {
-      "uid": "bl4525807270532",
-      "name": "Jackall Timon Tricolor Ryushin Knocker 53HW",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4525807270532/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807270778": {
-      "uid": "bl4525807270778",
-      "name": "Jackall Timon Tricolor Ryushin Knocker 70HW",
-      "price": 1521,
-      "link": "https://www.backlash.co.jp/e/item/4525807270778/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418099112": {
-      "uid": "bl4582418099112",
-      "name": "Jackall Timon  Tricoroll GT 88SR-F [1]",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4582418099112/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807190137": {
-      "uid": "bl4525807190137",
-      "name": "Tricolor Ryushin 63HW",
-      "price": 1386,
-      "link": "https://www.backlash.co.jp/e/item/4525807190137/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807271607": {
-      "uid": "bl4525807271607",
-      "name": "Tricolor  Ryushin  70HW【2】",
-      "price": 1386,
-      "link": "https://www.backlash.co.jp/e/item/4525807271607/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525807317329": {
       "uid": "bl4525807317329",
       "name": "TIMON C&R Panicla Dash DR-HF",
       "price": 1287,
       "link": "https://www.backlash.co.jp/e/item/4525807317329/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807328479": {
-      "uid": "bl4525807328479",
-      "name": "Timon Tricolor 67HW",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4525807328479/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807329629": {
-      "uid": "bl4525807329629",
-      "name": "Jackall Timon Tricolor Spoon Stem 8g",
-      "price": 810,
-      "link": "https://www.backlash.co.jp/e/item/4525807329629/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19661,14 +19557,6 @@
       "name": "Zact Craft x Tsuri Gen Senyoru Tornado",
       "price": 585,
       "link": "https://www.backlash.co.jp/e/item/4571393652290/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671349412": {
-      "uid": "bl4582671349412",
-      "name": "ValkeIN　 Black Blast 1.8g Taniyama Color",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4582671349412/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30658,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T06:11:21+03:00"
+  "last_check": "2026-12-01T06:16:28+03:00"
 }
