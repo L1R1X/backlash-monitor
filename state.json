@@ -10664,14 +10664,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4548393350310": {
-      "uid": "bl4548393350310",
-      "name": "Disprout Eagle Player 50 Slim GJ DAYSPROUT",
-      "price": 1170,
-      "link": "https://www.backlash.co.jp/e/item/4548393350310/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4595431728174": {
       "uid": "bl4595431728174",
       "name": "Anchor Core Cerro Blank Set",
@@ -21472,6 +21464,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4548393350310": {
+      "uid": "bl4548393350310",
+      "name": "Disprout Eagle Player 50 Slim GJ DAYSPROUT",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4548393350310/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838920481": {
       "uid": "bl4580838920481",
       "name": "Sauribu ShaathFe Uoya Original Color 0.6g",
@@ -30650,5 +30650,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T11:46:33+03:00"
+  "last_check": "2026-12-01T11:52:00+03:00"
 }
