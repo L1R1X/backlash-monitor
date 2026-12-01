@@ -9448,14 +9448,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918172749": {
-      "uid": "bl4525918172749",
-      "name": "DUO SPEARHEAD RYUKI VIB",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918172749/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918209018": {
       "uid": "bl4525918209018",
       "name": "DUO Onimasu Masakage 140F Kiryu",
@@ -13669,14 +13661,6 @@
       "name": "ROB Lure Babel Ace Zero 0.4g Heroes Color",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4573581516735/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582692470355": {
-      "uid": "bl4582692470355",
-      "name": "NomadicCode Jag Asian Glow Color",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4582692470355/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21080,6 +21064,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918172749": {
+      "uid": "bl4525918172749",
+      "name": "DUO SPEARHEAD RYUKI VIB",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918172749/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918224516": {
       "uid": "bl4525918224516",
       "name": "DUO x MAIRE Spearhead Ryuki 45S",
@@ -23061,6 +23053,14 @@
       "name": "NomadicCode PROUDER Asian Glow Color",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4582692470416/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582692470355": {
+      "uid": "bl4582692470355",
+      "name": "NomadicCode Jag Asian Glow Color",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4582692470355/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30650,5 +30650,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-01T13:41:21+03:00"
+  "last_check": "2026-12-01T13:46:54+03:00"
 }
