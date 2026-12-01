@@ -24960,6 +24960,70 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562199819383": {
+      "uid": "bl4562199819383",
+      "name": "Palms Spin Walk Clevis SPW-CV-3",
+      "price": 710,
+      "link": "https://www.backlash.co.jp/e/item/4562199819383/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573435066157": {
+      "uid": "bl4573435066157",
+      "name": "Palms Spin Walk QR SPW-QR-6.5",
+      "price": 752,
+      "link": "https://www.backlash.co.jp/e/item/4573435066157/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562199807274": {
+      "uid": "bl4562199807274",
+      "name": "Palms Stroud SR-55F",
+      "price": 1183,
+      "link": "https://www.backlash.co.jp/e/item/4562199807274/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562199811905": {
+      "uid": "bl4562199811905",
+      "name": "Palms Subream SU-40F",
+      "price": 1099,
+      "link": "https://www.backlash.co.jp/e/item/4562199811905/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782394172": {
+      "uid": "bl4582782394172",
+      "name": "Fishing Area Taishaku Splash Top",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582782394172/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671330786": {
+      "uid": "bl4582671330786",
+      "name": "Valkein Cuga Nano Sinking CG Color",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4582671330786/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671330762": {
+      "uid": "bl4582671330762",
+      "name": "Valkein Swayver S CG Color",
+      "price": 1575,
+      "link": "https://www.backlash.co.jp/e/item/4582671330762/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907454457": {
+      "uid": "bl4513907454457",
+      "name": "Mukai Fishing Tremo Slim 28MR FWG Ecstatic Color",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4513907454457/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151276977": {
       "uid": "bl4573151276977",
       "name": "Lucky Craft x Rodio Craft WAH 37HF Ecstatic Color",
@@ -30705,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-01T06:21:45+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (8)</b>\n\n• Palms Spin Walk Clevis SPW-CV-3\n  ¥710\n  https://www.backlash.co.jp/e/item/4562199819383/\n\n• Palms Spin Walk QR SPW-QR-6.5\n  ¥752\n  https://www.backlash.co.jp/e/item/4573435066157/\n\n• Palms Stroud SR-55F\n  ¥1,183\n  https://www.backlash.co.jp/e/item/4562199807274/\n\n• Palms Subream SU-40F\n  ¥1,099\n  https://www.backlash.co.jp/e/item/4562199811905/\n\n• Fishing Area Taishaku Splash Top\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4582782394172/\n\n• Valkein Cuga Nano Sinking CG Color\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4582671330786/\n\n• Valkein Swayver S CG Color\n  ¥1,575\n  https://www.backlash.co.jp/e/item/4582671330762/\n\n• Mukai Fishing Tremo Slim 28MR FWG Ecstatic Color\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4513907454457/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-01T06:26:16+03:00"
 }
