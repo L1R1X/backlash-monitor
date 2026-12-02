@@ -17840,14 +17840,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4549769220718": {
-      "uid": "bl4549769220718",
-      "name": "Tiemco×Lucky Craft Deep crappie treble body single hook specification winter fishing spot model",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4549769220718/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4533625146755": {
       "uid": "bl4533625146755",
       "name": "[Pre-oder] EVERGREEN Nelmezzo 50FS",
@@ -19021,6 +19013,14 @@
       "name": "NORIES　Tulle",
       "price": 405,
       "link": "https://www.backlash.co.jp/e/item/4905789173920/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474148250": {
+      "uid": "bl4511474148250",
+      "name": "SMITH　TROUTIN’WAVY",
+      "price": 1450,
+      "link": "https://www.backlash.co.jp/e/item/4511474148250/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21493,6 +21493,14 @@
       "name": "Yarie x Naburaya 2Win 2.0g",
       "price": 657,
       "link": "https://www.backlash.co.jp/e/item/4511135833518/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907457397": {
+      "uid": "bl4513907457397",
+      "name": "Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4513907457397/",
       "shop": "BackLash",
       "stock": true
     },
@@ -25277,6 +25285,14 @@
       "name": "ValkeIN KUGA WW Floating wholesaler bespoke color",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4570027025639/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549769220718": {
+      "uid": "bl4549769220718",
+      "name": "Tiemco×Lucky Craft Deep crappie treble body single hook specification winter fishing spot model",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4549769220718/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30633,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T07:21:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• SMITH　TROUTIN’WAVY\n  ¥1,450\n  https://www.backlash.co.jp/e/item/4511474148250/\n\n• Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG\n  ¥1,440\n  https://www.backlash.co.jp/e/item/4513907457397/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T07:26:28+03:00"
 }
