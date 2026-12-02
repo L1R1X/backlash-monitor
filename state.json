@@ -19256,6 +19256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918160135": {
+      "uid": "bl4525918160135",
+      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
+      "price": 1035,
+      "link": "https://www.backlash.co.jp/e/item/4525918160135/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589789549819": {
       "uid": "bl4589789549819",
       "name": "rob lure　BABEL　ZERO",
@@ -21045,14 +21053,6 @@
       "name": "DUO x MAIRE Spearhead Ryuki 45S",
       "price": 1215,
       "link": "https://www.backlash.co.jp/e/item/4525918224516/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918160135": {
-      "uid": "bl4525918160135",
-      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
-      "price": 1035,
-      "link": "https://www.backlash.co.jp/e/item/4525918160135/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30618,5 +30618,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-02T05:06:31+03:00"
+  "last_check": "2026-12-02T05:11:40+03:00"
 }
