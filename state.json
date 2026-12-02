@@ -4784,22 +4784,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918157012": {
-      "uid": "bl4525918157012",
-      "name": "DUO SPEARHEAD RYUKI 80S",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4525918157012/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918129002": {
-      "uid": "bl4525918129002",
-      "name": "DUO SPEARHEAD RYUKI I [1]",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4525918129002/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918145736": {
       "uid": "bl4525918145736",
       "name": "DUO SPEARHEAD RYUKI 70S【2】",
@@ -30650,5 +30634,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-02T04:51:57+03:00"
+  "last_check": "2026-12-02T04:56:19+03:00"
 }
