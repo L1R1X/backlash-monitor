@@ -16,6 +16,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474325606": {
+      "uid": "bl4511474325606",
+      "name": "Smith D Contact 63 [3]",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4511474325606/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474319629": {
       "uid": "bl4511474319629",
       "name": "SMITH D-CONTACT 50 T [3]",
@@ -24,11 +32,27 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474242409": {
+      "uid": "bl4511474242409",
+      "name": "SMITH D-CONTACT 63  SMITH D-CONTACT [1]",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4511474242409/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474242385": {
       "uid": "bl4511474242385",
       "name": "SMITH D-CONTACT 50 T [2]",
       "price": 1665,
       "link": "https://www.backlash.co.jp/e/item/4511474242385/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474242408": {
+      "uid": "bl4511474242408",
+      "name": "SMITH D-CONTACT 63  [2]",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4511474242408/",
       "shop": "BackLash",
       "stock": true
     },
@@ -45,6 +69,14 @@
       "name": "SMITH D-CONTACT 72  [2]",
       "price": 1890,
       "link": "https://www.backlash.co.jp/e/item/4511474182711/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474182544": {
+      "uid": "bl4511474182544",
+      "name": "Smith D Contact 72",
+      "price": 1890,
+      "link": "https://www.backlash.co.jp/e/item/4511474182544/",
       "shop": "BackLash",
       "stock": true
     },
@@ -925,38 +957,6 @@
       "name": "Rodio Craft NOA Boss 5.5g",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151229720/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151229782": {
-      "uid": "bl4573151229782",
-      "name": "Rodio Craft NOA B 3.4g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573151229782/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151232768": {
-      "uid": "bl4573151232768",
-      "name": "Rodio Craft NOA M 0.6g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151232768/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151242057": {
-      "uid": "bl4573151242057",
-      "name": "Rodio Craft NOA 1.8g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151242057/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151248059": {
-      "uid": "bl4573151248059",
-      "name": "Rodio Craft NOA M 0.35g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151248059/",
       "shop": "BackLash",
       "stock": true
     },
@@ -16624,38 +16624,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4511474325606": {
-      "uid": "bl4511474325606",
-      "name": "Smith D Contact 63 [3]",
-      "price": 1800,
-      "link": "https://www.backlash.co.jp/e/item/4511474325606/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474242409": {
-      "uid": "bl4511474242409",
-      "name": "SMITH D-CONTACT 63  SMITH D-CONTACT [1]",
-      "price": 1800,
-      "link": "https://www.backlash.co.jp/e/item/4511474242409/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474242408": {
-      "uid": "bl4511474242408",
-      "name": "SMITH D-CONTACT 63  [2]",
-      "price": 1800,
-      "link": "https://www.backlash.co.jp/e/item/4511474242408/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474182544": {
-      "uid": "bl4511474182544",
-      "name": "Smith D Contact 72",
-      "price": 1890,
-      "link": "https://www.backlash.co.jp/e/item/4511474182544/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4560201628930": {
       "uid": "bl4560201628930",
       "name": "RECENT　X stick lure slim mini",
@@ -30650,5 +30618,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-02T14:46:24+03:00"
+  "last_check": "2026-12-02T14:51:46+03:00"
 }
