@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151254081": {
+      "uid": "bl4573151254081",
+      "name": "Rodio Craft Noah B (3.5g) 1091 x Peach Bison",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573151254081/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151262482": {
       "uid": "bl4573151262482",
       "name": "Rodio Craft NOA S　1.4g",
@@ -1893,22 +1901,6 @@
       "name": "Office Eucalyptus esa 25.3mm Uchouten Color",
       "price": 1000,
       "link": "https://www.backlash.co.jp/e/item/4570089784789/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671759969": {
-      "uid": "bl4582671759969",
-      "name": "Retreex Metallo Crank 30 Type F-R 1091 Color",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4582671759969/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573687820088": {
-      "uid": "bl4573687820088",
-      "name": "Retreex Metal Crank 30 Type F-R Ecstatic Color",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4573687820088/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5752,6 +5744,94 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570164760073": {
+      "uid": "bl4570164760073",
+      "name": "New Drawer Migthy 2.2g",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4570164760073/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589934350826": {
+      "uid": "bl4589934350826",
+      "name": "Valke IN Li-Worm [1]",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4589934350826/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562338621730": {
+      "uid": "bl4562338621730",
+      "name": "IVL　T-Gravits　50SD",
+      "price": 1368,
+      "link": "https://www.backlash.co.jp/e/item/4562338621730/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562338622430": {
+      "uid": "bl4562338622430",
+      "name": "Ivy line Tea Gravitz 36S",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4562338622430/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562338619461": {
+      "uid": "bl4562338619461",
+      "name": "IVLINE Spoon Pallet2",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4562338619461/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562338589412": {
+      "uid": "bl4562338589412",
+      "name": "IVLINE T-Gravits 50s Standard",
+      "price": 1368,
+      "link": "https://www.backlash.co.jp/e/item/4562338589412/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729701315": {
+      "uid": "bl4511729701315",
+      "name": "Jackson Bottom Magic Monster",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4511729701315/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447256273": {
+      "uid": "bl4514447256273",
+      "name": "Lucky Craft Micro Crappie DR 2 Hooks",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4514447256273/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573648245516": {
+      "uid": "bl4573648245516",
+      "name": "Naburaya Venus 1.7g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4573648245516/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671356397": {
+      "uid": "bl4582671356397",
+      "name": "[Total 18 colors]　Valkein High Burst 2.0g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4582671356397/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782399504": {
+      "uid": "bl4582782399504",
+      "name": "Fishing Area Taishaku Chibiccho Slow Sinking",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582782399504/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570164764736": {
       "uid": "bl4570164764736",
       "name": "New Drawer Banna 1.4g",
@@ -6205,14 +6285,6 @@
       "name": "Office Eucalyptus B Spark Limited Edition Color",
       "price": 772,
       "link": "https://www.backlash.co.jp/e/item/4570089786073/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782651145": {
-      "uid": "bl4582782651145",
-      "name": "Deep Paradx KID 0.8g",
-      "price": 546,
-      "link": "https://www.backlash.co.jp/e/item/4582782651145/",
       "shop": "BackLash",
       "stock": true
     },
@@ -7093,6 +7165,14 @@
       "name": "Jackall Otori Minnow 138",
       "price": 1962,
       "link": "https://www.backlash.co.jp/e/item/4525807278736/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807307696": {
+      "uid": "bl4525807307696",
+      "name": "Jackall OTORI Minnow Slim 104",
+      "price": 1512,
+      "link": "https://www.backlash.co.jp/e/item/4525807307696/",
       "shop": "BackLash",
       "stock": true
     },
@@ -8624,14 +8704,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571385594829": {
-      "uid": "bl4571385594829",
-      "name": "Rodio Craft Jekyll Junior",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385594829/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571385595024": {
       "uid": "bl4571385595024",
       "name": "Rodio Craft Jekyll B",
@@ -9240,6 +9312,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513473529740": {
+      "uid": "bl4513473529740",
+      "name": "Megabass GH120",
+      "price": 1520,
+      "link": "https://www.backlash.co.jp/e/item/4513473529740/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573608253209": {
       "uid": "bl4573608253209",
       "name": "KARTELLAS Cepram 60S【2】",
@@ -9437,6 +9517,14 @@
       "name": "Mukai Fishing Pogo 38 HSWG 1091 Color",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4513907457090/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4541014406021": {
+      "uid": "bl4541014406021",
+      "name": "Zip Baits Rigge Flat 50S Light Salt",
+      "price": 1654,
+      "link": "https://www.backlash.co.jp/e/item/4541014406021/",
       "shop": "BackLash",
       "stock": true
     },
@@ -15240,6 +15328,142 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4550133402692": {
+      "uid": "bl4550133402692",
+      "name": "Daiwa Presso double clutch 45F1",
+      "price": 1310,
+      "link": "https://www.backlash.co.jp/e/item/4550133402692/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393319010": {
+      "uid": "bl4548393319010",
+      "name": "DAYSPROUT Pico ChatteCra DR-SS DAYSPROUT Pico ChatteCra [1]",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4548393319010/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393383400": {
+      "uid": "bl4548393383400",
+      "name": "Yarie x Disprout Eagle Player MR",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4548393383400/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393362603": {
+      "uid": "bl4548393362603",
+      "name": "Daysprout Rita MS",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4548393362603/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393384612": {
+      "uid": "bl4548393384612",
+      "name": "Daysprout Pico eagle Player F G2 Heroes Color",
+      "price": 1561,
+      "link": "https://www.backlash.co.jp/e/item/4548393384612/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393332316": {
+      "uid": "bl4548393332316",
+      "name": "[Total 12 colors] Disprout Pico Eagle Player Thinking +",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4548393332316/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393362016": {
+      "uid": "bl4548393362016",
+      "name": "DAYSPROUT Rita DR-SS",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4548393362016/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393362306": {
+      "uid": "bl4548393362306",
+      "name": "DAYSPROUT Rita DR-F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4548393362306/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393355544": {
+      "uid": "bl4548393355544",
+      "name": "[3 colors] Disprout Eagle Player MR Heroes Color",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4548393355544/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133432286": {
+      "uid": "bl4550133432286",
+      "name": "Daiwa  Presso Ratlin Poppin Bug",
+      "price": 1080,
+      "link": "https://www.backlash.co.jp/e/item/4550133432286/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4544565006306": {
+      "uid": "bl4544565006306",
+      "name": "Deps Circuit Vibe TM 1091 Color",
+      "price": 810,
+      "link": "https://www.backlash.co.jp/e/item/4544565006306/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729697229": {
+      "uid": "bl4511729697229",
+      "name": "Jackson Heko Heko Magic Heroes Color",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4511729697229/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729692194": {
+      "uid": "bl4511729692194",
+      "name": "Jackson Heko Heko Magic",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4511729692194/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782395308": {
+      "uid": "bl4582782395308",
+      "name": "Fishing Area Taishaku Clear Splash",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582782395308/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4969363144447": {
+      "uid": "bl4969363144447",
+      "name": "SHIMANO　CARDIFF　SOKOTORO　30S 1091 Color",
+      "price": 1017,
+      "link": "https://www.backlash.co.jp/e/item/4969363144447/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573527015995": {
+      "uid": "bl4573527015995",
+      "name": "HMKL　inch crank MR SS",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4573527015995/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573581498024": {
+      "uid": "bl4573581498024",
+      "name": "Rob Lure Babel WZ 1091 color",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573581498024/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581516742": {
       "uid": "bl4573581516742",
       "name": "ROB Lure Babel Ace 0.7g 1.1g Heroes Color",
@@ -15296,6 +15520,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807246278": {
+      "uid": "bl4525807246278",
+      "name": "JACKALL　BIGBACKER FALLTRICK SAKURAMASU Special",
+      "price": 1420,
+      "link": "https://www.backlash.co.jp/e/item/4525807246278/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151222868": {
       "uid": "bl4573151222868",
       "name": "Rodio Craft Cume 1091 x Peach Bison",
@@ -15325,6 +15557,30 @@
       "name": "TIEMCO Nabia　50FS",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4549769190363/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571239704947": {
+      "uid": "bl4571239704947",
+      "name": "Supremo　Baila 50XMD",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4571239704947/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570004770057": {
+      "uid": "bl4570004770057",
+      "name": "Supremo　Baila 50HMD",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4570004770057/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570004770071": {
+      "uid": "bl4570004770071",
+      "name": "Supremo  Baila 50XH　（trout minnow）",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4570004770071/",
       "shop": "BackLash",
       "stock": true
     },
@@ -15384,6 +15640,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573213090497": {
+      "uid": "bl4573213090497",
+      "name": "Sumlures　Cotocas",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573213090497/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl0022677167886": {
       "uid": "bl0022677167886",
       "name": "RAPALA ORIGINAL FLOATER F5",
@@ -15429,6 +15693,14 @@
       "name": "Sauribu Shaath P 1091x Peach Bison",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4570029049206/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807245059": {
+      "uid": "bl4525807245059",
+      "name": "JACKALL　EGG POMPON",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4525807245059/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18272,14 +18544,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807307696": {
-      "uid": "bl4525807307696",
-      "name": "Jackall OTORI Minnow Slim 104",
-      "price": 1512,
-      "link": "https://www.backlash.co.jp/e/item/4525807307696/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580790862491": {
       "uid": "bl4580790862491",
       "name": "[Pre-orders now being accepted] [Set of all 20 colors] Velvet Arts Forte 1.5g VELVET ARTS forte",
@@ -19176,14 +19440,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513473529740": {
-      "uid": "bl4513473529740",
-      "name": "Megabass GH120",
-      "price": 1520,
-      "link": "https://www.backlash.co.jp/e/item/4513473529740/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393350112": {
       "uid": "bl4548393350112",
       "name": "DAYSPROUT Eagle Player 55DT F G2",
@@ -19285,14 +19541,6 @@
       "name": "Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4513907457397/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4541014406021": {
-      "uid": "bl4541014406021",
-      "name": "Zip Baits Rigge Flat 50S Light Salt",
-      "price": 1654,
-      "link": "https://www.backlash.co.jp/e/item/4541014406021/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30369,6 +30617,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T13:26:29+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (35)</b>\n\n• Rodio Craft Noah B (3.5g) 1091 x Peach Bison\n  ¥522\n  https://www.backlash.co.jp/e/item/4573151254081/\n\n• New Drawer Migthy 2.2g\n  ¥550\n  https://www.backlash.co.jp/e/item/4570164760073/\n\n• Valke IN Li-Worm [1]\n  ¥1,422\n  https://www.backlash.co.jp/e/item/4589934350826/\n\n• IVL　T-Gravits　50SD\n  ¥1,368\n  https://www.backlash.co.jp/e/item/4562338621730/\n\n• Ivy line Tea Gravitz 36S\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4562338622430/\n\n• IVLINE Spoon Pallet2\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4562338619461/\n\n• IVLINE T-Gravits 50s Standard\n  ¥1,368\n  https://www.backlash.co.jp/e/item/4562338589412/\n\n• Jackson Bottom Magic Monster\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4511729701315/\n\n• Lucky Craft Micro Crappie DR 2 Hooks\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4514447256273/\n\n• Naburaya Venus 1.7g\n  ¥477\n  https://www.backlash.co.jp/e/item/4573648245516/\n\n• [Total 18 colors]　Valkein High Burst 2.0g\n  ¥495\n  https://www.backlash.co.jp/e/item/4582671356397/\n\n• Fishing Area Taishaku Chibiccho Slow Sinking\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4582782399504/\n\n• Daiwa Presso double clutch 45F1\n  ¥1,310\n  https://www.backlash.co.jp/e/item/4550133402692/\n\n• DAYSPROUT Pico ChatteCra DR-SS DAYSPROUT Pico ChatteCra [1]\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4548393319010/\n\n• Yarie x Disprout Eagle Player MR\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4548393383400/\n\n• Daysprout Rita MS\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4548393362603/\n\n• Daysprout Pico eagle Player F G2 Heroes Color\n  ¥1,561\n  https://www.backlash.co.jp/e/item/4548393384612/\n\n• [Total 12 colors] Disprout Pico Eagle Player Thinking +\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4548393332316/\n\n• DAYSPROUT Rita DR-SS\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4548393362016/\n\n• DAYSPROUT Rita DR-F\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4548393362306/\n\n• [3 colors] Disprout Eagle Player MR Heroes Color\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4548393355544/\n\n• Daiwa  Presso Ratlin Poppin Bug\n  ¥1,080\n  https://www.backlash.co.jp/e/item/4550133432286/\n\n• Deps Circuit Vibe TM 1091 Color\n  ¥810\n  https://www.backlash.co.jp/e/item/4544565006306/\n\n• Jackson Heko Heko Magic Heroes Color\n  ¥1,400\n  https://www.backlash.co.jp/e/item/4511729697229/\n\n• Jackson Heko Heko Magic\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4511729692194/\n\n• Fishing Area Taishaku Clear Splash\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4582782395308/\n\n• SHIMANO　CARDIFF　SOKOTORO　30S 1091 Color\n  ¥1,017\n  https://www.backlash.co.jp/e/item/4969363144447/\n\n• HMKL　inch crank MR SS\n  ¥1,125\n  https://www.backlash.co.jp/e/item/4573527015995/\n\n• Rob Lure Babel WZ 1091 color\n  ¥495\n  https://www.backlash.co.jp/e/item/4573581498024/\n\n• JACKALL　BIGBACKER FALLTRICK SAKURAMASU Special\n  ¥1,420\n  https://www.backlash.co.jp/e/item/4525807246278/\n\n• Supremo　Baila 50XMD\n  ¥1,530\n  https://www.backlash.co.jp/e/item/4571239704947/\n\n• Supremo　Baila 50HMD\n  ¥1,530\n  https://www.backlash.co.jp/e/item/4570004770057/\n\n• Supremo  Baila 50XH　（trout minnow）\n  ¥1,530\n  https://www.backlash.co.jp/e/item/4570004770071/\n\n• Sumlures　Cotocas\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4573213090497/\n\n• JACKALL　EGG POMPON\n  ¥530\n  https://www.backlash.co.jp/e/item/4525807245059/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T13:32:03+03:00"
 }
