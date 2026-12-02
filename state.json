@@ -5920,6 +5920,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4550133589928": {
+      "uid": "bl4550133589928",
+      "name": "DAIWA Ayuing Minnow 110SF",
+      "price": 1360,
+      "link": "https://www.backlash.co.jp/e/item/4550133589928/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl0036282159051": {
       "uid": "bl0036282159051",
       "name": "Abu Garcia Toby 18g",
@@ -9648,6 +9656,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4539625055998": {
+      "uid": "bl4539625055998",
+      "name": "ima ISSEN 45S MAX",
+      "price": 1479,
+      "link": "https://www.backlash.co.jp/e/item/4539625055998/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570027012509": {
       "uid": "bl4570027012509",
       "name": "[Power shop limited color] ValkeIN Scheila 1.2g / 1.5g / 1.8g",
@@ -9829,6 +9845,22 @@
       "name": "DAIWA　PRESSO DOUBLE CLUTCH 60SS",
       "price": 1485,
       "link": "https://www.backlash.co.jp/e/item/4550133128530/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133232275": {
+      "uid": "bl4550133232275",
+      "name": "DAIWA Twig of trout",
+      "price": 630,
+      "link": "https://www.backlash.co.jp/e/item/4550133232275/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133302657": {
+      "uid": "bl4550133302657",
+      "name": "Daiwa Masu no Caterpillar 30F",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4550133302657/",
       "shop": "BackLash",
       "stock": true
     },
@@ -15328,6 +15360,46 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4560456885676": {
+      "uid": "bl4560456885676",
+      "name": "Naburaya ACCURACY 1.3g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4560456885676/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560456888011": {
+      "uid": "bl4560456888011",
+      "name": "Naburaya Exceed",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4560456888011/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560456877497": {
+      "uid": "bl4560456877497",
+      "name": "Naburaya Bridge 0.8g Heroes Color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4560456877497/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560295828582": {
+      "uid": "bl4560295828582",
+      "name": "Rob lure DEKABESQUE",
+      "price": 342,
+      "link": "https://www.backlash.co.jp/e/item/4560295828582/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549769138327": {
+      "uid": "bl4549769138327",
+      "name": "【SALE】TIEMCO　LAKS　50S",
+      "price": 1360,
+      "link": "https://www.backlash.co.jp/e/item/4549769138327/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4550133402692": {
       "uid": "bl4550133402692",
       "name": "Daiwa Presso double clutch 45F1",
@@ -15552,11 +15624,27 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4996578571317": {
+      "uid": "bl4996578571317",
+      "name": "BASIC GEAR Real spoon Set 3 pieces",
+      "price": 520,
+      "link": "https://www.backlash.co.jp/e/item/4996578571317/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4549769190363": {
       "uid": "bl4549769190363",
       "name": "TIEMCO Nabia　50FS",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4549769190363/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133543463": {
+      "uid": "bl4550133543463",
+      "name": "Daiwa Presso double clutch 45F1",
+      "price": 1310,
+      "link": "https://www.backlash.co.jp/e/item/4550133543463/",
       "shop": "BackLash",
       "stock": true
     },
@@ -15589,6 +15677,14 @@
       "name": "NORIES　SOFIA 1.2g",
       "price": 405,
       "link": "https://www.backlash.co.jp/e/item/4905789144418/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4996578571751": {
+      "uid": "bl4996578571751",
+      "name": "Ring Star Hook holder for Dream Master area short",
+      "price": 220,
+      "link": "https://www.backlash.co.jp/e/item/4996578571751/",
       "shop": "BackLash",
       "stock": true
     },
@@ -15736,11 +15832,27 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4996578677200": {
+      "uid": "bl4996578677200",
+      "name": "Ja-do PERLE 40S",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4996578677200/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511135800640": {
       "uid": "bl4511135800640",
       "name": "Yarie No.914 Best GAME PLIERS",
       "price": 3150,
       "link": "https://www.backlash.co.jp/e/item/4511135800640/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4996578631103": {
+      "uid": "bl4996578631103",
+      "name": "whiplash factory Swayward-16SKS",
+      "price": 4940,
+      "link": "https://www.backlash.co.jp/e/item/4996578631103/",
       "shop": "BackLash",
       "stock": true
     },
@@ -15912,11 +16024,35 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4550133450112": {
+      "uid": "bl4550133450112",
+      "name": "DAIWA Trout twig screw",
+      "price": 750,
+      "link": "https://www.backlash.co.jp/e/item/4550133450112/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589908317701": {
       "uid": "bl4589908317701",
       "name": "RayTune　MJ-01　WIND JIG",
       "price": 1400,
       "link": "https://www.backlash.co.jp/e/item/4589908317701/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133431746": {
+      "uid": "bl4550133431746",
+      "name": "Daiwa Presso Mega Poppin Bug",
+      "price": 1200,
+      "link": "https://www.backlash.co.jp/e/item/4550133431746/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133243042": {
+      "uid": "bl4550133243042",
+      "name": "DAIWA Trout seed medium",
+      "price": 585,
+      "link": "https://www.backlash.co.jp/e/item/4550133243042/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17581,14 +17717,6 @@
       "name": "IVLINE T-Gravits 50s Real print",
       "price": 1368,
       "link": "https://www.backlash.co.jp/e/item/4562338589481/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4550133589928": {
-      "uid": "bl4550133589928",
-      "name": "DAIWA Ayuing Minnow 110SF",
-      "price": 1360,
-      "link": "https://www.backlash.co.jp/e/item/4550133589928/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19576,14 +19704,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4539625055998": {
-      "uid": "bl4539625055998",
-      "name": "ima ISSEN 45S MAX",
-      "price": 1479,
-      "link": "https://www.backlash.co.jp/e/item/4539625055998/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671348835": {
       "uid": "bl4582671348835",
       "name": "[Power Shop Exclusive Color] Valkein Haze DD",
@@ -19837,22 +19957,6 @@
       "name": "DAIWA Silver Creek Minnow 61S",
       "price": 1080,
       "link": "https://www.backlash.co.jp/e/item/4550133358791/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4550133232275": {
-      "uid": "bl4550133232275",
-      "name": "DAIWA Twig of trout",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4550133232275/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4550133302657": {
-      "uid": "bl4550133302657",
-      "name": "Daiwa Masu no Caterpillar 30F",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4550133302657/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30545,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T13:51:38+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (13)</b>\n\n• Naburaya ACCURACY 1.3g\n  ¥477\n  https://www.backlash.co.jp/e/item/4560456885676/\n\n• Naburaya Exceed\n  ¥477\n  https://www.backlash.co.jp/e/item/4560456888011/\n\n• Naburaya Bridge 0.8g Heroes Color\n  ¥450\n  https://www.backlash.co.jp/e/item/4560456877497/\n\n• Rob lure DEKABESQUE\n  ¥342\n  https://www.backlash.co.jp/e/item/4560295828582/\n\n• 【SALE】TIEMCO　LAKS　50S\n  ¥1,360\n  https://www.backlash.co.jp/e/item/4549769138327/\n\n• BASIC GEAR Real spoon Set 3 pieces\n  ¥520\n  https://www.backlash.co.jp/e/item/4996578571317/\n\n• Daiwa Presso double clutch 45F1\n  ¥1,310\n  https://www.backlash.co.jp/e/item/4550133543463/\n\n• Ring Star Hook holder for Dream Master area short\n  ¥220\n  https://www.backlash.co.jp/e/item/4996578571751/\n\n• Ja-do PERLE 40S\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4996578677200/\n\n• whiplash factory Swayward-16SKS\n  ¥4,940\n  https://www.backlash.co.jp/e/item/4996578631103/\n\n• DAIWA Trout twig screw\n  ¥750\n  https://www.backlash.co.jp/e/item/4550133450112/\n\n• Daiwa Presso Mega Poppin Bug\n  ¥1,200\n  https://www.backlash.co.jp/e/item/4550133431746/\n\n• DAIWA Trout seed medium\n  ¥585\n  https://www.backlash.co.jp/e/item/4550133243042/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T13:56:19+03:00"
 }
