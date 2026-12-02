@@ -792,6 +792,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151264653": {
+      "uid": "bl4573151264653",
+      "name": "Rodio Craft x New Drawer Noa 1.5g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151264653/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571385599510": {
       "uid": "bl4571385599510",
       "name": "Rodio Craft NOA Jr 1.2g",
@@ -30641,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T15:26:15+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft x New Drawer Noa 1.5g\n  ¥450\n  https://www.backlash.co.jp/e/item/4573151264653/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T15:31:33+03:00"
 }
