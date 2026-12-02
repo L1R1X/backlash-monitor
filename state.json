@@ -184,6 +184,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573648243413": {
+      "uid": "bl4573648243413",
+      "name": "Naburaya 2WIN Double-Sided Plated Color",
+      "price": 612,
+      "link": "https://www.backlash.co.jp/e/item/4573648243413/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918157166": {
       "uid": "bl4525918157166",
       "name": "DUO SPEARHEAD RYUKI [2]",
@@ -949,14 +957,6 @@
       "name": "Rodio Craft Noah B (3.5g) 1091 x Peach Bison",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151254081/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151262482": {
-      "uid": "bl4573151262482",
-      "name": "Rodio Craft NOA S　1.4g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151262482/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4792,6 +4792,54 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671316476": {
+      "uid": "bl4582671316476",
+      "name": "ValkeIN Hi Burst　Ajima Secret Color 0.4g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4582671316476/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562375000987": {
+      "uid": "bl4562375000987",
+      "name": "BISON　GRAPE",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4562375000987/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562375003421": {
+      "uid": "bl4562375003421",
+      "name": "Peach Bison Peach 0.5g",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4562375003421/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729683260": {
+      "uid": "bl4511729683260",
+      "name": "Jackson Meteora 52",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4511729683260/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729668717": {
+      "uid": "bl4511729668717",
+      "name": "Jackson METEORA  52mm",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4511729668717/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729673230": {
+      "uid": "bl4511729673230",
+      "name": "Jackson METEORA 45mm",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4511729673230/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582497706802": {
       "uid": "bl4582497706802",
       "name": "Imakatsu Mamebats Trout",
@@ -5648,6 +5696,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562338619461": {
+      "uid": "bl4562338619461",
+      "name": "IVLINE Spoon Pallet2",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4562338619461/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562338589412": {
+      "uid": "bl4562338589412",
+      "name": "IVLINE T-Gravits 50s Standard",
+      "price": 1368,
+      "link": "https://www.backlash.co.jp/e/item/4562338589412/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511729701315": {
       "uid": "bl4511729701315",
       "name": "Jackson Bottom Magic Monster",
@@ -5685,70 +5749,6 @@
       "name": "Fishing Area Taishaku Chibiccho Slow Sinking",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582782399504/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570164764736": {
-      "uid": "bl4570164764736",
-      "name": "New Drawer Banna 1.4g",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4570164764736/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570164764842": {
-      "uid": "bl4570164764842",
-      "name": "New Drawer Banna 1.7g",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4570164764842/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570040691897": {
-      "uid": "bl4570040691897",
-      "name": "ALFRED ALFRED CLEAR ALF Injection 1091 Color 0.5g",
-      "price": 850,
-      "link": "https://www.backlash.co.jp/e/item/4570040691897/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570040691972": {
-      "uid": "bl4570040691972",
-      "name": "ALFRED ALFRED CLEAR ALF Injection 1091 Color 1.3g",
-      "price": 950,
-      "link": "https://www.backlash.co.jp/e/item/4570040691972/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570040691934": {
-      "uid": "bl4570040691934",
-      "name": "ALFRED ALFRED CLEAR ALF Injection 1091 Color 0.8g",
-      "price": 850,
-      "link": "https://www.backlash.co.jp/e/item/4570040691934/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571675030365": {
-      "uid": "bl4571675030365",
-      "name": "Hankl Zagger 65FM【2】",
-      "price": 1485,
-      "link": "https://www.backlash.co.jp/e/item/4571675030365/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl0036282159150": {
-      "uid": "bl0036282159150",
-      "name": "Abu Garcia Toby 21g",
-      "price": 765,
-      "link": "https://www.backlash.co.jp/e/item/0036282159150/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl0036282159051": {
-      "uid": "bl0036282159051",
-      "name": "Abu Garcia Toby 18g",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/0036282159051/",
       "shop": "BackLash",
       "stock": true
     },
@@ -7437,14 +7437,6 @@
       "name": "SMITH　STILL  Area Tune2",
       "price": 1215,
       "link": "https://www.backlash.co.jp/e/item/4511474208794/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573648243413": {
-      "uid": "bl4573648243413",
-      "name": "Naburaya 2WIN Double-Sided Plated Color",
-      "price": 612,
-      "link": "https://www.backlash.co.jp/e/item/4573648243413/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30585,6 +30577,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T12:56:50+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (8)</b>\n\n• ValkeIN Hi Burst　Ajima Secret Color 0.4g\n  ¥477\n  https://www.backlash.co.jp/e/item/4582671316476/\n\n• BISON　GRAPE\n  ¥540\n  https://www.backlash.co.jp/e/item/4562375000987/\n\n• Peach Bison Peach 0.5g\n  ¥540\n  https://www.backlash.co.jp/e/item/4562375003421/\n\n• Jackson Meteora 52\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4511729683260/\n\n• Jackson METEORA  52mm\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4511729668717/\n\n• Jackson METEORA 45mm\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4511729673230/\n\n• IVLINE Spoon Pallet2\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4562338619461/\n\n• IVLINE T-Gravits 50s Standard\n  ¥1,368\n  https://www.backlash.co.jp/e/item/4562338589412/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T13:02:03+03:00"
 }
