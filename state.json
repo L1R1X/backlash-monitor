@@ -16160,14 +16160,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907446971": {
-      "uid": "bl4513907446971",
-      "name": "Mukai Fishing Grand Tremo 40MR Floating",
-      "price": 1260,
-      "link": "https://www.backlash.co.jp/e/item/4513907446971/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4513907449538": {
       "uid": "bl4513907449538",
       "name": "Mukai Fishing Tremo Long 55 Floating 1091 Color",
@@ -22080,6 +22072,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4549769257912": {
+      "uid": "bl4549769257912",
+      "name": "TIEMCO Morph 50SS",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4549769257912/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580764710552": {
       "uid": "bl4580764710552",
       "name": "1089 Kobo Reverse Slim 60SX",
@@ -24061,6 +24061,14 @@
       "name": "Mukai Fishing Smash EX 26SS 【2】",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4513907447251/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907446971": {
+      "uid": "bl4513907446971",
+      "name": "Mukai Fishing Grand Tremo 40MR Floating",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4513907446971/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30641,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T08:26:34+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• TIEMCO Morph 50SS\n  ¥1,530\n  https://www.backlash.co.jp/e/item/4549769257912/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T08:31:58+03:00"
 }
