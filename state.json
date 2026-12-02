@@ -240,6 +240,54 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918157166": {
+      "uid": "bl4525918157166",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918157166/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918145705": {
+      "uid": "bl4525918145705",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918145699": {
+      "uid": "bl4525918145699",
+      "name": "DUO SPEARHEAD RYUK [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145699/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918160159": {
+      "uid": "bl4525918160159",
+      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
+      "price": 1035,
+      "link": "https://www.backlash.co.jp/e/item/4525918160159/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918176228": {
+      "uid": "bl4525918176228",
+      "name": "DUO　ONIMASU　110F",
+      "price": 2160,
+      "link": "https://www.backlash.co.jp/e/item/4525918176228/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918184353": {
+      "uid": "bl4525918184353",
+      "name": "DUO　ONIMASU　110F",
+      "price": 2070,
+      "link": "https://www.backlash.co.jp/e/item/4525918184353/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573399369240": {
       "uid": "bl4573399369240",
       "name": "sauribu　Shaath　2.3g",
@@ -1869,38 +1917,6 @@
       "name": "HMKL　inch Crank Rattlin MR floating",
       "price": 1242,
       "link": "https://www.backlash.co.jp/e/item/4571675031676/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570089784307": {
-      "uid": "bl4570089784307",
-      "name": "Office Eucalyptus esa 25.3mm",
-      "price": 1000,
-      "link": "https://www.backlash.co.jp/e/item/4570089784307/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570089786622": {
-      "uid": "bl4570089786622",
-      "name": "Office Eucalyptus esa Pellet color 25.3mm",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4570089786622/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570089784789": {
-      "uid": "bl4570089784789",
-      "name": "Office Eucalyptus esa 25.3mm Uchouten Color",
-      "price": 1000,
-      "link": "https://www.backlash.co.jp/e/item/4570089784789/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671759969": {
-      "uid": "bl4582671759969",
-      "name": "Retreex Metallo Crank 30 Type F-R 1091 Color",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4582671759969/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4781,6 +4797,22 @@
       "name": "Forest MIU 3.5g",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628147016/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918157012": {
+      "uid": "bl4525918157012",
+      "name": "DUO SPEARHEAD RYUKI 80S",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4525918157012/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918129002": {
+      "uid": "bl4525918129002",
+      "name": "DUO SPEARHEAD RYUKI I [1]",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4525918129002/",
       "shop": "BackLash",
       "stock": true
     },
@@ -7736,14 +7768,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918157166": {
-      "uid": "bl4525918157166",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918157166/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918102975": {
       "uid": "bl4525918102975",
       "name": "Duo Spearhead Ryuki 50SP Suspend [1]",
@@ -9376,14 +9400,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918176228": {
-      "uid": "bl4525918176228",
-      "name": "DUO　ONIMASU　110F",
-      "price": 2160,
-      "link": "https://www.backlash.co.jp/e/item/4525918176228/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918184322": {
       "uid": "bl4525918184322",
       "name": "Duo Onymas Kagura 77S",
@@ -9400,22 +9416,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918184353": {
-      "uid": "bl4525918184353",
-      "name": "DUO　ONIMASU　110F",
-      "price": 2070,
-      "link": "https://www.backlash.co.jp/e/item/4525918184353/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918145699": {
-      "uid": "bl4525918145699",
-      "name": "DUO SPEARHEAD RYUK [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145699/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918209018": {
       "uid": "bl4525918209018",
       "name": "DUO Onimasu Masakage 140F Kiryu",
@@ -9429,14 +9429,6 @@
       "name": "Duo x D3 Custom Lures Shinfuku Semi",
       "price": 1710,
       "link": "https://www.backlash.co.jp/e/item/4525918212063/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918145705": {
-      "uid": "bl4525918145705",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
       "shop": "BackLash",
       "stock": true
     },
@@ -9469,14 +9461,6 @@
       "name": "Duo Spearhead Caldera Lockback 24g",
       "price": 1692,
       "link": "https://www.backlash.co.jp/e/item/4525918190576/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918160159": {
-      "uid": "bl4525918160159",
-      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
-      "price": 1035,
-      "link": "https://www.backlash.co.jp/e/item/4525918160159/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30633,6 +30617,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T05:02:00+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• DUO SPEARHEAD RYUKI 80S\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4525918157012/\n\n• DUO SPEARHEAD RYUKI I [1]\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4525918129002/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T05:06:31+03:00"
 }
