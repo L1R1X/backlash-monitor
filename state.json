@@ -22080,14 +22080,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4549769257912": {
-      "uid": "bl4549769257912",
-      "name": "TIEMCO Morph 50SS",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4549769257912/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580764710552": {
       "uid": "bl4580764710552",
       "name": "1089 Kobo Reverse Slim 60SX",
@@ -30650,5 +30642,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-02T08:21:42+03:00"
+  "last_check": "2026-12-02T08:26:34+03:00"
 }
