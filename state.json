@@ -10776,14 +10776,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907457397": {
-      "uid": "bl4513907457397",
-      "name": "Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4513907457397/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4541014406021": {
       "uid": "bl4541014406021",
       "name": "Zip Baits Rigge Flat 50S Light Salt",
@@ -30088,14 +30080,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4511474148250": {
-      "uid": "bl4511474148250",
-      "name": "SMITH　TROUTIN’WAVY",
-      "price": 1450,
-      "link": "https://www.backlash.co.jp/e/item/4511474148250/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474151991": {
       "uid": "bl4511474151991",
       "name": "SMITH　TROUTIN’WAVY",
@@ -30650,5 +30634,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-02T07:11:42+03:00"
+  "last_check": "2026-12-02T07:16:32+03:00"
 }
