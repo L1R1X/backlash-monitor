@@ -184,6 +184,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632514260": {
+      "uid": "bl4573632514260",
+      "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573632514260/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573648243413": {
       "uid": "bl4573648243413",
       "name": "Naburaya 2WIN Double-Sided Plated Color",
@@ -949,14 +957,6 @@
       "name": "Rodio Craft NOA L 0.4g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151248561/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151254081": {
-      "uid": "bl4573151254081",
-      "name": "Rodio Craft Noah B (3.5g) 1091 x Peach Bison",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573151254081/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4792,6 +4792,54 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580838924120": {
+      "uid": "bl4580838924120",
+      "name": "[BackLash Exclusive] Sauribu Shaath Fe - Meister Color - BackLash Original Color",
+      "price": 583,
+      "link": "https://www.backlash.co.jp/e/item/4580838924120/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580838923901": {
+      "uid": "bl4580838923901",
+      "name": "[BackLash Exclusive] Sauribu Shaath Meister Color BackLash Original Color",
+      "price": 583,
+      "link": "https://www.backlash.co.jp/e/item/4580838923901/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573632513508": {
+      "uid": "bl4573632513508",
+      "name": "[BackLash Original Color] Rodio Craft Spoons (Various Types) BackLash Original Color Ryugen&26NG",
+      "price": 580,
+      "link": "https://www.backlash.co.jp/e/item/4573632513508/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729697625": {
+      "uid": "bl4511729697625",
+      "name": "[BACKLASH Original Color] Jackson Heko Heko Magic",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4511729697625/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671326161": {
+      "uid": "bl4582671326161",
+      "name": "Valkein Hydram F (Floating) Backlash Special Color 2025",
+      "price": 2000,
+      "link": "https://www.backlash.co.jp/e/item/4582671326161/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671321197": {
+      "uid": "bl4582671321197",
+      "name": "Valkein KUGA Nano Floating/Sinking Backlash Special Color 2024",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582671321197/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671316476": {
       "uid": "bl4582671316476",
       "name": "ValkeIN Hi Burst　Ajima Secret Color 0.4g",
@@ -5520,6 +5568,46 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582418097330": {
+      "uid": "bl4582418097330",
+      "name": "Jackall Tricolor GT 56SR-F Silver Yamame",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4582418097330/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582418097347": {
+      "uid": "bl4582418097347",
+      "name": "Jackall Tricolor GT 56SR-F Kim Ayu",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4582418097347/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582418097378": {
+      "uid": "bl4582418097378",
+      "name": "Jackall Tricolor GT 56SR-F Striped Ayu",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4582418097378/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582418097385": {
+      "uid": "bl4582418097385",
+      "name": "Jackall Tricolor GT 56SR-F Pearl Ayu",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4582418097385/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582418097477": {
+      "uid": "bl4582418097477",
+      "name": "Jackall Tricolor GT 56SR-F Lime Yamame",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4582418097477/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4560201620798": {
       "uid": "bl4560201620798",
       "name": "Recent X Lure Studio X Stick Lure",
@@ -5661,94 +5749,6 @@
       "name": "Rad Shivarly Locca 2.1g",
       "price": 550,
       "link": "https://www.backlash.co.jp/e/item/4570164761407/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570164760073": {
-      "uid": "bl4570164760073",
-      "name": "New Drawer Migthy 2.2g",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4570164760073/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589934350826": {
-      "uid": "bl4589934350826",
-      "name": "Valke IN Li-Worm [1]",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4589934350826/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562338621730": {
-      "uid": "bl4562338621730",
-      "name": "IVL　T-Gravits　50SD",
-      "price": 1368,
-      "link": "https://www.backlash.co.jp/e/item/4562338621730/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562338622430": {
-      "uid": "bl4562338622430",
-      "name": "Ivy line Tea Gravitz 36S",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4562338622430/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562338619461": {
-      "uid": "bl4562338619461",
-      "name": "IVLINE Spoon Pallet2",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4562338619461/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562338589412": {
-      "uid": "bl4562338589412",
-      "name": "IVLINE T-Gravits 50s Standard",
-      "price": 1368,
-      "link": "https://www.backlash.co.jp/e/item/4562338589412/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511729701315": {
-      "uid": "bl4511729701315",
-      "name": "Jackson Bottom Magic Monster",
-      "price": 1260,
-      "link": "https://www.backlash.co.jp/e/item/4511729701315/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4514447256273": {
-      "uid": "bl4514447256273",
-      "name": "Lucky Craft Micro Crappie DR 2 Hooks",
-      "price": 1260,
-      "link": "https://www.backlash.co.jp/e/item/4514447256273/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573648245516": {
-      "uid": "bl4573648245516",
-      "name": "Naburaya Venus 1.7g",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4573648245516/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671356397": {
-      "uid": "bl4582671356397",
-      "name": "[Total 18 colors]　Valkein High Burst 2.0g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4582671356397/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782399504": {
-      "uid": "bl4582782399504",
-      "name": "Fishing Area Taishaku Chibiccho Slow Sinking",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4582782399504/",
       "shop": "BackLash",
       "stock": true
     },
@@ -6053,14 +6053,6 @@
       "name": "Velvet Arts Daisy 0.4g",
       "price": 546,
       "link": "https://www.backlash.co.jp/e/item/4580790862171/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632514260": {
-      "uid": "bl4573632514260",
-      "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573632514260/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17176,51 +17168,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582418097330": {
-      "uid": "bl4582418097330",
-      "name": "Jackall Tricolor GT 56SR-F Silver Yamame",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4582418097330/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418097347": {
-      "uid": "bl4582418097347",
-      "name": "Jackall Tricolor GT 56SR-F Kim Ayu",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4582418097347/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418097378": {
-      "uid": "bl4582418097378",
-      "name": "Jackall Tricolor GT 56SR-F Striped Ayu",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4582418097378/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418097385": {
-      "uid": "bl4582418097385",
-      "name": "Jackall Tricolor GT 56SR-F Pearl Ayu",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4582418097385/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582418097415": {
       "uid": "bl4582418097415",
       "name": "Jackall Tricolor GT 56SR-F Tennessee",
       "price": 1422,
       "link": "https://www.backlash.co.jp/e/item/4582418097415/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418097477": {
-      "uid": "bl4582418097477",
-      "name": "Jackall Tricolor GT 56SR-F Lime Yamame",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4582418097477/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30417,6 +30369,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T13:22:19+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (6)</b>\n\n• [BackLash Exclusive] Sauribu Shaath Fe - Meister Color - BackLash Original Color\n  ¥583\n  https://www.backlash.co.jp/e/item/4580838924120/\n\n• [BackLash Exclusive] Sauribu Shaath Meister Color BackLash Original Color\n  ¥583\n  https://www.backlash.co.jp/e/item/4580838923901/\n\n• [BackLash Original Color] Rodio Craft Spoons (Various Types) BackLash Original Color Ryugen&amp;26NG\n  ¥580\n  https://www.backlash.co.jp/e/item/4573632513508/\n\n• [BACKLASH Original Color] Jackson Heko Heko Magic\n  ¥1,400\n  https://www.backlash.co.jp/e/item/4511729697625/\n\n• Valkein Hydram F (Floating) Backlash Special Color 2025\n  ¥2,000\n  https://www.backlash.co.jp/e/item/4582671326161/\n\n• Valkein KUGA Nano Floating/Sinking Backlash Special Color 2024\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4582671321197/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T13:26:29+03:00"
 }
