@@ -15352,6 +15352,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581505753": {
+      "uid": "bl4573581505753",
+      "name": "Rob Lure　 S-plug 1.8g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573581505753/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581507405": {
       "uid": "bl4573581507405",
       "name": "Rob Lure S-plug 2.2g",
@@ -30641,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T02:56:27+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rob Lure　 S-plug 1.8g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573581505753/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T03:02:12+03:00"
 }
