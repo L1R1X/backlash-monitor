@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151262482": {
+      "uid": "bl4573151262482",
+      "name": "Rodio Craft NOA S　1.4g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151262482/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151262536": {
       "uid": "bl4573151262536",
       "name": "Rodio Craft NOA　1.5g（3）",
@@ -5749,6 +5757,70 @@
       "name": "Fishing Area Taishaku Chibiccho Slow Sinking",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582782399504/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570164764736": {
+      "uid": "bl4570164764736",
+      "name": "New Drawer Banna 1.4g",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4570164764736/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570164764842": {
+      "uid": "bl4570164764842",
+      "name": "New Drawer Banna 1.7g",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4570164764842/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040691897": {
+      "uid": "bl4570040691897",
+      "name": "ALFRED ALFRED CLEAR ALF Injection 1091 Color 0.5g",
+      "price": 850,
+      "link": "https://www.backlash.co.jp/e/item/4570040691897/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040691972": {
+      "uid": "bl4570040691972",
+      "name": "ALFRED ALFRED CLEAR ALF Injection 1091 Color 1.3g",
+      "price": 950,
+      "link": "https://www.backlash.co.jp/e/item/4570040691972/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040691934": {
+      "uid": "bl4570040691934",
+      "name": "ALFRED ALFRED CLEAR ALF Injection 1091 Color 0.8g",
+      "price": 850,
+      "link": "https://www.backlash.co.jp/e/item/4570040691934/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571675030365": {
+      "uid": "bl4571675030365",
+      "name": "Hankl Zagger 65FM【2】",
+      "price": 1485,
+      "link": "https://www.backlash.co.jp/e/item/4571675030365/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl0036282159150": {
+      "uid": "bl0036282159150",
+      "name": "Abu Garcia Toby 21g",
+      "price": 765,
+      "link": "https://www.backlash.co.jp/e/item/0036282159150/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl0036282159051": {
+      "uid": "bl0036282159051",
+      "name": "Abu Garcia Toby 18g",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/0036282159051/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30577,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T13:06:34+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (9)</b>\n\n• Rodio Craft NOA S　1.4g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151262482/\n\n• New Drawer Banna 1.4g\n  ¥500\n  https://www.backlash.co.jp/e/item/4570164764736/\n\n• New Drawer Banna 1.7g\n  ¥500\n  https://www.backlash.co.jp/e/item/4570164764842/\n\n• ALFRED ALFRED CLEAR ALF Injection 1091 Color 0.5g\n  ¥850\n  https://www.backlash.co.jp/e/item/4570040691897/\n\n• ALFRED ALFRED CLEAR ALF Injection 1091 Color 1.3g\n  ¥950\n  https://www.backlash.co.jp/e/item/4570040691972/\n\n• ALFRED ALFRED CLEAR ALF Injection 1091 Color 0.8g\n  ¥850\n  https://www.backlash.co.jp/e/item/4570040691934/\n\n• Hankl Zagger 65FM【2】\n  ¥1,485\n  https://www.backlash.co.jp/e/item/4571675030365/\n\n• Abu Garcia Toby 21g\n  ¥765\n  https://www.backlash.co.jp/e/item/0036282159150/\n\n• Abu Garcia Toby 18g\n  ¥720\n  https://www.backlash.co.jp/e/item/0036282159051/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T13:11:40+03:00"
 }
