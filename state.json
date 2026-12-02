@@ -17976,14 +17976,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570089783775": {
-      "uid": "bl4570089783775",
-      "name": "Office Eucalyptus Mini kura HF",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4570089783775/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4550133543463": {
       "uid": "bl4550133543463",
       "name": "Daiwa Presso double clutch 45F1",
@@ -22080,6 +22072,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580764710552": {
+      "uid": "bl4580764710552",
+      "name": "1089 Kobo Reverse Slim 60SX",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580764710552/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907455799": {
       "uid": "bl4513907455799",
       "name": "Mukai Fishing Long 55EX",
@@ -25781,6 +25781,14 @@
       "name": "Forest M2 1091x Peach Bison 0.8g  #Green Chart",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4537628699607/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570089783775": {
+      "uid": "bl4570089783775",
+      "name": "Office Eucalyptus Mini kura HF",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4570089783775/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30641,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-02T10:16:42+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• 1089 Kobo Reverse Slim 60SX\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4580764710552/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-02T10:32:09+03:00"
 }
