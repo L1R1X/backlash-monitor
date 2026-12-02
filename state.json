@@ -22080,14 +22080,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580764710552": {
-      "uid": "bl4580764710552",
-      "name": "1089 Kobo Reverse Slim 60SX",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580764710552/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4513907455799": {
       "uid": "bl4513907455799",
       "name": "Mukai Fishing Long 55EX",
@@ -30650,5 +30642,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-02T10:11:27+03:00"
+  "last_check": "2026-12-02T10:16:42+03:00"
 }
