@@ -248,6 +248,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807327694": {
+      "uid": "bl4525807327694",
+      "name": "Jackall Timon MICRO PANICRA MR-SS",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807327694/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807327571": {
+      "uid": "bl4525807327571",
+      "name": "Jackall Timon Micro Panicra MR-F Rattle",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807327571/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393313384": {
       "uid": "bl4548393313384",
       "name": "DAYSPROUT DS BEVY VIBRATION 1091 colors 40?DAYSPROUT DS BEVY VIBRATION",
@@ -3085,14 +3109,6 @@
       "name": "Rodio Craft Fat Ussa Jr XS",
       "price": 1750,
       "link": "https://www.backlash.co.jp/e/item/4573632510347/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807327694": {
-      "uid": "bl4525807327694",
-      "name": "Jackall Timon MICRO PANICRA MR-SS",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807327694/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18840,14 +18856,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393318105": {
       "uid": "bl4548393318105",
       "name": "Disprout DS Baby Vibe 40mm Heroes Color",
@@ -30641,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-03T09:42:15+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Jackall Timon Micro Panicra MR-F Rattle\n  ¥1,287\n  https://www.backlash.co.jp/e/item/4525807327571/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-03T09:46:51+03:00"
 }
