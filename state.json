@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571675032390": {
+      "uid": "bl4571675032390",
+      "name": "[BACKLASH Original Color] HMKL ZAGGER 50B1",
+      "price": 1550,
+      "link": "https://www.backlash.co.jp/e/item/4571675032390/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393313384": {
       "uid": "bl4548393313384",
       "name": "DAYSPROUT DS BEVY VIBRATION 1091 colors 40?DAYSPROUT DS BEVY VIBRATION",
@@ -18832,14 +18840,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571675032390": {
-      "uid": "bl4571675032390",
-      "name": "[BACKLASH Original Color] HMKL ZAGGER 50B1",
-      "price": 1550,
-      "link": "https://www.backlash.co.jp/e/item/4571675032390/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4533625155603": {
       "uid": "bl4533625155603",
       "name": "Evergreen Crush Diver 40F",
@@ -30642,5 +30642,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T07:51:33+03:00"
+  "last_check": "2026-12-03T07:56:41+03:00"
 }
