@@ -13832,6 +13832,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562266932687": {
+      "uid": "bl4562266932687",
+      "name": "PTARMIGAN Cascade 45SSS",
+      "price": 1240,
+      "link": "https://www.backlash.co.jp/e/item/4562266932687/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4560265198332": {
       "uid": "bl4560265198332",
       "name": "Angler's Dream Bite Bikiners MIX Anglers Dream Bite",
@@ -23488,14 +23496,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4562266932687": {
-      "uid": "bl4562266932687",
-      "name": "PTARMIGAN Cascade 45SSS",
-      "price": 1240,
-      "link": "https://www.backlash.co.jp/e/item/4562266932687/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393319270": {
       "uid": "bl4548393319270",
       "name": "DAYSPROUT Pico ChatteCra DR-SS DAYSPROUT Pico ChatteCra [2]",
@@ -30666,5 +30666,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T11:56:36+03:00"
+  "last_check": "2026-12-03T12:02:44+03:00"
 }
