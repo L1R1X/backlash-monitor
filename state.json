@@ -21120,14 +21120,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918205911": {
-      "uid": "bl4525918205911",
-      "name": "duo Spearhead Ryuki 51S",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4525918205911/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918203450": {
       "uid": "bl4525918203450",
       "name": "Duo SPEARHEAD Ryuki 45S Abalone",
@@ -30666,5 +30658,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-04T01:41:26+03:00"
+  "last_check": "2026-12-04T01:46:43+03:00"
 }
