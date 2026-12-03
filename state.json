@@ -3024,14 +3024,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807327571": {
-      "uid": "bl4525807327571",
-      "name": "Jackall Timon Micro Panicra MR-F Rattle",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807327571/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151271446": {
       "uid": "bl4573151271446",
       "name": "Rodio Craft RC Drift Spin 27 0.7g",
@@ -24000,6 +23992,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907437641": {
+      "uid": "bl4513907437641",
+      "name": "Mukai Fishing SnaQ 26DR F Canta Collaboration Color",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4513907437641/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907446063": {
       "uid": "bl4513907446063",
       "name": "Mukai Fishing Pogocra 30DR Floating Ecstatic",
@@ -30641,6 +30641,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-03T06:21:43+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Mukai Fishing SnaQ 26DR F Canta Collaboration Color\n  ¥1,170\n  https://www.backlash.co.jp/e/item/4513907437641/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-03T06:26:33+03:00"
 }
