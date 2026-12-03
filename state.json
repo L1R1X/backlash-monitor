@@ -18832,6 +18832,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571675032390": {
+      "uid": "bl4571675032390",
+      "name": "[BACKLASH Original Color] HMKL ZAGGER 50B1",
+      "price": 1550,
+      "link": "https://www.backlash.co.jp/e/item/4571675032390/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4533625155603": {
       "uid": "bl4533625155603",
       "name": "Evergreen Crush Diver 40F",
@@ -23333,14 +23341,6 @@
       "name": "Lucky Craft x DAYSOROUT Chatakura DR",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4548393381529/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571675032390": {
-      "uid": "bl4571675032390",
-      "name": "[BACKLASH Original Color] HMKL ZAGGER 50B1",
-      "price": 1550,
-      "link": "https://www.backlash.co.jp/e/item/4571675032390/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30642,5 +30642,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T07:26:23+03:00"
+  "last_check": "2026-12-03T07:31:59+03:00"
 }
