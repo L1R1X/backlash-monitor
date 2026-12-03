@@ -216,6 +216,38 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4527938044006": {
+      "uid": "bl4527938044006",
+      "name": "WaterLand　Spoon wallet",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4527938044006/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4527938044105": {
+      "uid": "bl4527938044105",
+      "name": "WaterLand SPOON WALLET MEGA size",
+      "price": 2200,
+      "link": "https://www.backlash.co.jp/e/item/4527938044105/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4527938044044": {
+      "uid": "bl4527938044044",
+      "name": "WaterLand SPOON WALLET",
+      "price": 1700,
+      "link": "https://www.backlash.co.jp/e/item/4527938044044/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4527938044082": {
+      "uid": "bl4527938044082",
+      "name": "WaterLand SPOON WALLET XL size",
+      "price": 2000,
+      "link": "https://www.backlash.co.jp/e/item/4527938044082/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571385594829": {
       "uid": "bl4571385594829",
       "name": "Rodio Craft Jekyll Junior",
@@ -9984,14 +10016,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4527938044105": {
-      "uid": "bl4527938044105",
-      "name": "WaterLand SPOON WALLET MEGA size",
-      "price": 2200,
-      "link": "https://www.backlash.co.jp/e/item/4527938044105/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589454445293": {
       "uid": "bl4589454445293",
       "name": "KHOR FREA 1091 Color",
@@ -11693,22 +11717,6 @@
       "name": "God Hands MidRabin Dream collaboration color",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4582759113898/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4527938044044": {
-      "uid": "bl4527938044044",
-      "name": "WaterLand SPOON WALLET",
-      "price": 1700,
-      "link": "https://www.backlash.co.jp/e/item/4527938044044/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4527938044006": {
-      "uid": "bl4527938044006",
-      "name": "WaterLand　Spoon wallet",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4527938044006/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30641,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-03T03:41:48+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• WaterLand SPOON WALLET XL size\n  ¥2,000\n  https://www.backlash.co.jp/e/item/4527938044082/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-03T03:46:32+03:00"
 }
