@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474342504": {
       "uid": "bl4511474342504",
       "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
@@ -309,14 +317,6 @@
       "name": "Jackall Timon Micro Panicra MR-F Rattle",
       "price": 1287,
       "link": "https://www.backlash.co.jp/e/item/4525807327571/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30666,5 +30666,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T10:51:37+03:00"
+  "last_check": "2026-12-03T10:56:50+03:00"
 }
