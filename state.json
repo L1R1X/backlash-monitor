@@ -24000,6 +24000,38 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570084390022": {
+      "uid": "bl4570084390022",
+      "name": "STIGMATICS Stigma ST46N",
+      "price": 1000,
+      "link": "https://www.backlash.co.jp/e/item/4570084390022/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570084390039": {
+      "uid": "bl4570084390039",
+      "name": "STIGMATICS Insert IN40N",
+      "price": 900,
+      "link": "https://www.backlash.co.jp/e/item/4570084390039/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571420824270": {
+      "uid": "bl4571420824270",
+      "name": "HMKL K2 Minnow 40F",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4571420824270/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570068295008": {
+      "uid": "bl4570068295008",
+      "name": "FPB Lures Pesca Crafts Spoon Build Starter Kit",
+      "price": 23500,
+      "link": "https://www.backlash.co.jp/e/item/4570068295008/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570089780637": {
       "uid": "bl4570089780637",
       "name": "Office Eucalyptus B-Crash 1091 Color",
@@ -30617,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-03T05:21:47+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (4)</b>\n\n• STIGMATICS Stigma ST46N\n  ¥1,000\n  https://www.backlash.co.jp/e/item/4570084390022/\n\n• STIGMATICS Insert IN40N\n  ¥900\n  https://www.backlash.co.jp/e/item/4570084390039/\n\n• HMKL K2 Minnow 40F\n  ¥1,395\n  https://www.backlash.co.jp/e/item/4571420824270/\n\n• FPB Lures Pesca Crafts Spoon Build Starter Kit\n  ¥23,500\n  https://www.backlash.co.jp/e/item/4570068295008/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-03T05:26:51+03:00"
 }
