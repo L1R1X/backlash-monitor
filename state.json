@@ -18536,6 +18536,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918160135": {
       "uid": "bl4525918160135",
       "name": "DUO SPEARHEAD RYUKI SPIN [2]",
@@ -19101,14 +19109,6 @@
       "name": "DUO　SPEARHEAD RYUKI　95S",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4525918129163/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30650,5 +30650,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T05:36:34+03:00"
+  "last_check": "2026-12-03T05:42:00+03:00"
 }
