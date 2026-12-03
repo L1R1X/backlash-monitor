@@ -248,6 +248,38 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907459698": {
+      "uid": "bl4513907459698",
+      "name": "[BackLash Original Color] Mukai Pogo 38HS WG Meister Color BackLash Special Order",
+      "price": 1760,
+      "link": "https://www.backlash.co.jp/e/item/4513907459698/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582615658204": {
+      "uid": "bl4582615658204",
+      "name": "Undead Factory Baby Metacla 24 HFDR",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4582615658204/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582615657207": {
+      "uid": "bl4582615657207",
+      "name": "Undead Factory Rem 23FSR",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4582615657207/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447315925": {
+      "uid": "bl4514447315925",
+      "name": "[BACKLASH Original Color] Lucky Craft WAH 33F Meister Color （Backlash Custom Color）",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4514447315925/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807327694": {
       "uid": "bl4525807327694",
       "name": "Jackall Timon MICRO PANICRA MR-SS",
@@ -8448,14 +8480,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582615657207": {
-      "uid": "bl4582615657207",
-      "name": "Undead Factory Rem 23FSR",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4582615657207/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570027039254": {
       "uid": "bl4570027039254",
       "name": "ValkeIN HI-BURST  1091 Color  ValkeIN HI BURST",
@@ -9989,14 +10013,6 @@
       "name": "Disprout Moot 0.9g  DAYSPROUT",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4548393343015/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582615658204": {
-      "uid": "bl4582615658204",
-      "name": "Undead Factory Baby Metacla 24 HFDR",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4582615658204/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23984,14 +24000,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513473494529": {
-      "uid": "bl4513473494529",
-      "name": "Megabass　GH46 HUMPBACK",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4513473494529/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4513473512384": {
       "uid": "bl4513473512384",
       "name": "Megabass GT HARUZEMI",
@@ -30649,6 +30657,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-03T10:06:35+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• [BackLash Original Color] Mukai Pogo 38HS WG Meister Color BackLash Special Order\n  ¥1,760\n  https://www.backlash.co.jp/e/item/4513907459698/\n\n• [BACKLASH Original Color] Lucky Craft WAH 33F Meister Color （Backlash Custom Color）\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4514447315925/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-03T10:11:48+03:00"
 }
