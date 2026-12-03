@@ -24000,14 +24000,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907437641": {
-      "uid": "bl4513907437641",
-      "name": "Mukai Fishing SnaQ 26DR F Canta Collaboration Color",
-      "price": 1170,
-      "link": "https://www.backlash.co.jp/e/item/4513907437641/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4513907446063": {
       "uid": "bl4513907446063",
       "name": "Mukai Fishing Pogocra 30DR Floating Ecstatic",
@@ -30650,5 +30642,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T06:11:19+03:00"
+  "last_check": "2026-12-03T06:16:49+03:00"
 }
