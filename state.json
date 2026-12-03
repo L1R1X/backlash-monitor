@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474342504": {
+      "uid": "bl4511474342504",
+      "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
+      "price": 1540,
+      "link": "https://www.backlash.co.jp/e/item/4511474342504/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580838921570": {
+      "uid": "bl4580838921570",
+      "name": "[BackLash Original Color] Saurib Shars DM BackLash Special Order",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4580838921570/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907459698": {
       "uid": "bl4513907459698",
       "name": "[BackLash Original Color] Mukai Pogo 38HS WG Meister Color BackLash Special Order",
@@ -2749,14 +2765,6 @@
       "name": "Rodio Craft Ussa XS 1091 Color",
       "price": 1750,
       "link": "https://www.backlash.co.jp/e/item/4573151249339/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474342504": {
-      "uid": "bl4511474342504",
-      "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
-      "price": 1540,
-      "link": "https://www.backlash.co.jp/e/item/4511474342504/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5960,6 +5968,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582615659003": {
+      "uid": "bl4582615659003",
+      "name": "UNDEADFACTORY Metacra 27SSMR",
+      "price": 1485,
+      "link": "https://www.backlash.co.jp/e/item/4582615659003/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918205898": {
       "uid": "bl4525918205898",
       "name": "duo Spearhead Ryuki 46S",
@@ -7829,6 +7845,22 @@
       "name": "Shonan Zero R134 Jr　0.9g【1】",
       "price": 528,
       "link": "https://www.backlash.co.jp/e/item/5580109258069/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580568838612": {
+      "uid": "bl4580568838612",
+      "name": "UNDED FACTORY  GRIM 51FMJ",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4580568838612/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580568838469": {
+      "uid": "bl4580568838469",
+      "name": "UNDED FACTORY  GRIM 51FMJ",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4580568838469/",
       "shop": "BackLash",
       "stock": true
     },
@@ -9952,14 +9984,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580838921570": {
-      "uid": "bl4580838921570",
-      "name": "[BackLash Original Color] Saurib Shars DM BackLash Special Order",
-      "price": 530,
-      "link": "https://www.backlash.co.jp/e/item/4580838921570/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671338492": {
       "uid": "bl4582671338492",
       "name": "Valkein Hi-Burst 0.8g Backlash Custom Color",
@@ -10016,6 +10040,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582615655142": {
+      "uid": "bl4582615655142",
+      "name": "Undead Factory METACRA 27FDR",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4582615655142/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl5580109261342": {
       "uid": "bl5580109261342",
       "name": "M Cerise Studio Hangman Duck Taxidermy 62S",
@@ -10029,6 +10061,14 @@
       "name": "Rodeo Craft Jekyll S 1091 Color",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4573632510262/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580733006198": {
+      "uid": "bl4580733006198",
+      "name": "ARKITECT DEATH ROLL EXORDIVE Hero's Color",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580733006198/",
       "shop": "BackLash",
       "stock": true
     },
@@ -10552,6 +10592,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582615658808": {
+      "uid": "bl4582615658808",
+      "name": "Undead Factory Rem 23HFSR 1091 Color",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4582615658808/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589948264997": {
       "uid": "bl4589948264997",
       "name": "Halcyon System Hibupen Area",
@@ -11069,6 +11117,14 @@
       "name": "WaterLand　Almin",
       "price": 1000,
       "link": "https://www.backlash.co.jp/e/item/4527938053565/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582615657740": {
+      "uid": "bl4582615657740",
+      "name": "Undead Factory METACRA 27FMR",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4582615657740/",
       "shop": "BackLash",
       "stock": true
     },
@@ -11901,6 +11957,14 @@
       "name": "Daysprout x Ivy Line Belloga Bambi",
       "price": 1467,
       "link": "https://www.backlash.co.jp/e/item/4562338632347/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571382997708": {
+      "uid": "bl4571382997708",
+      "name": "AALGLATT  AG Crank 26 DR",
+      "price": 982,
+      "link": "https://www.backlash.co.jp/e/item/4571382997708/",
       "shop": "BackLash",
       "stock": true
     },
@@ -14629,6 +14693,14 @@
       "name": "Office eucalyptus Nei-Crank floating",
       "price": 1250,
       "link": "https://www.backlash.co.jp/e/item/4582493554735/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582615650017": {
+      "uid": "bl4582615650017",
+      "name": "UNDEAD FACTORY GRIM 51MJ",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4582615650017/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19752,14 +19824,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582615659003": {
-      "uid": "bl4582615659003",
-      "name": "UNDEADFACTORY Metacra 27SSMR",
-      "price": 1485,
-      "link": "https://www.backlash.co.jp/e/item/4582615659003/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918128920": {
       "uid": "bl4525918128920",
       "name": "DUO SPEARHEAD RYUKI [1]",
@@ -20480,22 +20544,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580568838612": {
-      "uid": "bl4580568838612",
-      "name": "UNDED FACTORY  GRIM 51FMJ",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4580568838612/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580568838469": {
-      "uid": "bl4580568838469",
-      "name": "UNDED FACTORY  GRIM 51FMJ",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4580568838469/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570089786547": {
       "uid": "bl4570089786547",
       "name": "1089 Kobo x Office Eucalyptus Sakasa Nyoro 60 FS   Eucalyptus Color",
@@ -21184,14 +21232,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582615655142": {
-      "uid": "bl4582615655142",
-      "name": "Undead Factory METACRA 27FDR",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4582615655142/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl5580109261359": {
       "uid": "bl5580109261359",
       "name": "M3S Kobo Hangman 50S Flat Side Aluminum",
@@ -21205,14 +21245,6 @@
       "name": "Mukai Fishing Quick 25 SR-F Limited Edition",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4513907447442/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580733006198": {
-      "uid": "bl4580733006198",
-      "name": "ARKITECT DEATH ROLL EXORDIVE Hero's Color",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580733006198/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21397,14 +21429,6 @@
       "name": "Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4513907457397/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582615658808": {
-      "uid": "bl4582615658808",
-      "name": "Undead Factory Rem 23HFSR 1091 Color",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4582615658808/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21781,14 +21805,6 @@
       "name": "ATTIC RANGE MASTER 60SW 70SW 85SW 1091 Color",
       "price": 2070,
       "link": "https://www.backlash.co.jp/e/item/4562340247669/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582615657740": {
-      "uid": "bl4582615657740",
-      "name": "Undead Factory METACRA 27FMR",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4582615657740/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22245,14 +22261,6 @@
       "name": "Mukai Fishing Tremo Slim 28MR Floating 1091 Color",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4513907452347/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571382997708": {
-      "uid": "bl4571382997708",
-      "name": "AALGLATT  AG Crank 26 DR",
-      "price": 982,
-      "link": "https://www.backlash.co.jp/e/item/4571382997708/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23656,14 +23664,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582615650017": {
-      "uid": "bl4582615650017",
-      "name": "UNDEAD FACTORY GRIM 51MJ",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4582615650017/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671315660": {
       "uid": "bl4582671315660",
       "name": "Valkein VALCYANOM",
@@ -23997,6 +23997,14 @@
       "name": "Mukai Fishing Smash 25MR SSWG Ecstatic Color",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4513907454372/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513473494529": {
+      "uid": "bl4513473494529",
+      "name": "Megabass　GH46 HUMPBACK",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4513473494529/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30657,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-03T10:26:22+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Megabass　GH46 HUMPBACK\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4513473494529/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-03T10:31:49+03:00"
 }
