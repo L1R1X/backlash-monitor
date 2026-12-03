@@ -200,14 +200,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447313747": {
-      "uid": "bl4514447313747",
-      "name": "[BACKLASH Original Color] Lucky Craft x Gate Medium Crappie GS2 Meister Color",
-      "price": 1760,
-      "link": "https://www.backlash.co.jp/e/item/4514447313747/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447299881": {
       "uid": "bl4514447299881",
       "name": "Lucky Craft Deep Crappie Treble Body Single Hook Specification Backlash Custom Color",
@@ -19304,6 +19296,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4514447313747": {
+      "uid": "bl4514447313747",
+      "name": "[BACKLASH Original Color] Lucky Craft x Gate Medium Crappie GS2 Meister Color",
+      "price": 1760,
+      "link": "https://www.backlash.co.jp/e/item/4514447313747/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907453931": {
       "uid": "bl4513907453931",
       "name": "Mukai Fishing Tremopogo 38HS WG (Heavy Sinking Lure with Glass Rattle) - Backlash Custom Color",
@@ -30666,5 +30666,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T18:21:35+03:00"
+  "last_check": "2026-12-03T18:26:29+03:00"
 }
