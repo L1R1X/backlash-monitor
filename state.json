@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570150695860": {
+      "uid": "bl4570150695860",
+      "name": "Anglers System Dohna Heros Color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4570150695860/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573265539340": {
       "uid": "bl4573265539340",
       "name": "FPB Lures Little Macco SS",
@@ -1365,14 +1373,6 @@
       "name": "Rodio Craft NOA 2.1g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151242156/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570150695860": {
-      "uid": "bl4570150695860",
-      "name": "Anglers System Dohna Heros Color",
-      "price": 590,
-      "link": "https://www.backlash.co.jp/e/item/4570150695860/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30666,5 +30666,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-03T13:06:18+03:00"
+  "last_check": "2026-12-03T13:11:39+03:00"
 }
