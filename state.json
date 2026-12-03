@@ -136,6 +136,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562208061895": {
+      "uid": "bl4562208061895",
+      "name": "Kahala KJ Jig Spinner",
+      "price": 405,
+      "link": "https://www.backlash.co.jp/e/item/4562208061895/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl0022677333601": {
       "uid": "bl0022677333601",
       "name": "Rapala Countdown Elite CDE35",
@@ -213,6 +221,14 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393313384": {
+      "uid": "bl4548393313384",
+      "name": "DAYSPROUT DS BEVY VIBRATION 1091 colors 40?DAYSPROUT DS BEVY VIBRATION",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4548393313384/",
       "shop": "BackLash",
       "stock": true
     },
@@ -1269,14 +1285,6 @@
       "name": "RodioCraft RC Drift Spin 42  2.0g【1】",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573151278773/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4548393313384": {
-      "uid": "bl4548393313384",
-      "name": "DAYSPROUT DS BEVY VIBRATION 1091 colors 40?DAYSPROUT DS BEVY VIBRATION",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4548393313384/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2984,6 +2992,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807327571": {
+      "uid": "bl4525807327571",
+      "name": "Jackall Timon Micro Panicra MR-F Rattle",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807327571/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151271446": {
       "uid": "bl4573151271446",
       "name": "Rodio Craft RC Drift Spin 27 0.7g",
@@ -3037,6 +3053,14 @@
       "name": "Rodio Craft Fat Ussa Jr XS",
       "price": 1750,
       "link": "https://www.backlash.co.jp/e/item/4573632510347/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807327694": {
+      "uid": "bl4525807327694",
+      "name": "Jackall Timon MICRO PANICRA MR-SS",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807327694/",
       "shop": "BackLash",
       "stock": true
     },
@@ -7072,6 +7096,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570089780309": {
+      "uid": "bl4570089780309",
+      "name": "Office eucalyptus B crush",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4570089780309/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573119916822": {
       "uid": "bl4573119916822",
       "name": "Naburaya 2win 2.0g",
@@ -7344,6 +7376,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573319704717": {
+      "uid": "bl4573319704717",
+      "name": "[All 16 colors] Angler's system ANSG Bucks shell 5.1g  Abalone spoon BUXSHELL",
+      "price": 774,
+      "link": "https://www.backlash.co.jp/e/item/4573319704717/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582277472262": {
       "uid": "bl4582277472262",
       "name": "[10 colors in total] Anglers System DOHNA 2.5g DOHNA [3]",
@@ -7357,6 +7397,14 @@
       "name": "Anglers System Dona 1.5g DOHNA [3]",
       "price": 486,
       "link": "https://www.backlash.co.jp/e/item/4582277472163/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582277485750": {
+      "uid": "bl4582277485750",
+      "name": "Anglers System RH Dohna 2.0g",
+      "price": 513,
+      "link": "https://www.backlash.co.jp/e/item/4582277485750/",
       "shop": "BackLash",
       "stock": true
     },
@@ -7477,6 +7525,14 @@
       "name": "1089 Kobo OK Bubbly Floating",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4580764711573/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511270815752": {
+      "uid": "bl4511270815752",
+      "name": "Neo Style B-Vibe 1.7g【2】",
+      "price": 620,
+      "link": "https://www.backlash.co.jp/e/item/4511270815752/",
       "shop": "BackLash",
       "stock": true
     },
@@ -10088,6 +10144,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511270825706": {
+      "uid": "bl4511270825706",
+      "name": "neoSTYLE B-Vibe 2.5g",
+      "price": 750,
+      "link": "https://www.backlash.co.jp/e/item/4511270825706/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4595431728174": {
       "uid": "bl4595431728174",
       "name": "Anchor Core Cerro Blank Set",
@@ -10864,6 +10928,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511270817954": {
+      "uid": "bl4511270817954",
+      "name": "Neo Style Premium-X 0.7g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4511270817954/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511270825287": {
+      "uid": "bl4511270825287",
+      "name": "neostyle Avo 0.4g",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4511270825287/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511270825119": {
+      "uid": "bl4511270825119",
+      "name": "neostyle Avo 0.2g",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4511270825119/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570164766662": {
       "uid": "bl4570164766662",
       "name": "Rad Shivali Saiga 0.55g・0.75g KIWAMI Color",
@@ -11397,6 +11485,14 @@
       "name": "Smith Still Area 48HF",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4511474321424/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4539625215477": {
+      "uid": "bl4539625215477",
+      "name": "ima sukari GHOST 43",
+      "price": 1392,
+      "link": "https://www.backlash.co.jp/e/item/4539625215477/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30505,6 +30601,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-03T04:52:20+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (12)</b>\n\n• Kahala KJ Jig Spinner\n  ¥405\n  https://www.backlash.co.jp/e/item/4562208061895/\n\n• Jackall Timon Micro Panicra MR-F Rattle\n  ¥1,287\n  https://www.backlash.co.jp/e/item/4525807327571/\n\n• Jackall Timon MICRO PANICRA MR-SS\n  ¥1,287\n  https://www.backlash.co.jp/e/item/4525807327694/\n\n• Office eucalyptus B crush\n  ¥495\n  https://www.backlash.co.jp/e/item/4570089780309/\n\n• [All 16 colors] Angler&#x27;s system ANSG Bucks shell 5.1g  Abalone spoon BUXSHELL\n  ¥774\n  https://www.backlash.co.jp/e/item/4573319704717/\n\n• Anglers System RH Dohna 2.0g\n  ¥513\n  https://www.backlash.co.jp/e/item/4582277485750/\n\n• Neo Style B-Vibe 1.7g【2】\n  ¥620\n  https://www.backlash.co.jp/e/item/4511270815752/\n\n• neoSTYLE B-Vibe 2.5g\n  ¥750\n  https://www.backlash.co.jp/e/item/4511270825706/\n\n• Neo Style Premium-X 0.7g\n  ¥600\n  https://www.backlash.co.jp/e/item/4511270817954/\n\n• neostyle Avo 0.4g\n  ¥500\n  https://www.backlash.co.jp/e/item/4511270825287/\n\n• neostyle Avo 0.2g\n  ¥500\n  https://www.backlash.co.jp/e/item/4511270825119/\n\n• ima sukari GHOST 43\n  ¥1,392\n  https://www.backlash.co.jp/e/item/4539625215477/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-03T04:56:18+03:00"
 }
