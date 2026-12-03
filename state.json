@@ -16712,14 +16712,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151270777": {
-      "uid": "bl4573151270777",
-      "name": "Rodio Craft Jekyll Jr. 2024 Signature Color",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573151270777/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl45731668298963": {
       "uid": "bl45731668298963",
       "name": "iJet Link iJet Sword 0.9g",
@@ -21120,6 +21112,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918205911": {
+      "uid": "bl4525918205911",
+      "name": "duo Spearhead Ryuki 51S",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4525918205911/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918203450": {
       "uid": "bl4525918203450",
       "name": "Duo SPEARHEAD Ryuki 45S Abalone",
@@ -24189,6 +24189,14 @@
       "name": "iJetLink DEKA Pitt Heroes Color",
       "price": 432,
       "link": "https://www.backlash.co.jp/e/item/4573166824156/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151270777": {
+      "uid": "bl4573151270777",
+      "name": "Rodio Craft Jekyll Jr. 2024 Signature Color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151270777/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30657,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-04T01:56:25+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• duo Spearhead Ryuki 51S\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4525918205911/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-04T02:02:09+03:00"
 }
