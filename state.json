@@ -8848,14 +8848,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573399362432": {
-      "uid": "bl4573399362432",
-      "name": "sauribu Shaath 2.3g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573399362432/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573399367529": {
       "uid": "bl4573399367529",
       "name": "sauribu Shaath 3.4g",
@@ -30666,5 +30658,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-04T08:11:43+03:00"
+  "last_check": "2026-12-04T08:16:27+03:00"
 }
