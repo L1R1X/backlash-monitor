@@ -240,6 +240,46 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474341040": {
+      "uid": "bl4511474341040",
+      "name": "SMITH Kurun Type2　1.5g",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4511474341040/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474340944": {
+      "uid": "bl4511474340944",
+      "name": "SMITH Kurun Type1 1.1g",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4511474340944/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573399369240": {
+      "uid": "bl4573399369240",
+      "name": "sauribu　Shaath　2.3g",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573399369240/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573399362432": {
+      "uid": "bl4573399362432",
+      "name": "sauribu Shaath 2.3g",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573399362432/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807327571": {
+      "uid": "bl4525807327571",
+      "name": "Jackall Timon Micro Panicra MR-F Rattle",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807327571/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632514260": {
       "uid": "bl4573632514260",
       "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
@@ -389,14 +429,6 @@
       "name": "Jackall Timon MICRO PANICRA MR-SS",
       "price": 1287,
       "link": "https://www.backlash.co.jp/e/item/4525807327694/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807327571": {
-      "uid": "bl4525807327571",
-      "name": "Jackall Timon Micro Panicra MR-F Rattle",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807327571/",
       "shop": "BackLash",
       "stock": true
     },
@@ -1888,14 +1920,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4533625149084": {
-      "uid": "bl4533625149084",
-      "name": "Evergreen Artisan Jet Beater 30",
-      "price": 1100,
-      "link": "https://www.backlash.co.jp/e/item/4533625149084/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4550133543500": {
       "uid": "bl4550133543500",
       "name": "Daiwa Presso double clutch 60F1【2】",
@@ -2669,14 +2693,6 @@
       "name": "Evergreen Namu 0.6g",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4533625152497/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474340944": {
-      "uid": "bl4511474340944",
-      "name": "SMITH Kurun Type1 1.1g",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4511474340944/",
       "shop": "BackLash",
       "stock": true
     },
@@ -12456,6 +12472,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4515744123176": {
+      "uid": "bl4515744123176",
+      "name": "Office Eucalyptus x Tackle House Mini Cicada S",
+      "price": 1450,
+      "link": "https://www.backlash.co.jp/e/item/4515744123176/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573119924117": {
+      "uid": "bl4573119924117",
+      "name": "Naburaya Chip Dream collaboration color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573119924117/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474336749": {
+      "uid": "bl4511474336749",
+      "name": "Smith Little ZURUBEE",
+      "price": 1080,
+      "link": "https://www.backlash.co.jp/e/item/4511474336749/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474336886": {
       "uid": "bl4511474336886",
       "name": "Smith Big ZURUBEE",
@@ -17229,6 +17269,30 @@
       "name": "Sea Label Provia SIG Series Hammered 18g",
       "price": 666,
       "link": "https://www.backlash.co.jp/e/item/4562438351582/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438356259": {
+      "uid": "bl4562438356259",
+      "name": "SSY LABEL Leeds 28g",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4562438356259/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438356617": {
+      "uid": "bl4562438356617",
+      "name": "SSY LABEL MODA Glamor 14g SIG color",
+      "price": 675,
+      "link": "https://www.backlash.co.jp/e/item/4562438356617/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438357300": {
+      "uid": "bl4562438357300",
+      "name": "SSY LABEL Provia Real Color 18g",
+      "price": 882,
+      "link": "https://www.backlash.co.jp/e/item/4562438357300/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30601,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-04T14:46:26+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (9)</b>\n\n• SMITH Kurun Type2　1.5g\n  ¥720\n  https://www.backlash.co.jp/e/item/4511474341040/\n\n• sauribu　Shaath　2.3g\n  ¥522\n  https://www.backlash.co.jp/e/item/4573399369240/\n\n• sauribu Shaath 2.3g\n  ¥522\n  https://www.backlash.co.jp/e/item/4573399362432/\n\n• Office Eucalyptus x Tackle House Mini Cicada S\n  ¥1,450\n  https://www.backlash.co.jp/e/item/4515744123176/\n\n• Naburaya Chip Dream collaboration color\n  ¥450\n  https://www.backlash.co.jp/e/item/4573119924117/\n\n• Smith Little ZURUBEE\n  ¥1,080\n  https://www.backlash.co.jp/e/item/4511474336749/\n\n• SSY LABEL Leeds 28g\n  ¥1,170\n  https://www.backlash.co.jp/e/item/4562438356259/\n\n• SSY LABEL MODA Glamor 14g SIG color\n  ¥675\n  https://www.backlash.co.jp/e/item/4562438356617/\n\n• SSY LABEL Provia Real Color 18g\n  ¥882\n  https://www.backlash.co.jp/e/item/4562438357300/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-04T14:52:09+03:00"
 }
