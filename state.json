@@ -11976,6 +11976,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4949146030952": {
+      "uid": "bl4949146030952",
+      "name": "Van Fook LL-13BL Leather Reach Pink 1.2g",
+      "price": 405,
+      "link": "https://www.backlash.co.jp/e/item/4949146030952/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4949146030983": {
       "uid": "bl4949146030983",
       "name": "Van Fook LL-16BL Leather Reach Brown 1.2g",
@@ -12469,14 +12477,6 @@
       "name": "Office Eucalyptus x Tackle House Mini Cicada S",
       "price": 1450,
       "link": "https://www.backlash.co.jp/e/item/4515744123176/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573119924117": {
-      "uid": "bl4573119924117",
-      "name": "Naburaya Chip Dream collaboration color",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573119924117/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22096,14 +22096,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4949146030952": {
-      "uid": "bl4949146030952",
-      "name": "Van Fook LL-13BL Leather Reach Pink 1.2g",
-      "price": 405,
-      "link": "https://www.backlash.co.jp/e/item/4949146030952/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4949146030976": {
       "uid": "bl4949146030976",
       "name": "Van Fook LL-15BL Leather Reach Green 1.2g",
@@ -30666,5 +30658,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-04T05:11:45+03:00"
+  "last_check": "2026-12-04T05:16:36+03:00"
 }
