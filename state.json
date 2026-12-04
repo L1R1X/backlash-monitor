@@ -12464,6 +12464,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573119924117": {
+      "uid": "bl4573119924117",
+      "name": "Naburaya Chip Dream collaboration color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573119924117/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474336749": {
+      "uid": "bl4511474336749",
+      "name": "Smith Little ZURUBEE",
+      "price": 1080,
+      "link": "https://www.backlash.co.jp/e/item/4511474336749/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474336886": {
       "uid": "bl4511474336886",
       "name": "Smith Big ZURUBEE",
@@ -17245,6 +17261,22 @@
       "name": "SSY LABEL Leeds 28g",
       "price": 1170,
       "link": "https://www.backlash.co.jp/e/item/4562438356259/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438356617": {
+      "uid": "bl4562438356617",
+      "name": "SSY LABEL MODA Glamor 14g SIG color",
+      "price": 675,
+      "link": "https://www.backlash.co.jp/e/item/4562438356617/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438357300": {
+      "uid": "bl4562438357300",
+      "name": "SSY LABEL Provia Real Color 18g",
+      "price": 882,
+      "link": "https://www.backlash.co.jp/e/item/4562438357300/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30617,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-04T10:26:17+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (4)</b>\n\n• Naburaya Chip Dream collaboration color\n  ¥450\n  https://www.backlash.co.jp/e/item/4573119924117/\n\n• Smith Little ZURUBEE\n  ¥1,080\n  https://www.backlash.co.jp/e/item/4511474336749/\n\n• SSY LABEL MODA Glamor 14g SIG color\n  ¥675\n  https://www.backlash.co.jp/e/item/4562438356617/\n\n• SSY LABEL Provia Real Color 18g\n  ¥882\n  https://www.backlash.co.jp/e/item/4562438357300/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-04T10:31:51+03:00"
 }
