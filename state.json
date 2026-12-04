@@ -240,27 +240,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573399362432": {
-      "uid": "bl4573399362432",
-      "name": "sauribu Shaath 2.3g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573399362432/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632514260": {
       "uid": "bl4573632514260",
       "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4573632514260/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573399369240": {
-      "uid": "bl4573399369240",
-      "name": "sauribu　Shaath　2.3g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573399369240/",
       "shop": "BackLash",
       "stock": true
     },
@@ -12480,22 +12464,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573119924117": {
-      "uid": "bl4573119924117",
-      "name": "Naburaya Chip Dream collaboration color",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573119924117/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474336749": {
-      "uid": "bl4511474336749",
-      "name": "Smith Little ZURUBEE",
-      "price": 1080,
-      "link": "https://www.backlash.co.jp/e/item/4511474336749/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474336886": {
       "uid": "bl4511474336886",
       "name": "Smith Big ZURUBEE",
@@ -17277,22 +17245,6 @@
       "name": "SSY LABEL Leeds 28g",
       "price": 1170,
       "link": "https://www.backlash.co.jp/e/item/4562438356259/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562438356617": {
-      "uid": "bl4562438356617",
-      "name": "SSY LABEL MODA Glamor 14g SIG color",
-      "price": 675,
-      "link": "https://www.backlash.co.jp/e/item/4562438356617/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562438357300": {
-      "uid": "bl4562438357300",
-      "name": "SSY LABEL Provia Real Color 18g",
-      "price": 882,
-      "link": "https://www.backlash.co.jp/e/item/4562438357300/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30666,5 +30618,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-04T10:21:38+03:00"
+  "last_check": "2026-12-04T10:26:17+03:00"
 }
