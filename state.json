@@ -4984,14 +4984,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4595058475512": {
-      "uid": "bl4595058475512",
-      "name": "Umimasu Craft Sea Trout Spiral Hunter Left Handed 1.5g",
-      "price": 900,
-      "link": "https://www.backlash.co.jp/e/item/4595058475512/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582782654894": {
       "uid": "bl4582782654894",
       "name": "[BackLash Original Color] Deep Paradox KID DADDY BackLash Special Order",
@@ -19960,6 +19952,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4595058475512": {
+      "uid": "bl4595058475512",
+      "name": "Umimasu Craft Sea Trout Spiral Hunter Left Handed 1.5g",
+      "price": 900,
+      "link": "https://www.backlash.co.jp/e/item/4595058475512/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4595058475505": {
       "uid": "bl4595058475505",
       "name": "Umimasu Craft Sea Trout Spiral Hunter Right Handed 1.5g",
@@ -30674,5 +30674,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-04T20:26:21+03:00"
+  "last_check": "2026-12-04T20:32:02+03:00"
 }
