@@ -240,6 +240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573399362432": {
+      "uid": "bl4573399362432",
+      "name": "sauribu Shaath 2.3g",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573399362432/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632514260": {
       "uid": "bl4573632514260",
       "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
@@ -30657,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-04T08:26:21+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• sauribu Shaath 2.3g\n  ¥522\n  https://www.backlash.co.jp/e/item/4573399362432/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-04T08:31:53+03:00"
 }
