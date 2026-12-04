@@ -12480,6 +12480,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573119924117": {
+      "uid": "bl4573119924117",
+      "name": "Naburaya Chip Dream collaboration color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573119924117/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474336749": {
       "uid": "bl4511474336749",
       "name": "Smith Little ZURUBEE",
@@ -13301,14 +13309,6 @@
       "name": "Forest Pal 2.5g 20 Light Pellets",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628146804/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146811": {
-      "uid": "bl4537628146811",
-      "name": "Forest Pal 2.5g 21 Olive Blue Glitter",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146811/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22864,6 +22864,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628146811": {
+      "uid": "bl4537628146811",
+      "name": "Forest Pal 2.5g 21 Olive Blue Glitter",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146811/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628147542": {
       "uid": "bl4537628147542",
       "name": "Forest Majora Mew 3.5g 04",
@@ -30657,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-04T05:26:35+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Naburaya Chip Dream collaboration color\n  ¥450\n  https://www.backlash.co.jp/e/item/4573119924117/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-04T05:32:06+03:00"
 }
