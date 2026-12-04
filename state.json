@@ -240,6 +240,70 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562299490666": {
+      "uid": "bl4562299490666",
+      "name": "ValkeIN Scheila 1.8g  [2]",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4562299490666/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582756423815": {
+      "uid": "bl4582756423815",
+      "name": "Sauribu Shaath 0.75g",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4582756423815/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807346152": {
+      "uid": "bl4525807346152",
+      "name": "Jackall TIMON KUROBALL 2.0g 1091 Color",
+      "price": 660,
+      "link": "https://www.backlash.co.jp/e/item/4525807346152/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570027013964": {
+      "uid": "bl4570027013964",
+      "name": "ValkeIN Li-Worm Nano'  ValkeIN Li-Worm Nano",
+      "price": 1512,
+      "link": "https://www.backlash.co.jp/e/item/4570027013964/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571385608625": {
+      "uid": "bl4571385608625",
+      "name": "Rodio Craft Blind Flanker",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571385608625/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580764716899": {
+      "uid": "bl4580764716899",
+      "name": "1089 Kobo Sakasa Nyoro Slim 45FS – 1091 Color Series",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580764716899/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4533625155689": {
+      "uid": "bl4533625155689",
+      "name": "[8 Colors Available] Evergreen Crush Diver FEvergreen Crush Diver F 52",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4533625155689/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151278773": {
+      "uid": "bl4573151278773",
+      "name": "RodioCraft RC Drift Spin 42  2.0g【1】",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151278773/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474341040": {
       "uid": "bl4511474341040",
       "name": "SMITH Kurun Type2　1.5g",
@@ -1504,14 +1568,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151278773": {
-      "uid": "bl4573151278773",
-      "name": "RodioCraft RC Drift Spin 42  2.0g【1】",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573151278773/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4562371543037": {
       "uid": "bl4562371543037",
       "name": "Kokonoe Lures Koko Nyoro chibi",
@@ -1560,14 +1616,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4533625155689": {
-      "uid": "bl4533625155689",
-      "name": "[8 Colors Available] Evergreen Crush Diver FEvergreen Crush Diver F 52",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4533625155689/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580764715274": {
       "uid": "bl4580764715274",
       "name": "1089 Kobo Sakasa Nyoro Slim 70XS",
@@ -1597,14 +1645,6 @@
       "name": "1089 Kobo Sakasa nyoro Slim 60XS",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4580764716226/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580764716899": {
-      "uid": "bl4580764716899",
-      "name": "1089 Kobo Sakasa Nyoro Slim 45FS – 1091 Color Series",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580764716899/",
       "shop": "BackLash",
       "stock": true
     },
@@ -1776,14 +1816,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571385608625": {
-      "uid": "bl4571385608625",
-      "name": "Rodio Craft Blind Flanker",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385608625/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571385608748": {
       "uid": "bl4571385608748",
       "name": "Rodio Craft Blind Flanker",
@@ -1885,14 +1917,6 @@
       "name": "PALMS Little Diner Powale",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4573435101087/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571675033366": {
-      "uid": "bl4571675033366",
-      "name": "HMKL ZAGGER 38 B1 HERO'S Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4571675033366/",
       "shop": "BackLash",
       "stock": true
     },
@@ -12245,14 +12269,6 @@
       "name": "Yarie Goat Star F Chubu Tournament Color",
       "price": 1450,
       "link": "https://www.backlash.co.jp/e/item/4511135833563/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562299490666": {
-      "uid": "bl4562299490666",
-      "name": "ValkeIN Scheila 1.8g  [2]",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4562299490666/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30649,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-04T15:11:25+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• Sauribu Shaath 0.75g\n  ¥522\n  https://www.backlash.co.jp/e/item/4582756423815/\n\n• Jackall TIMON KUROBALL 2.0g 1091 Color\n  ¥660\n  https://www.backlash.co.jp/e/item/4525807346152/\n\n• ValkeIN Li-Worm Nano&#x27;  ValkeIN Li-Worm Nano\n  ¥1,512\n  https://www.backlash.co.jp/e/item/4570027013964/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-04T15:16:47+03:00"
 }
