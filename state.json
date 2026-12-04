@@ -240,6 +240,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632514260": {
+      "uid": "bl4573632514260",
+      "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573632514260/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573399369240": {
+      "uid": "bl4573399369240",
+      "name": "sauribu　Shaath　2.3g",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573399369240/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570150695860": {
       "uid": "bl4570150695860",
       "name": "Anglers System Dohna Heros Color",
@@ -488,14 +504,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573632514260": {
-      "uid": "bl4573632514260",
-      "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573632514260/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573648243413": {
       "uid": "bl4573648243413",
       "name": "Naburaya 2WIN Double-Sided Plated Color",
@@ -549,14 +557,6 @@
       "name": "DUO　ONIMASU　110F",
       "price": 2070,
       "link": "https://www.backlash.co.jp/e/item/4525918184353/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573399369240": {
-      "uid": "bl4573399369240",
-      "name": "sauribu　Shaath　2.3g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573399369240/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30666,5 +30666,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-04T07:41:32+03:00"
+  "last_check": "2026-12-04T07:46:25+03:00"
 }
