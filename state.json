@@ -1920,6 +1920,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625149084": {
+      "uid": "bl4533625149084",
+      "name": "Evergreen Artisan Jet Beater 30",
+      "price": 1100,
+      "link": "https://www.backlash.co.jp/e/item/4533625149084/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4550133543500": {
       "uid": "bl4550133543500",
       "name": "Daiwa Presso double clutch 60F1【2】",
@@ -2248,27 +2256,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570027013964": {
-      "uid": "bl4570027013964",
-      "name": "ValkeIN Li-Worm Nano'  ValkeIN Li-Worm Nano",
-      "price": 1512,
-      "link": "https://www.backlash.co.jp/e/item/4570027013964/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571169084638": {
       "uid": "bl4571169084638",
       "name": "Rodio Craft Jekyll Junior",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571169084638/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807346152": {
-      "uid": "bl4525807346152",
-      "name": "Jackall TIMON KUROBALL 2.0g 1091 Color",
-      "price": 660,
-      "link": "https://www.backlash.co.jp/e/item/4525807346152/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5149,14 +5141,6 @@
       "name": "Golden Mean Light Riverfly Lure Set",
       "price": 808,
       "link": "https://www.backlash.co.jp/e/item/4931657021154/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582756423815": {
-      "uid": "bl4582756423815",
-      "name": "Sauribu Shaath 0.75g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4582756423815/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30665,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-04T14:56:24+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Evergreen Artisan Jet Beater 30\n  ¥1,100\n  https://www.backlash.co.jp/e/item/4533625149084/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-04T15:02:14+03:00"
 }
