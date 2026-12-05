@@ -1168,14 +1168,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151231099": {
-      "uid": "bl4573151231099",
-      "name": "Rodio Craft NOA Boss  1091 Color",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151231099/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571169083204": {
       "uid": "bl4571169083204",
       "name": "Rodio Craft NOA B 2.6g",
@@ -10605,14 +10597,6 @@
       "name": "VELVET ARTS forte 0.6g",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4580790860948/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570040691392": {
-      "uid": "bl4570040691392",
-      "name": "ALFRED CLEAR ALF 1.3g",
-      "price": 900,
-      "link": "https://www.backlash.co.jp/e/item/4570040691392/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30674,5 +30658,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-05T16:41:38+03:00"
+  "last_check": "2026-12-05T16:46:31+03:00"
 }
