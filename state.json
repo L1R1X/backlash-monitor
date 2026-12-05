@@ -21592,6 +21592,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573166818889": {
+      "uid": "bl4573166818889",
+      "name": "iJetLink　Mama Nico Scully",
+      "price": 3500,
+      "link": "https://www.backlash.co.jp/e/item/4573166818889/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447313723": {
       "uid": "bl4514447313723",
       "name": "Lucky Craft x Gate WAH 37F",
@@ -30665,6 +30673,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T20:56:19+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• iJetLink　Mama Nico Scully\n  ¥3,500\n  https://www.backlash.co.jp/e/item/4573166818889/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T21:02:03+03:00"
 }
