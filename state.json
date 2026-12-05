@@ -19160,6 +19160,46 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4549769190844": {
+      "uid": "bl4549769190844",
+      "name": "TIEMCO　Luray62S",
+      "price": 1485,
+      "link": "https://www.backlash.co.jp/e/item/4549769190844/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560243868011": {
+      "uid": "bl4560243868011",
+      "name": "AIMS SPLASH HEAD 140F",
+      "price": 2070,
+      "link": "https://www.backlash.co.jp/e/item/4560243868011/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133431746": {
+      "uid": "bl4550133431746",
+      "name": "Daiwa Presso Mega Poppin Bug",
+      "price": 1200,
+      "link": "https://www.backlash.co.jp/e/item/4550133431746/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729668793": {
+      "uid": "bl4511729668793",
+      "name": "Jackson Meteora 63mm",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4511729668793/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4905789173920": {
+      "uid": "bl4905789173920",
+      "name": "NORIES　Tulle",
+      "price": 405,
+      "link": "https://www.backlash.co.jp/e/item/4905789173920/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474148250": {
       "uid": "bl4511474148250",
       "name": "SMITH　TROUTIN’WAVY",
@@ -19613,38 +19653,6 @@
       "name": "RodioCraft RC Drift Spin 42  2.0g【2】",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573632514123/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589657112237": {
-      "uid": "bl4589657112237",
-      "name": "Alfred ALF Spoon  1.0g [2]",
-      "price": 650,
-      "link": "https://www.backlash.co.jp/e/item/4589657112237/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589657113883": {
-      "uid": "bl4589657113883",
-      "name": "Alfred Alf Spoon / ALF Spoon 2.5g 70G Ore Gold Laser",
-      "price": 750,
-      "link": "https://www.backlash.co.jp/e/item/4589657113883/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589657114088": {
-      "uid": "bl4589657114088",
-      "name": "Alfred Alfspoon 1.5g",
-      "price": 650,
-      "link": "https://www.backlash.co.jp/e/item/4589657114088/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570040672162": {
-      "uid": "bl4570040672162",
-      "name": "Alfred Alf Spoon / ALF Spoon 3.5g 70G Ore Gold Laser",
-      "price": 850,
-      "link": "https://www.backlash.co.jp/e/item/4570040672162/",
       "shop": "BackLash",
       "stock": true
     },
@@ -20229,14 +20237,6 @@
       "name": "Freex × Valkein Shine Ride Beat BackLash Meister Color",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4582671350425/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570040681386": {
-      "uid": "bl4570040681386",
-      "name": "ALFRED ALF Spoon Duralumin Series 3g",
-      "price": 850,
-      "link": "https://www.backlash.co.jp/e/item/4570040681386/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30633,6 +30633,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T14:21:33+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (5)</b>\n\n• TIEMCO　Luray62S\n  ¥1,485\n  https://www.backlash.co.jp/e/item/4549769190844/\n\n• AIMS SPLASH HEAD 140F\n  ¥2,070\n  https://www.backlash.co.jp/e/item/4560243868011/\n\n• Daiwa Presso Mega Poppin Bug\n  ¥1,200\n  https://www.backlash.co.jp/e/item/4550133431746/\n\n• Jackson Meteora 63mm\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4511729668793/\n\n• NORIES　Tulle\n  ¥405\n  https://www.backlash.co.jp/e/item/4905789173920/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T14:26:10+03:00"
 }
