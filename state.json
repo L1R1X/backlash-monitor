@@ -1920,6 +1920,38 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589657112237": {
+      "uid": "bl4589657112237",
+      "name": "Alfred ALF Spoon  1.0g [2]",
+      "price": 650,
+      "link": "https://www.backlash.co.jp/e/item/4589657112237/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589657113883": {
+      "uid": "bl4589657113883",
+      "name": "Alfred Alf Spoon / ALF Spoon 2.5g 70G Ore Gold Laser",
+      "price": 750,
+      "link": "https://www.backlash.co.jp/e/item/4589657113883/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589657114088": {
+      "uid": "bl4589657114088",
+      "name": "Alfred Alfspoon 1.5g",
+      "price": 650,
+      "link": "https://www.backlash.co.jp/e/item/4589657114088/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040672162": {
+      "uid": "bl4570040672162",
+      "name": "Alfred Alf Spoon / ALF Spoon 3.5g 70G Ore Gold Laser",
+      "price": 850,
+      "link": "https://www.backlash.co.jp/e/item/4570040672162/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580847002383": {
       "uid": "bl4580847002383",
       "name": "Rob Lure Barbie Girl F Taniyama Color",
@@ -6269,6 +6301,14 @@
       "name": "Ring Star Dream Master Area HDA-1500SD Heros color",
       "price": 1800,
       "link": "https://www.backlash.co.jp/e/item/4562389248221/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040681386": {
+      "uid": "bl4570040681386",
+      "name": "ALFRED ALF Spoon Duralumin Series 3g",
+      "price": 850,
+      "link": "https://www.backlash.co.jp/e/item/4570040681386/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30633,6 +30673,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T14:26:10+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (5)</b>\n\n• Alfred ALF Spoon  1.0g [2]\n  ¥650\n  https://www.backlash.co.jp/e/item/4589657112237/\n\n• Alfred Alf Spoon / ALF Spoon 2.5g 70G Ore Gold Laser\n  ¥750\n  https://www.backlash.co.jp/e/item/4589657113883/\n\n• Alfred Alfspoon 1.5g\n  ¥650\n  https://www.backlash.co.jp/e/item/4589657114088/\n\n• Alfred Alf Spoon / ALF Spoon 3.5g 70G Ore Gold Laser\n  ¥850\n  https://www.backlash.co.jp/e/item/4570040672162/\n\n• ALFRED ALF Spoon Duralumin Series 3g\n  ¥850\n  https://www.backlash.co.jp/e/item/4570040681386/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T14:31:59+03:00"
 }
