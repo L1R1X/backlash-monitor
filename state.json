@@ -248,6 +248,54 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807346152": {
+      "uid": "bl4525807346152",
+      "name": "Jackall TIMON KUROBALL 2.0g 1091 Color",
+      "price": 660,
+      "link": "https://www.backlash.co.jp/e/item/4525807346152/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582418095350": {
+      "uid": "bl4582418095350",
+      "name": "Jackall TIMON KUROBALL 2.0g",
+      "price": 594,
+      "link": "https://www.backlash.co.jp/e/item/4582418095350/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807317978": {
+      "uid": "bl4525807317978",
+      "name": "TIMON Kuro Ball Gamma 2.0g",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4525807317978/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807323160": {
+      "uid": "bl4525807323160",
+      "name": "TIMON Kuro Ball Gamma 2.5g",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4525807323160/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573581515042": {
+      "uid": "bl4573581515042",
+      "name": "Rob Lure Mecha Babel Ver.1 0.5g",
+      "price": 810,
+      "link": "https://www.backlash.co.jp/e/item/4573581515042/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582493555404": {
+      "uid": "bl4582493555404",
+      "name": "Office Eucalyptus Lure Catcher Evolution (Lure Retrieval Machine)",
+      "price": 1340,
+      "link": "https://www.backlash.co.jp/e/item/4582493555404/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589873942489": {
       "uid": "bl4589873942489",
       "name": "ValkeIN Gyro Hook  Ride 50 pieces",
@@ -317,14 +365,6 @@
       "name": "Sauribu Shaath 0.75g",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4582756423815/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807346152": {
-      "uid": "bl4525807346152",
-      "name": "Jackall TIMON KUROBALL 2.0g 1091 Color",
-      "price": 660,
-      "link": "https://www.backlash.co.jp/e/item/4525807346152/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4528,14 +4568,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807317978": {
-      "uid": "bl4525807317978",
-      "name": "TIMON Kuro Ball Gamma 2.0g",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4525807317978/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582418098498": {
       "uid": "bl4582418098498",
       "name": "Jackall Timmon  Metal Black Ball 3.5g  Jackall TIMON METAL KUROBALL",
@@ -4557,22 +4589,6 @@
       "name": "JACKALL　TIMON KUROBALL",
       "price": 720,
       "link": "https://www.backlash.co.jp/e/item/4525807243581/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418095350": {
-      "uid": "bl4582418095350",
-      "name": "Jackall TIMON KUROBALL 2.0g",
-      "price": 594,
-      "link": "https://www.backlash.co.jp/e/item/4582418095350/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807323160": {
-      "uid": "bl4525807323160",
-      "name": "TIMON Kuro Ball Gamma 2.5g",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4525807323160/",
       "shop": "BackLash",
       "stock": true
     },
@@ -6704,22 +6720,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570027039506": {
-      "uid": "bl4570027039506",
-      "name": "ValkeIN Servant Spear",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4570027039506/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671316124": {
-      "uid": "bl4582671316124",
-      "name": "ValkeIN Servant Spear",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4582671316124/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671297515": {
       "uid": "bl4582671297515",
       "name": "ValkeIN Servant Spear",
@@ -8685,14 +8685,6 @@
       "name": "Office Eucalyptus x Lucky Craft Deep Cra-pea LCMAX Slow Sinking",
       "price": 1200,
       "link": "https://www.backlash.co.jp/e/item/4514447316069/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573581515042": {
-      "uid": "bl4573581515042",
-      "name": "Rob Lure Mecha Babel Ver.1 0.5g",
-      "price": 810,
-      "link": "https://www.backlash.co.jp/e/item/4573581515042/",
       "shop": "BackLash",
       "stock": true
     },
@@ -14392,14 +14384,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4974105062200": {
-      "uid": "bl4974105062200",
-      "name": "Burns LD Twitcher 55",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4974105062200/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4997223510606": {
       "uid": "bl4997223510606",
       "name": "Cross Factor Psyco Area Spoon Set 1g",
@@ -15341,14 +15325,6 @@
       "name": "ValkeIN Scheila 1.2g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4582671336085/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582493555404": {
-      "uid": "bl4582493555404",
-      "name": "Office Eucalyptus Lure Catcher Evolution (Lure Retrieval Machine)",
-      "price": 1340,
-      "link": "https://www.backlash.co.jp/e/item/4582493555404/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30674,5 +30650,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-05T13:41:40+03:00"
+  "last_check": "2026-12-05T13:46:36+03:00"
 }
