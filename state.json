@@ -17840,14 +17840,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4550133432286": {
-      "uid": "bl4550133432286",
-      "name": "Daiwa  Presso Ratlin Poppin Bug",
-      "price": 1080,
-      "link": "https://www.backlash.co.jp/e/item/4550133432286/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4544565006306": {
       "uid": "bl4544565006306",
       "name": "Deps Circuit Vibe TM 1091 Color",
@@ -30666,5 +30658,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-05T13:51:25+03:00"
+  "last_check": "2026-12-05T13:56:23+03:00"
 }
