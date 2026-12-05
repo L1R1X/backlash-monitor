@@ -19200,14 +19200,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4550133431746": {
-      "uid": "bl4550133431746",
-      "name": "Daiwa Presso Mega Poppin Bug",
-      "price": 1200,
-      "link": "https://www.backlash.co.jp/e/item/4550133431746/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511729668793": {
       "uid": "bl4511729668793",
       "name": "Jackson Meteora 63mm",
@@ -30674,5 +30666,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-05T18:41:35+03:00"
+  "last_check": "2026-12-05T18:46:24+03:00"
 }
