@@ -19560,6 +19560,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151231099": {
+      "uid": "bl4573151231099",
+      "name": "Rodio Craft NOA Boss  1091 Color",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151231099/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151255972": {
       "uid": "bl4573151255972",
       "name": "Rodio Craft　NOA S 1.0g",
@@ -21413,6 +21421,14 @@
       "name": "Naburaya Chip Air 0.4g BackLash Special Color",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4573119929754/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040691392": {
+      "uid": "bl4570040691392",
+      "name": "ALFRED CLEAR ALF 1.3g",
+      "price": 900,
+      "link": "https://www.backlash.co.jp/e/item/4570040691392/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30657,6 +30673,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T16:51:17+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Rodio Craft NOA Boss  1091 Color\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151231099/\n\n• ALFRED CLEAR ALF 1.3g\n  ¥900\n  https://www.backlash.co.jp/e/item/4570040691392/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T16:56:16+03:00"
 }
