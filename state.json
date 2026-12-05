@@ -17008,14 +17008,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573119914774": {
-      "uid": "bl4573119914774",
-      "name": "Naburaya　ACCURACY　1091COLOR",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573119914774/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573119904515": {
       "uid": "bl4573119904515",
       "name": "Naburaya Exceed 2.0g",
@@ -17277,6 +17269,14 @@
       "name": "SSY LABEL Provia BONE COLOR 12g",
       "price": 684,
       "link": "https://www.backlash.co.jp/e/item/4562438356853/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438356792": {
+      "uid": "bl4562438356792",
+      "name": "SSY LABEL Provia BONE COLOR 10g",
+      "price": 684,
+      "link": "https://www.backlash.co.jp/e/item/4562438356792/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23032,6 +23032,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589657112329": {
+      "uid": "bl4589657112329",
+      "name": "Alfred Alf Spoon / ALF Spoon 1.8g 70G Ore Gold Laser",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4589657112329/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582692470379": {
       "uid": "bl4582692470379",
       "name": "NomadicCode Baster Asian Glow Color",
@@ -24205,6 +24213,14 @@
       "name": "New Drawer Banna Uchoten",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4573101635687/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573119914774": {
+      "uid": "bl4573119914774",
+      "name": "Naburaya　ACCURACY　1091COLOR",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573119914774/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30657,6 +30673,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T18:56:16+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• SSY LABEL Provia BONE COLOR 10g\n  ¥684\n  https://www.backlash.co.jp/e/item/4562438356792/\n\n• Alfred Alf Spoon / ALF Spoon 1.8g 70G Ore Gold Laser\n  ¥550\n  https://www.backlash.co.jp/e/item/4589657112329/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T19:02:07+03:00"
 }
