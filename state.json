@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589873942489": {
+      "uid": "bl4589873942489",
+      "name": "ValkeIN Gyro Hook  Ride 50 pieces",
+      "price": 1300,
+      "link": "https://www.backlash.co.jp/e/item/4589873942489/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589873970499": {
+      "uid": "bl4589873970499",
+      "name": "ValkeIN Gyro Hook  Fluorine 50 pieces",
+      "price": 1280,
+      "link": "https://www.backlash.co.jp/e/item/4589873970499/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838923765": {
       "uid": "bl4580838923765",
       "name": "DaySprout x Sauribu Pico Eagle Player F G2",
@@ -14621,22 +14637,6 @@
       "name": "Ray Tune DP90R Mark 3",
       "price": 4800,
       "link": "https://www.backlash.co.jp/e/item/4589908320107/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589873970499": {
-      "uid": "bl4589873970499",
-      "name": "ValkeIN Gyro Hook  Fluorine 50 pieces",
-      "price": 1280,
-      "link": "https://www.backlash.co.jp/e/item/4589873970499/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589873942489": {
-      "uid": "bl4589873942489",
-      "name": "ValkeIN Gyro Hook  Ride 50 pieces",
-      "price": 1300,
-      "link": "https://www.backlash.co.jp/e/item/4589873942489/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30674,5 +30674,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-05T13:21:27+03:00"
+  "last_check": "2026-12-05T13:26:43+03:00"
 }
