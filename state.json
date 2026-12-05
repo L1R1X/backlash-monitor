@@ -1,5 +1,13 @@
 {
   "items": {
+    "bl4580838923741": {
+      "uid": "bl4580838923741",
+      "name": "DaySprout x Sauribu Eagle Player 50 Slim / GJ",
+      "price": 1347,
+      "link": "https://www.backlash.co.jp/e/item/4580838923741/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393350327": {
       "uid": "bl4548393350327",
       "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
@@ -237,6 +245,22 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580838923789": {
+      "uid": "bl4580838923789",
+      "name": "DAYSPROUT x Sauribu Pico Eagle Player F",
+      "price": 1347,
+      "link": "https://www.backlash.co.jp/e/item/4580838923789/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580838923765": {
+      "uid": "bl4580838923765",
+      "name": "DaySprout x Sauribu Pico Eagle Player F G2",
+      "price": 1347,
+      "link": "https://www.backlash.co.jp/e/item/4580838923765/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17256,30 +17280,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4562438351407": {
-      "uid": "bl4562438351407",
-      "name": "Sea Label Provia SIG Series Hammered 10g",
-      "price": 612,
-      "link": "https://www.backlash.co.jp/e/item/4562438351407/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562438351582": {
-      "uid": "bl4562438351582",
-      "name": "Sea Label Provia SIG Series Hammered 18g",
-      "price": 666,
-      "link": "https://www.backlash.co.jp/e/item/4562438351582/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562438356259": {
-      "uid": "bl4562438356259",
-      "name": "SSY LABEL Leeds 28g",
-      "price": 1170,
-      "link": "https://www.backlash.co.jp/e/item/4562438356259/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4562438356617": {
       "uid": "bl4562438356617",
       "name": "SSY LABEL MODA Glamor 14g SIG color",
@@ -30649,6 +30649,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T10:21:42+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• DaySprout x Sauribu Eagle Player 50 Slim / GJ\n  ¥1,347\n  https://www.backlash.co.jp/e/item/4580838923741/\n\n• DAYSPROUT x Sauribu Pico Eagle Player F\n  ¥1,347\n  https://www.backlash.co.jp/e/item/4580838923789/\n\n• DaySprout x Sauribu Pico Eagle Player F G2\n  ¥1,347\n  https://www.backlash.co.jp/e/item/4580838923765/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T10:26:35+03:00"
 }
