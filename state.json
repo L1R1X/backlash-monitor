@@ -19272,14 +19272,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580838923741": {
-      "uid": "bl4580838923741",
-      "name": "DaySprout x Sauribu Eagle Player 50 Slim / GJ",
-      "price": 1347,
-      "link": "https://www.backlash.co.jp/e/item/4580838923741/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4560201628145": {
       "uid": "bl4560201628145",
       "name": "Recent X Lure Workshop Guru Guru X Abalone paste 1.4g RECENT",
@@ -20021,22 +20013,6 @@
       "name": "RodioCraft RC Drift Spin 32 1.0g 【1】",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573151278780/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580838923789": {
-      "uid": "bl4580838923789",
-      "name": "DAYSPROUT x Sauribu Pico Eagle Player F",
-      "price": 1347,
-      "link": "https://www.backlash.co.jp/e/item/4580838923789/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580838923765": {
-      "uid": "bl4580838923765",
-      "name": "DaySprout x Sauribu Pico Eagle Player F G2",
-      "price": 1347,
-      "link": "https://www.backlash.co.jp/e/item/4580838923765/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30674,5 +30650,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-05T10:11:55+03:00"
+  "last_check": "2026-12-05T10:16:31+03:00"
 }
