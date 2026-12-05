@@ -17280,6 +17280,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562438351407": {
+      "uid": "bl4562438351407",
+      "name": "Sea Label Provia SIG Series Hammered 10g",
+      "price": 612,
+      "link": "https://www.backlash.co.jp/e/item/4562438351407/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438351582": {
+      "uid": "bl4562438351582",
+      "name": "Sea Label Provia SIG Series Hammered 18g",
+      "price": 666,
+      "link": "https://www.backlash.co.jp/e/item/4562438351582/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562438356259": {
+      "uid": "bl4562438356259",
+      "name": "SSY LABEL Leeds 28g",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4562438356259/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562438356617": {
       "uid": "bl4562438356617",
       "name": "SSY LABEL MODA Glamor 14g SIG color",
@@ -30649,6 +30673,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T10:31:35+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• Sea Label Provia SIG Series Hammered 10g\n  ¥612\n  https://www.backlash.co.jp/e/item/4562438351407/\n\n• Sea Label Provia SIG Series Hammered 18g\n  ¥666\n  https://www.backlash.co.jp/e/item/4562438351582/\n\n• SSY LABEL Leeds 28g\n  ¥1,170\n  https://www.backlash.co.jp/e/item/4562438356259/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T10:36:20+03:00"
 }
