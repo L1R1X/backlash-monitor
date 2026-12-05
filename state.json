@@ -6720,6 +6720,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570027039506": {
+      "uid": "bl4570027039506",
+      "name": "ValkeIN Servant Spear",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4570027039506/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671316124": {
+      "uid": "bl4582671316124",
+      "name": "ValkeIN Servant Spear",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4582671316124/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671297515": {
       "uid": "bl4582671297515",
       "name": "ValkeIN Servant Spear",
@@ -12048,14 +12064,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4550133555824": {
-      "uid": "bl4550133555824",
-      "name": "Daiwa Presso Wabukura Jr. 25F SR",
-      "price": 1120,
-      "link": "https://www.backlash.co.jp/e/item/4550133555824/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4527938066350": {
       "uid": "bl4527938066350",
       "name": "Waterland Jark Sonic 100S",
@@ -14381,6 +14389,14 @@
       "name": "Burns LD Twitcher 45",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4974105062002/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4974105062200": {
+      "uid": "bl4974105062200",
+      "name": "Burns LD Twitcher 55",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4974105062200/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30649,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T13:46:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• ValkeIN Servant Spear\n  ¥450\n  https://www.backlash.co.jp/e/item/4570027039506/\n\n• ValkeIN Servant Spear\n  ¥477\n  https://www.backlash.co.jp/e/item/4582671316124/\n\n• Burns LD Twitcher 55\n  ¥1,440\n  https://www.backlash.co.jp/e/item/4974105062200/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T13:51:25+03:00"
 }
