@@ -248,6 +248,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4550133432286": {
+      "uid": "bl4550133432286",
+      "name": "Daiwa  Presso Ratlin Poppin Bug",
+      "price": 1080,
+      "link": "https://www.backlash.co.jp/e/item/4550133432286/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133656897": {
+      "uid": "bl4550133656897",
+      "name": "Daiwa Presso Rattlin Wake Bug 28HF",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4550133656897/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550133555824": {
+      "uid": "bl4550133555824",
+      "name": "Daiwa Presso Wabukura Jr. 25F SR",
+      "price": 1120,
+      "link": "https://www.backlash.co.jp/e/item/4550133555824/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807346152": {
       "uid": "bl4525807346152",
       "name": "Jackall TIMON KUROBALL 2.0g 1091 Color",
@@ -12685,14 +12709,6 @@
       "name": "NORIES Rice 30",
       "price": 1080,
       "link": "https://www.backlash.co.jp/e/item/4905789112622/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4550133656897": {
-      "uid": "bl4550133656897",
-      "name": "Daiwa Presso Rattlin Wake Bug 28HF",
-      "price": 1170,
-      "link": "https://www.backlash.co.jp/e/item/4550133656897/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30657,6 +30673,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-05T14:06:28+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Daiwa  Presso Ratlin Poppin Bug\n  ¥1,080\n  https://www.backlash.co.jp/e/item/4550133432286/\n\n• Daiwa Presso Wabukura Jr. 25F SR\n  ¥1,120\n  https://www.backlash.co.jp/e/item/4550133555824/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-05T14:11:30+03:00"
 }
