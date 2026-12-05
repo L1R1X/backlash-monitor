@@ -19160,46 +19160,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4549769190844": {
-      "uid": "bl4549769190844",
-      "name": "TIEMCO　Luray62S",
-      "price": 1485,
-      "link": "https://www.backlash.co.jp/e/item/4549769190844/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4560243868011": {
-      "uid": "bl4560243868011",
-      "name": "AIMS SPLASH HEAD 140F",
-      "price": 2070,
-      "link": "https://www.backlash.co.jp/e/item/4560243868011/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4550133431746": {
-      "uid": "bl4550133431746",
-      "name": "Daiwa Presso Mega Poppin Bug",
-      "price": 1200,
-      "link": "https://www.backlash.co.jp/e/item/4550133431746/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511729668793": {
-      "uid": "bl4511729668793",
-      "name": "Jackson Meteora 63mm",
-      "price": 1650,
-      "link": "https://www.backlash.co.jp/e/item/4511729668793/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4905789173920": {
-      "uid": "bl4905789173920",
-      "name": "NORIES　Tulle",
-      "price": 405,
-      "link": "https://www.backlash.co.jp/e/item/4905789173920/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474148250": {
       "uid": "bl4511474148250",
       "name": "SMITH　TROUTIN’WAVY",
@@ -30674,5 +30634,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-05T14:11:30+03:00"
+  "last_check": "2026-12-05T14:16:42+03:00"
 }
