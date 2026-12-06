@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581515615": {
+      "uid": "bl4573581515615",
+      "name": "Rob lure Babel V3 1.1g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573581515615/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581504497": {
       "uid": "bl4573581504497",
       "name": "Rob Lure Babel Ace Shimokin devised color",
@@ -8877,14 +8885,6 @@
       "name": "ValkeIN HI-BURST  1091 Color  ValkeIN HI BURST",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4570027039254/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385604078": {
-      "uid": "bl4571385604078",
-      "name": "Rodio Craft MOCA DR 2Hook  DR-SS",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4571385604078/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30673,6 +30673,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-06T12:36:09+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rob lure Babel V3 1.1g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573581515615/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-06T12:41:34+03:00"
 }
