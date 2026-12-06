@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581512423": {
+      "uid": "bl4573581512423",
+      "name": "Rob Lure Babel V3 0.38g 0.8g Lazy Series",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573581512423/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581504596": {
       "uid": "bl4573581504596",
       "name": "Rob Lure Babel WZ Zero Shimokin devised color",
@@ -30673,6 +30681,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-06T13:21:48+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rob Lure Babel V3 0.38g 0.8g Lazy Series\n  ¥495\n  https://www.backlash.co.jp/e/item/4573581512423/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-06T13:26:35+03:00"
 }
