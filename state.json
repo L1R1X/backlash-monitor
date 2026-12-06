@@ -1504,14 +1504,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151254081": {
-      "uid": "bl4573151254081",
-      "name": "Rodio Craft Noah B (3.5g) 1091 x Peach Bison",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573151254081/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151262482": {
       "uid": "bl4573151262482",
       "name": "Rodio Craft NOA S　1.4g",
@@ -13440,6 +13432,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628166710": {
+      "uid": "bl4537628166710",
+      "name": "Forest PAL 1.6g",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628166710/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628155011": {
       "uid": "bl4537628155011",
       "name": "Forest MIU　1.5g　【1】",
@@ -17272,6 +17272,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562438356730": {
+      "uid": "bl4562438356730",
+      "name": "SSY LABEL Provia BONE COLOR 7g",
+      "price": 675,
+      "link": "https://www.backlash.co.jp/e/item/4562438356730/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562438350615": {
       "uid": "bl4562438350615",
       "name": "SSY LABEL　Provia Holo",
@@ -19645,6 +19653,14 @@
       "name": "Rodio Craft Noa L 0.7g 1091 Color",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4573151273631/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151254081": {
+      "uid": "bl4573151254081",
+      "name": "Rodio Craft Noah B (3.5g) 1091 x Peach Bison",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573151254081/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30665,6 +30681,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-06T12:56:35+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Forest PAL 1.6g\n  ¥522\n  https://www.backlash.co.jp/e/item/4537628166710/\n\n• SSY LABEL Provia BONE COLOR 7g\n  ¥675\n  https://www.backlash.co.jp/e/item/4562438356730/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-06T13:01:52+03:00"
 }
