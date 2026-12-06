@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671319668": {
+      "uid": "bl4582671319668",
+      "name": "ValkeIN　 Black Blast 1.8g 1091Color",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4582671319668/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl5580109260994": {
       "uid": "bl5580109260994",
       "name": "SulaSula Cho-Glass Spoon",
@@ -269,14 +277,6 @@
       "name": "Rodio Craft MOCA DR 2Hook  DR-SS",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4571385604078/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671319668": {
-      "uid": "bl4582671319668",
-      "name": "ValkeIN　 Black Blast 1.8g 1091Color",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4582671319668/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30682,5 +30682,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-06T13:36:38+03:00"
+  "last_check": "2026-12-06T13:41:35+03:00"
 }
