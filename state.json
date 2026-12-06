@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671319668": {
+      "uid": "bl4582671319668",
+      "name": "ValkeIN　 Black Blast 1.8g 1091Color",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4582671319668/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632514260": {
       "uid": "bl4573632514260",
       "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
@@ -949,14 +957,6 @@
       "name": "Rob Lure Babel WZ Zero Shimokin devised color",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573581504596/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573581515615": {
-      "uid": "bl4573581515615",
-      "name": "Rob lure Babel V3 1.1g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573581515615/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2797,14 +2797,6 @@
       "name": "ValkeIN　 Black Blast 1.3g 1091Color",
       "price": 580,
       "link": "https://www.backlash.co.jp/e/item/4582671353976/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671319668": {
-      "uid": "bl4582671319668",
-      "name": "ValkeIN　 Black Blast 1.8g 1091Color",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4582671319668/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30682,5 +30674,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-06T12:26:25+03:00"
+  "last_check": "2026-12-06T12:32:03+03:00"
 }
