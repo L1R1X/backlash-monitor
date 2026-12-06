@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580790862775": {
+      "uid": "bl4580790862775",
+      "name": "Velvet Arts Daisy 0.7g",
+      "price": 546,
+      "link": "https://www.backlash.co.jp/e/item/4580790862775/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570040684226": {
       "uid": "bl4570040684226",
       "name": "Alfred Alf Spoon / ALF Spoon 3.5g",
@@ -19192,6 +19200,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511729668793": {
+      "uid": "bl4511729668793",
+      "name": "Jackson Meteora 63mm",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4511729668793/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4905789173920": {
       "uid": "bl4905789173920",
       "name": "NORIES　Tulle",
@@ -19429,6 +19445,14 @@
       "name": "Valkein BlackBlast 1.8g Backlash special color 2024",
       "price": 580,
       "link": "https://www.backlash.co.jp/e/item/4582671327779/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580790862776": {
+      "uid": "bl4580790862776",
+      "name": "[Set of 20 colors] Velvet Arts Daisy 0.7g (Changes and combined shipping not available after order placement)",
+      "price": 10920,
+      "link": "https://www.backlash.co.jp/e/item/4580790862776/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19701,14 +19725,6 @@
       "name": "Valkein Shine Ride 55",
       "price": 1530,
       "link": "https://www.backlash.co.jp/e/item/4582671358049/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580790862776": {
-      "uid": "bl4580790862776",
-      "name": "[Set of 20 colors] Velvet Arts Daisy 0.7g (Changes and combined shipping not available after order placement)",
-      "price": 10920,
-      "link": "https://www.backlash.co.jp/e/item/4580790862776/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30665,6 +30681,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-06T10:56:21+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Velvet Arts Daisy 0.7g\n  ¥546\n  https://www.backlash.co.jp/e/item/4580790862775/\n\n• Jackson Meteora 63mm\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4511729668793/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-06T11:02:00+03:00"
 }
