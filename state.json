@@ -17280,14 +17280,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4562438350615": {
-      "uid": "bl4562438350615",
-      "name": "SSY LABEL　Provia Holo",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4562438350615/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4562438350684": {
       "uid": "bl4562438350684",
       "name": "SSY LABEL　Provia Holo",
@@ -30682,5 +30674,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-06T15:41:29+03:00"
+  "last_check": "2026-12-06T15:46:30+03:00"
 }
