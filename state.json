@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl5580109260994": {
+      "uid": "bl5580109260994",
+      "name": "SulaSula Cho-Glass Spoon",
+      "price": 1280,
+      "link": "https://www.backlash.co.jp/e/item/5580109260994/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632514260": {
       "uid": "bl4573632514260",
       "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
@@ -949,14 +957,6 @@
       "name": "Rob Lure Babel Ace Zero Shimokin devised color",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573581504442/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573581512423": {
-      "uid": "bl4573581512423",
-      "name": "Rob Lure Babel V3 0.38g 0.8g Lazy Series",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573581512423/",
       "shop": "BackLash",
       "stock": true
     },
@@ -1989,14 +1989,6 @@
       "name": "SulaSula Glassp iS　1.0g",
       "price": 1182,
       "link": "https://www.backlash.co.jp/e/item/5580109256492/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl5580109260994": {
-      "uid": "bl5580109260994",
-      "name": "SulaSula Cho-Glass Spoon",
-      "price": 1280,
-      "link": "https://www.backlash.co.jp/e/item/5580109260994/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30682,5 +30674,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-06T13:11:19+03:00"
+  "last_check": "2026-12-06T13:16:17+03:00"
 }
