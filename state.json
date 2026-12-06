@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581490387": {
+      "uid": "bl4573581490387",
+      "name": "rob lure　BABEL ACE",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573581490387/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581504442": {
       "uid": "bl4573581504442",
       "name": "Rob Lure Babel Ace Zero Shimokin devised color",
@@ -30673,6 +30681,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-06T14:51:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• rob lure　BABEL ACE\n  ¥495\n  https://www.backlash.co.jp/e/item/4573581490387/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-06T14:56:28+03:00"
 }
