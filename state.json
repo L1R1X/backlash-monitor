@@ -248,19 +248,27 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671319668": {
-      "uid": "bl4582671319668",
-      "name": "ValkeIN　 Black Blast 1.8g 1091Color",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4582671319668/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632514260": {
       "uid": "bl4573632514260",
       "name": "[All 20 colors] Lucky Craft x Rodeo Craft RC Wah 33HF",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4573632514260/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571385604078": {
+      "uid": "bl4571385604078",
+      "name": "Rodio Craft MOCA DR 2Hook  DR-SS",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4571385604078/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671319668": {
+      "uid": "bl4582671319668",
+      "name": "ValkeIN　 Black Blast 1.8g 1091Color",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4582671319668/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30657,6 +30665,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-06T12:51:16+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft MOCA DR 2Hook  DR-SS\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4571385604078/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-06T12:56:35+03:00"
 }
