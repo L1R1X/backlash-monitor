@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474341750": {
+      "uid": "bl4511474341750",
+      "name": "SMITH　DANGOUO　DR-Low 1091color",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4511474341750/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393313384": {
       "uid": "bl4548393313384",
       "name": "DAYSPROUT DS BEVY VIBRATION 40  1091 colors",
@@ -13344,14 +13352,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628111215": {
-      "uid": "bl4537628111215",
-      "name": "Forest Marshall Valley Renewal 4.8g 1",
-      "price": 612,
-      "link": "https://www.backlash.co.jp/e/item/4537628111215/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628147269": {
       "uid": "bl4537628147269",
       "name": "Forest MIU 3.5g Glow Color",
@@ -13389,22 +13389,6 @@
       "name": "Forest Pal 2.5g 8 Flash Green",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628146682/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146699": {
-      "uid": "bl4537628146699",
-      "name": "FOREST PAL 2.5g #9 Fluorescent Yellow",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146699/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146729": {
-      "uid": "bl4537628146729",
-      "name": "Forest Pal 2.5g 12 Second Yellow 2",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146729/",
       "shop": "BackLash",
       "stock": true
     },
@@ -13469,30 +13453,6 @@
       "name": "Forest Pal 2.5g 22 Orange Stripes",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628146828/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146835": {
-      "uid": "bl4537628146835",
-      "name": "Forest Pal 2.5g 23 matte black blue glitter",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146835/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146842": {
-      "uid": "bl4537628146842",
-      "name": "Forest Pal 2.5g 24 Pink GLOW",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628146842/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146859": {
-      "uid": "bl4537628146859",
-      "name": "Forest Pal 2.5g 25 Green GLOW",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628146859/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22856,6 +22816,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628111215": {
+      "uid": "bl4537628111215",
+      "name": "Forest Marshall Valley Renewal 4.8g 1",
+      "price": 612,
+      "link": "https://www.backlash.co.jp/e/item/4537628111215/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628111253": {
       "uid": "bl4537628111253",
       "name": "Forest Marshall Kei Renewal 4.8g #5. Pink Silver Orange Tail",
@@ -22888,6 +22856,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628146699": {
+      "uid": "bl4537628146699",
+      "name": "FOREST PAL 2.5g #9 Fluorescent Yellow",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146699/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628146705": {
       "uid": "bl4537628146705",
       "name": "Forest Pal 2.5g 10 Fluorescent Green",
@@ -22904,6 +22880,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628146729": {
+      "uid": "bl4537628146729",
+      "name": "Forest Pal 2.5g 12 Second Yellow 2",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146729/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628146743": {
       "uid": "bl4537628146743",
       "name": "Forest Pal 2.5g 14 Choco Pie",
@@ -22917,6 +22901,30 @@
       "name": "Forest Pal 2.5g 21 Olive Blue Glitter",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628146811/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146835": {
+      "uid": "bl4537628146835",
+      "name": "Forest Pal 2.5g 23 matte black blue glitter",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146835/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146842": {
+      "uid": "bl4537628146842",
+      "name": "Forest Pal 2.5g 24 Pink GLOW",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628146842/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146859": {
+      "uid": "bl4537628146859",
+      "name": "Forest Pal 2.5g 25 Green GLOW",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628146859/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30729,6 +30737,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-07T08:26:18+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• SMITH　DANGOUO　DR-Low 1091color\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4511474341750/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-07T08:31:57+03:00"
 }
