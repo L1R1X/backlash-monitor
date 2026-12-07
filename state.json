@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582497724103": {
+      "uid": "bl4582497724103",
+      "name": "IMAKATSU SPINICK Floating",
+      "price": 1575,
+      "link": "https://www.backlash.co.jp/e/item/4582497724103/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393313384": {
       "uid": "bl4548393313384",
       "name": "DAYSPROUT DS BEVY VIBRATION 40  1091 colors",
@@ -1301,6 +1309,30 @@
       "name": "Rodio Craft NOA M 0.6g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151241708/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151256047": {
+      "uid": "bl4573151256047",
+      "name": "Rodio Craft　NOA S 1.4g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151256047/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151256115": {
+      "uid": "bl4573151256115",
+      "name": "Rodio Craft　NOA S 1.5g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151256115/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151256184": {
+      "uid": "bl4573151256184",
+      "name": "Rodio Craft　NOA S 1.8g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151256184/",
       "shop": "BackLash",
       "stock": true
     },
@@ -7101,6 +7133,14 @@
       "name": "DAIWA　PRESSO double clutch 60F1　tuned by HMKL",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4960652072892/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589873968519": {
+      "uid": "bl4589873968519",
+      "name": "ValkeIN HYDRAM nano S",
+      "price": 1710,
+      "link": "https://www.backlash.co.jp/e/item/4589873968519/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19592,30 +19632,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151256047": {
-      "uid": "bl4573151256047",
-      "name": "Rodio Craft　NOA S 1.4g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573151256047/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151256115": {
-      "uid": "bl4573151256115",
-      "name": "Rodio Craft　NOA S 1.5g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573151256115/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151256184": {
-      "uid": "bl4573151256184",
-      "name": "Rodio Craft　NOA S 1.8g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573151256184/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571385593891": {
       "uid": "bl4571385593891",
       "name": "Rodio Craft NOA 1.8g",
@@ -20493,14 +20509,6 @@
       "name": "ValkeIN HYDRAM",
       "price": 1800,
       "link": "https://www.backlash.co.jp/e/item/4589873968328/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589873968519": {
-      "uid": "bl4589873968519",
-      "name": "ValkeIN HYDRAM nano S",
-      "price": 1710,
-      "link": "https://www.backlash.co.jp/e/item/4589873968519/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30721,6 +30729,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-07T07:21:29+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• IMAKATSU SPINICK Floating\n  ¥1,575\n  https://www.backlash.co.jp/e/item/4582497724103/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-07T07:26:31+03:00"
 }
