@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847001720": {
+      "uid": "bl4580847001720",
+      "name": "Rob Lure Barbie Girl F Heroes Color",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4580847001720/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907462964": {
       "uid": "bl4513907462964",
       "name": "Mukai Fishing Tremo Slim 28MR Slow Sinking Ecstatic Colors",
@@ -18232,14 +18240,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4905789144418": {
-      "uid": "bl4905789144418",
-      "name": "NORIES　SOFIA 1.2g",
-      "price": 405,
-      "link": "https://www.backlash.co.jp/e/item/4905789144418/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4996578571751": {
       "uid": "bl4996578571751",
       "name": "Ring Star Hook holder for Dream Master area short",
@@ -30713,6 +30713,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-07T06:11:39+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rob Lure Barbie Girl F Heroes Color\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4580847001720/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-07T06:16:34+03:00"
 }
