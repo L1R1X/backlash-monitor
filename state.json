@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907462889": {
+      "uid": "bl4513907462889",
+      "name": "Mukai Fishing Backstroke 55HS Ecstatic Colors",
+      "price": 1900,
+      "link": "https://www.backlash.co.jp/e/item/4513907462889/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570150695860": {
+      "uid": "bl4570150695860",
+      "name": "Anglers System Dohna Heros Color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4570150695860/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151278773": {
       "uid": "bl4573151278773",
       "name": "RodioCraft RC Drift Spin 42  2.0g【1】",
@@ -573,14 +589,6 @@
       "name": "Jackall Timon Micro Panicra MR-F Rattle",
       "price": 1287,
       "link": "https://www.backlash.co.jp/e/item/4525807327571/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570150695860": {
-      "uid": "bl4570150695860",
-      "name": "Anglers System Dohna Heros Color",
-      "price": 590,
-      "link": "https://www.backlash.co.jp/e/item/4570150695860/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30689,6 +30697,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-07T05:26:08+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Mukai Fishing Backstroke 55HS Ecstatic Colors\n  ¥1,900\n  https://www.backlash.co.jp/e/item/4513907462889/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-07T05:31:55+03:00"
 }
