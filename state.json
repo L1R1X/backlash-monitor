@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151278773": {
+      "uid": "bl4573151278773",
+      "name": "RodioCraft RC Drift Spin 42  2.0g【1】",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151278773/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580764716387": {
+      "uid": "bl4580764716387",
+      "name": "1089 Koubou Bottom Nyoro 30S",
+      "price": 1550,
+      "link": "https://www.backlash.co.jp/e/item/4580764716387/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151241760": {
       "uid": "bl4573151241760",
       "name": "Rodio Craft NOA Jr 0.9g",
@@ -533,14 +549,6 @@
       "name": "[8 Colors Available] Evergreen Crush Diver FEvergreen Crush Diver F 52",
       "price": 1400,
       "link": "https://www.backlash.co.jp/e/item/4533625155689/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151278773": {
-      "uid": "bl4573151278773",
-      "name": "RodioCraft RC Drift Spin 42  2.0g【1】",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573151278773/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30681,6 +30689,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-07T05:06:23+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• 1089 Koubou Bottom Nyoro 30S\n  ¥1,550\n  https://www.backlash.co.jp/e/item/4580764716387/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-07T05:11:54+03:00"
 }
