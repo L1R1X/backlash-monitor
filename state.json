@@ -18240,6 +18240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4905789144418": {
+      "uid": "bl4905789144418",
+      "name": "NORIES　SOFIA 1.2g",
+      "price": 405,
+      "link": "https://www.backlash.co.jp/e/item/4905789144418/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4996578571751": {
       "uid": "bl4996578571751",
       "name": "Ring Star Hook holder for Dream Master area short",
@@ -30713,6 +30721,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-07T06:16:34+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• NORIES　SOFIA 1.2g\n  ¥405\n  https://www.backlash.co.jp/e/item/4905789144418/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-07T06:21:44+03:00"
 }
