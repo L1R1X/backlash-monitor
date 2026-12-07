@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907462964": {
+      "uid": "bl4513907462964",
+      "name": "Mukai Fishing Tremo Slim 28MR Slow Sinking Ecstatic Colors",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4513907462964/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447318469": {
+      "uid": "bl4514447318469",
+      "name": "GATE x Lucky Craft Medium Crappie GS2 Heroes Color",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4514447318469/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907462889": {
       "uid": "bl4513907462889",
       "name": "Mukai Fishing Backstroke 55HS Ecstatic Colors",
@@ -1373,14 +1389,6 @@
       "name": "Rodio Craft NOA 1091 Color",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4573151243511/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151270524": {
-      "uid": "bl4573151270524",
-      "name": "Rodio Craft Noa Jr. 2024 Signature Color",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573151270524/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19648,6 +19656,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151270524": {
+      "uid": "bl4573151270524",
+      "name": "Rodio Craft Noa Jr. 2024 Signature Color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151270524/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151223933": {
       "uid": "bl4573151223933",
       "name": "Rodio Craft NOA 15g",
@@ -30697,6 +30713,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-07T05:51:24+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Mukai Fishing Tremo Slim 28MR Slow Sinking Ecstatic Colors\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4513907462964/\n\n• GATE x Lucky Craft Medium Crappie GS2 Heroes Color\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4514447318469/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-07T05:56:40+03:00"
 }
