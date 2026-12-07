@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl0022677000343": {
+      "uid": "bl0022677000343",
+      "name": "RAPALA ORIGINAL FLOATER F7",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/0022677000343/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393340533": {
       "uid": "bl4548393340533",
       "name": "DAYSPROUT DS BEVY VIBRATION G2 40 1091 colors",
@@ -11333,14 +11341,6 @@
       "name": "【Power Shop Limited Color】Valkein Servant Spear 1.4g",
       "price": 560,
       "link": "https://www.backlash.co.jp/e/item/4582671332957/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl0022677000343": {
-      "uid": "bl0022677000343",
-      "name": "RAPALA ORIGINAL FLOATER F7",
-      "price": 1170,
-      "link": "https://www.backlash.co.jp/e/item/0022677000343/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30746,5 +30746,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-07T11:26:13+03:00"
+  "last_check": "2026-12-07T11:31:55+03:00"
 }
