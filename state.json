@@ -13976,14 +13976,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573319748087": {
-      "uid": "bl4573319748087",
-      "name": "Anglerz System BUX 1091 Color 5.1g",
-      "price": 603,
-      "link": "https://www.backlash.co.jp/e/item/4573319748087/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570150685090": {
       "uid": "bl4570150685090",
       "name": "Anglerz System BUX 1091 Color 8.0g",
@@ -23352,6 +23344,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573319748087": {
+      "uid": "bl4573319748087",
+      "name": "Anglerz System BUX 1091 Color 5.1g",
+      "price": 603,
+      "link": "https://www.backlash.co.jp/e/item/4573319748087/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573119926869": {
       "uid": "bl4573119926869",
       "name": "Naburaya　ACCURACY　CG COLOR",
@@ -30762,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-08T07:11:26+03:00"
+  "last_check": "2026-12-08T07:16:52+03:00"
 }
