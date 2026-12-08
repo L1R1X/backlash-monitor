@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589934360290": {
+      "uid": "bl4589934360290",
+      "name": "ValkeIN HI-BURST  3.6g Limited Color  GLT LIMITED",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4589934360290/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570027040861": {
       "uid": "bl4570027040861",
       "name": "ValkeIN GIGA BURST  Limited Color 2.0g  (Area Spoon)",
@@ -1549,14 +1557,6 @@
       "name": "Rodio Craft NOA Jr 1.2g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571385599510/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151258751": {
-      "uid": "bl4573151258751",
-      "name": "Rodio Craft Noah B (B) 1091 x Peach Bison",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151258751/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30761,6 +30761,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T10:51:38+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ValkeIN HI-BURST  3.6g Limited Color  GLT LIMITED\n  ¥495\n  https://www.backlash.co.jp/e/item/4589934360290/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T10:56:24+03:00"
 }
