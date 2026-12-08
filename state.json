@@ -248,6 +248,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570027040861": {
+      "uid": "bl4570027040861",
+      "name": "ValkeIN GIGA BURST  Limited Color 2.0g  (Area Spoon)",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4570027040861/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570027028593": {
+      "uid": "bl4570027028593",
+      "name": "ValkeIN GIGA BURST  Limited Color 2.0g  (Area Spoon)",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4570027028593/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589873977771": {
+      "uid": "bl4589873977771",
+      "name": "ValkeIN GIGA BURST  Limited Color 2.8g  (Area Spoon)",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4589873977771/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570027023260": {
       "uid": "bl4570027023260",
       "name": "ValkeIN　SHYNON 0.7g 1091 Color",
@@ -30745,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T10:26:24+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• ValkeIN GIGA BURST  Limited Color 2.0g  (Area Spoon)\n  ¥477\n  https://www.backlash.co.jp/e/item/4570027040861/\n\n• ValkeIN GIGA BURST  Limited Color 2.0g  (Area Spoon)\n  ¥450\n  https://www.backlash.co.jp/e/item/4570027028593/\n\n• ValkeIN GIGA BURST  Limited Color 2.8g  (Area Spoon)\n  ¥450\n  https://www.backlash.co.jp/e/item/4589873977771/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T10:32:01+03:00"
 }
