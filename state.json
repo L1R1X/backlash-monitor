@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918129064": {
+      "uid": "bl4525918129064",
+      "name": "DUO SPEARHEAD RYUKI VIB'",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918129064/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570040693389": {
       "uid": "bl4570040693389",
       "name": "ALFLED ALF Spoon 1.7g – #7 OG (Orange/Gold) Laser",
@@ -30761,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T08:56:22+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• DUO SPEARHEAD RYUKI VIB&#x27;\n  ¥1,125\n  https://www.backlash.co.jp/e/item/4525918129064/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T09:02:39+03:00"
 }
