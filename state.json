@@ -9600,6 +9600,62 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570040678935": {
+      "uid": "bl4570040678935",
+      "name": "Alfred ALF Spoon 1.8g",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4570040678935/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671346541": {
+      "uid": "bl4582671346541",
+      "name": "VALKEIN HI BURST Chroma Shine Color",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4582671346541/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671322095": {
+      "uid": "bl4582671322095",
+      "name": "Valkein Black Blast 1091x Peach Bison #Green Chart",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582671322095/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511729698981": {
+      "uid": "bl4511729698981",
+      "name": "Jackson Tube Magic 50 Sinking",
+      "price": 765,
+      "link": "https://www.backlash.co.jp/e/item/4511729698981/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589873940003": {
+      "uid": "bl4589873940003",
+      "name": "ValkeIN Circle　1.5g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4589873940003/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671318180": {
+      "uid": "bl4582671318180",
+      "name": "ValkeIN HI BURST 1.3g 1.6g 0.8gwholesaler bespoke color",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4582671318180/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573640550595": {
+      "uid": "bl4573640550595",
+      "name": "FPB Lures Naias Hero’s Color",
+      "price": 690,
+      "link": "https://www.backlash.co.jp/e/item/4573640550595/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4539625202552": {
       "uid": "bl4539625202552",
       "name": "ima Silent Salt Skimmer",
@@ -15064,14 +15120,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589873977771": {
-      "uid": "bl4589873977771",
-      "name": "ValkeIN GIGA BURST  Limited Color 2.8g  (Area Spoon)",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4589873977771/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589934356019": {
       "uid": "bl4589934356019",
       "name": "ValkeIN HI-BURST 1.3g [2]",
@@ -17456,14 +17504,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570027040861": {
-      "uid": "bl4570027040861",
-      "name": "ValkeIN GIGA BURST  Limited Color 2.0g  (Area Spoon)",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4570027040861/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570027040892": {
       "uid": "bl4570027040892",
       "name": "ValkeIN ASTRAR  Limited Color 1.6g",
@@ -17525,14 +17565,6 @@
       "name": "sauribu Shaath we 1.2g Passion color",
       "price": 428,
       "link": "https://www.backlash.co.jp/e/item/4570029046175/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570027028593": {
-      "uid": "bl4570027028593",
-      "name": "ValkeIN GIGA BURST  Limited Color 2.0g  (Area Spoon)",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4570027028593/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30713,6 +30745,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T10:11:41+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (7)</b>\n\n• Alfred ALF Spoon 1.8g\n  ¥530\n  https://www.backlash.co.jp/e/item/4570040678935/\n\n• VALKEIN HI BURST Chroma Shine Color\n  ¥530\n  https://www.backlash.co.jp/e/item/4582671346541/\n\n• Valkein Black Blast 1091x Peach Bison #Green Chart\n  ¥540\n  https://www.backlash.co.jp/e/item/4582671322095/\n\n• Jackson Tube Magic 50 Sinking\n  ¥765\n  https://www.backlash.co.jp/e/item/4511729698981/\n\n• ValkeIN Circle　1.5g\n  ¥450\n  https://www.backlash.co.jp/e/item/4589873940003/\n\n• ValkeIN HI BURST 1.3g 1.6g 0.8gwholesaler bespoke color\n  ¥477\n  https://www.backlash.co.jp/e/item/4582671318180/\n\n• FPB Lures Naias Hero’s Color\n  ¥690\n  https://www.backlash.co.jp/e/item/4573640550595/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T10:16:52+03:00"
 }
