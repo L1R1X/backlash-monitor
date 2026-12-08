@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570040686565": {
+      "uid": "bl4570040686565",
+      "name": "ALFRED Croto DR Floating",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4570040686565/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571637564822": {
       "uid": "bl4571637564822",
       "name": "O.S.P LAKSHMI55 AREA F",
@@ -445,14 +453,6 @@
       "name": "Alfred Alf Spoon / ALF Spoon 3.5g",
       "price": 680,
       "link": "https://www.backlash.co.jp/e/item/4570040684226/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570040686565": {
-      "uid": "bl4570040686565",
-      "name": "ALFRED Croto DR Floating",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4570040686565/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30762,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-08T07:06:35+03:00"
+  "last_check": "2026-12-08T07:11:26+03:00"
 }
