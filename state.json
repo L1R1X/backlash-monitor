@@ -19992,6 +19992,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918172763": {
+      "uid": "bl4525918172763",
+      "name": "DUO SPEARHEAD RYUKI  60S",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4525918172763/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4549769273189": {
       "uid": "bl4549769273189",
       "name": "Tiemco Mighty 35F",
@@ -30753,6 +30761,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T06:26:15+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• DUO SPEARHEAD RYUKI  60S\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4525918172763/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T06:31:48+03:00"
 }
