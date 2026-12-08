@@ -9600,6 +9600,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573265536974": {
+      "uid": "bl4573265536974",
+      "name": "FPB Lures Brave 3.5g",
+      "price": 570,
+      "link": "https://www.backlash.co.jp/e/item/4573265536974/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589873964306": {
       "uid": "bl4589873964306",
       "name": "ValkeIN High burst 1.3g　Ajima secret color",
@@ -30761,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T14:21:29+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• FPB Lures Brave 3.5g\n  ¥570\n  https://www.backlash.co.jp/e/item/4573265536974/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T14:26:17+03:00"
 }
