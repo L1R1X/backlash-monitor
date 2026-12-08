@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571637564822": {
+      "uid": "bl4571637564822",
+      "name": "O.S.P LAKSHMI55 AREA F",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4571637564822/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474341729": {
       "uid": "bl4511474341729",
       "name": "SMITH　DANGOUO　SR-Low 1091color",
@@ -5325,14 +5333,6 @@
       "name": "DUO SPEARHEAD RYUKI [1]",
       "price": 1305,
       "link": "https://www.backlash.co.jp/e/item/4525918128968/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918172763": {
-      "uid": "bl4525918172763",
-      "name": "DUO SPEARHEAD RYUKI  60S",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4525918172763/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30753,6 +30753,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T06:21:33+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• O.S.P LAKSHMI55 AREA F\n  ¥1,750\n  https://www.backlash.co.jp/e/item/4571637564822/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T06:26:15+03:00"
 }
