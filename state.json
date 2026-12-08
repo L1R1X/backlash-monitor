@@ -6128,6 +6128,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474191041": {
+      "uid": "bl4511474191041",
+      "name": "Smith AR Spinner  Trout Model 4.5g",
+      "price": 828,
+      "link": "https://www.backlash.co.jp/e/item/4511474191041/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474183268": {
       "uid": "bl4511474183268",
       "name": "Smith Pure 3.5g  [2]",
@@ -9589,14 +9597,6 @@
       "name": "Jackson Salamander X",
       "price": 1170,
       "link": "https://www.backlash.co.jp/e/item/4511729701100/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573265536974": {
-      "uid": "bl4573265536974",
-      "name": "FPB Lures Brave 3.5g",
-      "price": 570,
-      "link": "https://www.backlash.co.jp/e/item/4573265536974/",
       "shop": "BackLash",
       "stock": true
     },
@@ -20173,14 +20173,6 @@
       "name": "Smith AR Spinner  Trout Model Trick Color 2.1g",
       "price": 810,
       "link": "https://www.backlash.co.jp/e/item/4511474209982/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474191041": {
-      "uid": "bl4511474191041",
-      "name": "Smith AR Spinner  Trout Model 4.5g",
-      "price": 828,
-      "link": "https://www.backlash.co.jp/e/item/4511474191041/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-08T14:11:48+03:00"
+  "last_check": "2026-12-08T14:16:37+03:00"
 }
