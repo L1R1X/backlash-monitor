@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474341729": {
+      "uid": "bl4511474341729",
+      "name": "SMITH　DANGOUO　SR-Low 1091color",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4511474341729/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582497724103": {
       "uid": "bl4582497724103",
       "name": "IMAKATSU SPINICK Floating",
@@ -30745,6 +30753,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T04:51:28+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• SMITH　DANGOUO　SR-Low 1091color\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4511474341729/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T04:56:44+03:00"
 }
