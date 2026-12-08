@@ -9592,6 +9592,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4539625202552": {
+      "uid": "bl4539625202552",
+      "name": "ima Silent Salt Skimmer",
+      "price": 1827,
+      "link": "https://www.backlash.co.jp/e/item/4539625202552/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571169089848": {
       "uid": "bl4571169089848",
       "name": "Rodio Craft　HYDE",
@@ -9805,14 +9813,6 @@
       "name": "DUO Onimasu Masakage 110F Kiriryu",
       "price": 6555,
       "link": "https://www.backlash.co.jp/e/item/4525918188047/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918129064": {
-      "uid": "bl4525918129064",
-      "name": "DUO SPEARHEAD RYUKI VIB'",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918129064/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30761,6 +30761,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T08:41:27+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ima Silent Salt Skimmer\n  ¥1,827\n  https://www.backlash.co.jp/e/item/4539625202552/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T08:46:34+03:00"
 }
