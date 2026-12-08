@@ -15992,14 +15992,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4527938052261": {
-      "uid": "bl4527938052261",
-      "name": "WaterLand　Petit Spin Sonic 3.5g",
-      "price": 750,
-      "link": "https://www.backlash.co.jp/e/item/4527938052261/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4527938063151": {
       "uid": "bl4527938063151",
       "name": "WaterLand　SONICRA　265",
@@ -19597,6 +19589,14 @@
       "name": "Rodio Craft NOA S 1.4g",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4573151243405/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151258751": {
+      "uid": "bl4573151258751",
+      "name": "Rodio Craft Noah B (B) 1091 x Peach Bison",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151258751/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23933,6 +23933,14 @@
       "name": "Forest Chaser 1091 color",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4537628699362/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4527938052261": {
+      "uid": "bl4527938052261",
+      "name": "WaterLand　Petit Spin Sonic 3.5g",
+      "price": 750,
+      "link": "https://www.backlash.co.jp/e/item/4527938052261/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30761,6 +30769,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-08T10:56:24+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft Noah B (B) 1091 x Peach Bison\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151258751/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-08T11:02:10+03:00"
 }
