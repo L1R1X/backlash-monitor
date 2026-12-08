@@ -9592,14 +9592,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4539625202552": {
-      "uid": "bl4539625202552",
-      "name": "ima Silent Salt Skimmer",
-      "price": 1827,
-      "link": "https://www.backlash.co.jp/e/item/4539625202552/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571169089848": {
       "uid": "bl4571169089848",
       "name": "Rodio Craft　HYDE",
@@ -30770,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-08T08:36:11+03:00"
+  "last_check": "2026-12-08T08:41:27+03:00"
 }
