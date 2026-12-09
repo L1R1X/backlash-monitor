@@ -13440,14 +13440,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628147269": {
-      "uid": "bl4537628147269",
-      "name": "Forest MIU 3.5g Glow Color",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628147269/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628146651": {
       "uid": "bl4537628146651",
       "name": "FOREST PAL 2.5g 5 SILVER WHITE",
@@ -30786,5 +30778,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-09T17:11:41+03:00"
+  "last_check": "2026-12-09T17:16:40+03:00"
 }
