@@ -3,7 +3,7 @@
     "bl4580838923741": {
       "uid": "bl4580838923741",
       "name": "DAYSPROUT x Sauribu Eagle Player 50 Slim / GJ",
-      "price": 1347,
+      "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4580838923741/",
       "shop": "BackLash",
       "stock": true
@@ -245,6 +245,22 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580838923765": {
+      "uid": "bl4580838923765",
+      "name": "DAYSPROUT x Sauribu Pico Eagle Player F G2",
+      "price": 1347,
+      "link": "https://www.backlash.co.jp/e/item/4580838923765/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040684226": {
+      "uid": "bl4570040684226",
+      "name": "Alfred Alf Spoon / ALF Spoon 3.5g",
+      "price": 680,
+      "link": "https://www.backlash.co.jp/e/item/4570040684226/",
       "shop": "BackLash",
       "stock": true
     },
@@ -552,14 +568,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570040684226": {
-      "uid": "bl4570040684226",
-      "name": "Alfred Alf Spoon / ALF Spoon 3.5g",
-      "price": 680,
-      "link": "https://www.backlash.co.jp/e/item/4570040684226/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580374766949": {
       "uid": "bl4580374766949",
       "name": "rob lure　BABEL　Z",
@@ -661,22 +669,6 @@
       "name": "ValkeIN Gyro Hook  Fluorine 50 pieces",
       "price": 1280,
       "link": "https://www.backlash.co.jp/e/item/4589873970499/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580838923765": {
-      "uid": "bl4580838923765",
-      "name": "DAYSPROUT x Sauribu Pico Eagle Player F G2",
-      "price": 1347,
-      "link": "https://www.backlash.co.jp/e/item/4580838923765/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580838923789": {
-      "uid": "bl4580838923789",
-      "name": "DAYSPROUT x Sauribu Pico Eagle Player F",
-      "price": 1347,
-      "link": "https://www.backlash.co.jp/e/item/4580838923789/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30770,5 +30762,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-09T03:51:30+03:00"
+  "last_check": "2026-12-09T03:56:25+03:00"
 }
