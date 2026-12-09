@@ -19432,6 +19432,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513944001102": {
+      "uid": "bl4513944001102",
+      "name": "Pazdesign Mouton Fly Patch ZAC-811",
+      "price": 360,
+      "link": "https://www.backlash.co.jp/e/item/4513944001102/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790862776": {
       "uid": "bl4580790862776",
       "name": "[Set of 20 colors] Velvet Arts Daisy 0.7g (Changes and combined shipping not available after order placement)",
@@ -30777,6 +30785,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-09T10:41:34+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Pazdesign Mouton Fly Patch ZAC-811\n  ¥360\n  https://www.backlash.co.jp/e/item/4513944001102/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-09T10:46:52+03:00"
 }
