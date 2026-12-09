@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580838923789": {
+      "uid": "bl4580838923789",
+      "name": "DAYSPROUT x Sauribu PicoPico Eagle Player MS",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580838923789/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040693228": {
+      "uid": "bl4570040693228",
+      "name": "ALFRED ALF Spoon 1.7g",
+      "price": 580,
+      "link": "https://www.backlash.co.jp/e/item/4570040693228/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838923765": {
       "uid": "bl4580838923765",
       "name": "DAYSPROUT x Sauribu Pico Eagle Player F G2",
@@ -30761,6 +30777,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-09T04:31:39+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• DAYSPROUT x Sauribu PicoPico Eagle Player MS\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4580838923789/\n\n• ALFRED ALF Spoon 1.7g\n  ¥580\n  https://www.backlash.co.jp/e/item/4570040693228/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-09T04:36:28+03:00"
 }
