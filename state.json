@@ -19760,14 +19760,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671358049": {
-      "uid": "bl4582671358049",
-      "name": "Valkein Shine Ride 55",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4582671358049/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580790861211": {
       "uid": "bl4580790861211",
       "name": "Velvet Arts Daisy 0.8g",
@@ -30794,5 +30786,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T07:41:33+03:00"
+  "last_check": "2026-12-10T07:46:47+03:00"
 }
