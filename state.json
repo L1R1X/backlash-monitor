@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847002680": {
+      "uid": "bl4580847002680",
+      "name": "Rob Lure x KARTELLAS  RURAN",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580847002680/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151251653": {
       "uid": "bl4573151251653",
       "name": "Rodio Craft x Lucky Craft RC Deep CRA-PEA",
@@ -3501,14 +3509,6 @@
       "name": "New Drawer Hunt 0.9g【3】",
       "price": 550,
       "link": "https://www.backlash.co.jp/e/item/4570164768734/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580847002680": {
-      "uid": "bl4580847002680",
-      "name": "Rob Lure x KARTELLAS  RURAN",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580847002680/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30794,5 +30794,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T06:56:21+03:00"
+  "last_check": "2026-12-10T07:02:08+03:00"
 }
