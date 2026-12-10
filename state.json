@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580838921570": {
+      "uid": "bl4580838921570",
+      "name": "[BackLash Original Color] Saurib Shars DM BackLash Special Order",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4580838921570/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907459698": {
       "uid": "bl4513907459698",
       "name": "[BackLash Original Color] Mukai Pogo 38HS WG Meister Color BackLash Special Order",
@@ -16432,6 +16440,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513473494529": {
+      "uid": "bl4513473494529",
+      "name": "Megabass　GH46 HUMPBACK",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4513473494529/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513473528576": {
       "uid": "bl4513473528576",
       "name": "Megabass Great Hunting Butterfly GH44 BAT A FRY",
@@ -16557,6 +16573,14 @@
       "name": "Mukai Fishing Zanmu 35MR Uchoten",
       "price": 1400,
       "link": "https://www.backlash.co.jp/e/item/4513907442232/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513473528699": {
+      "uid": "bl4513473528699",
+      "name": "Megabass Great Hunting Butterfly GH52 BAT A FRY",
+      "price": 1620,
+      "link": "https://www.backlash.co.jp/e/item/4513473528699/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18072,6 +18096,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513473529603": {
+      "uid": "bl4513473529603",
+      "name": "Megabass GH110",
+      "price": 1620,
+      "link": "https://www.backlash.co.jp/e/item/4513473529603/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513473529467": {
+      "uid": "bl4513473529467",
+      "name": "Megabass GH95",
+      "price": 1520,
+      "link": "https://www.backlash.co.jp/e/item/4513473529467/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513473494413": {
+      "uid": "bl4513473494413",
+      "name": "Megabass　GH46 HUMPBACK",
+      "price": 1332,
+      "link": "https://www.backlash.co.jp/e/item/4513473494413/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393316804": {
       "uid": "bl4548393316804",
       "name": "Disprout Chatakura DR-CR Tune",
@@ -19333,6 +19381,22 @@
       "name": "Smith Bottom Knock Immers 41",
       "price": 1450,
       "link": "https://www.backlash.co.jp/e/item/4511474309460/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513473436819": {
+      "uid": "bl4513473436819",
+      "name": "Megabass Great Hunting 50 Flat Side (F) GREAT HUNTING 50 Flat Side",
+      "price": 1450,
+      "link": "https://www.backlash.co.jp/e/item/4513473436819/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513473436451": {
+      "uid": "bl4513473436451",
+      "name": "Megabass Great Hunting 45 Flat Side (F) GREAT HUNTING 45 Flat Side",
+      "price": 1430,
+      "link": "https://www.backlash.co.jp/e/item/4513473436451/",
       "shop": "BackLash",
       "stock": true
     },
@@ -24088,14 +24152,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513473494529": {
-      "uid": "bl4513473494529",
-      "name": "Megabass　GH46 HUMPBACK",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4513473494529/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4513473512384": {
       "uid": "bl4513473512384",
       "name": "Megabass GT HARUZEMI",
@@ -24165,14 +24221,6 @@
       "name": "Mukai Fishing Pogo HS Ecstatic",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4513907442300/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513473528699": {
-      "uid": "bl4513473528699",
-      "name": "Megabass Great Hunting Butterfly GH52 BAT A FRY",
-      "price": 1620,
-      "link": "https://www.backlash.co.jp/e/item/4513473528699/",
       "shop": "BackLash",
       "stock": true
     },
@@ -25373,30 +25421,6 @@
       "name": "ValkeIN KUGA WW Floating wholesaler bespoke color",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4570027025639/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513473529603": {
-      "uid": "bl4513473529603",
-      "name": "Megabass GH110",
-      "price": 1620,
-      "link": "https://www.backlash.co.jp/e/item/4513473529603/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513473529467": {
-      "uid": "bl4513473529467",
-      "name": "Megabass GH95",
-      "price": 1520,
-      "link": "https://www.backlash.co.jp/e/item/4513473529467/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513473494413": {
-      "uid": "bl4513473494413",
-      "name": "Megabass　GH46 HUMPBACK",
-      "price": 1332,
-      "link": "https://www.backlash.co.jp/e/item/4513473494413/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30640,22 +30664,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513473436819": {
-      "uid": "bl4513473436819",
-      "name": "Megabass Great Hunting 50 Flat Side (F) GREAT HUNTING 50 Flat Side",
-      "price": 1450,
-      "link": "https://www.backlash.co.jp/e/item/4513473436819/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513473436451": {
-      "uid": "bl4513473436451",
-      "name": "Megabass Great Hunting 45 Flat Side (F) GREAT HUNTING 45 Flat Side",
-      "price": 1430,
-      "link": "https://www.backlash.co.jp/e/item/4513473436451/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4513964747516": {
       "uid": "bl4513964747516",
       "name": "Bassday　SUGAR MINNOW　Bottom Twitcher 85 ES Light",
@@ -30785,6 +30793,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-10T13:21:39+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• [BackLash Original Color] Saurib Shars DM BackLash Special Order\n  ¥530\n  https://www.backlash.co.jp/e/item/4580838921570/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-10T13:26:45+03:00"
 }
