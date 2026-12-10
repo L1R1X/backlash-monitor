@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671358049": {
+      "uid": "bl4582671358049",
+      "name": "Valkein Shine Ride 55",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4582671358049/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580847002680": {
       "uid": "bl4580847002680",
       "name": "Rob Lure x KARTELLAS  RURAN",
@@ -30785,6 +30793,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-10T07:56:26+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Valkein Shine Ride 55\n  ¥1,530\n  https://www.backlash.co.jp/e/item/4582671358049/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-10T08:02:06+03:00"
 }
