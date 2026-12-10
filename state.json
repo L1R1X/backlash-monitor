@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671358049": {
+      "uid": "bl4582671358049",
+      "name": "Valkein Shine Ride 55",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4582671358049/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589873950545": {
       "uid": "bl4589873950545",
       "name": "ValkeIN Li-Worm Nano【1】",
@@ -269,14 +277,6 @@
       "name": "【8 colors】 Valkein Liome Nano 【3】",
       "price": 1422,
       "link": "https://www.backlash.co.jp/e/item/4582671339529/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671358049": {
-      "uid": "bl4582671358049",
-      "name": "Valkein Shine Ride 55",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4582671358049/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30794,5 +30794,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T09:51:27+03:00"
+  "last_check": "2026-12-10T09:56:25+03:00"
 }
