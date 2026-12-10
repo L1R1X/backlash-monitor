@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573213091463": {
+      "uid": "bl4573213091463",
+      "name": "sumlures Funa Minnow 77",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907462780": {
       "uid": "bl4513907462780",
       "name": "Mukai HOSOMAKI SNAKE",
@@ -3533,14 +3541,6 @@
       "name": "NomadicCode Silky Staff color",
       "price": 405,
       "link": "https://www.backlash.co.jp/e/item/4580299029228/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573213091463": {
-      "uid": "bl4573213091463",
-      "name": "sumlures Funa Minnow 77",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30794,5 +30794,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T05:51:23+03:00"
+  "last_check": "2026-12-10T05:56:44+03:00"
 }
