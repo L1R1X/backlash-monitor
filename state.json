@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907462889": {
+      "uid": "bl4513907462889",
+      "name": "Mukai Fishing Backstroke 55HS Ecstatic Colors",
+      "price": 1900,
+      "link": "https://www.backlash.co.jp/e/item/4513907462889/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671343748": {
+      "uid": "bl4582671343748",
+      "name": "Valkein Lion Nano   Backlash Special Order Color",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4582671343748/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838923789": {
       "uid": "bl4580838923789",
       "name": "DAYSPROUT x Sauribu PicoPico Eagle Player MS",
@@ -469,14 +485,6 @@
       "name": "GATE x Lucky Craft Medium Crappie GS2 Heroes Color",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4514447318469/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513907462889": {
-      "uid": "bl4513907462889",
-      "name": "Mukai Fishing Backstroke 55HS Ecstatic Colors",
-      "price": 1900,
-      "link": "https://www.backlash.co.jp/e/item/4513907462889/",
       "shop": "BackLash",
       "stock": true
     },
@@ -1877,14 +1885,6 @@
       "name": "[Power Shop Exclusive Color] VALKEIN LI-worm Nano",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671348842/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671343748": {
-      "uid": "bl4582671343748",
-      "name": "Valkein Lion Nano   Backlash Special Order Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4582671343748/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30786,5 +30786,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T04:21:33+03:00"
+  "last_check": "2026-12-10T04:26:38+03:00"
 }
