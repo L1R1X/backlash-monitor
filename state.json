@@ -21664,6 +21664,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581518944": {
+      "uid": "bl4573581518944",
+      "name": "Rob Lure Barbie Girl 1091 Color",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4573581518944/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671348835": {
       "uid": "bl4582671348835",
       "name": "[Power Shop Exclusive Color] Valkein Haze DD",
@@ -30785,6 +30793,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-10T16:51:23+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rob Lure Barbie Girl 1091 Color\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4573581518944/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-10T16:56:30+03:00"
 }
