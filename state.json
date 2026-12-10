@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907462780": {
+      "uid": "bl4513907462780",
+      "name": "Mukai HOSOMAKI SNAKE",
+      "price": 693,
+      "link": "https://www.backlash.co.jp/e/item/4513907462780/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907462889": {
       "uid": "bl4513907462889",
       "name": "Mukai Fishing Backstroke 55HS Ecstatic Colors",
@@ -30785,6 +30793,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-10T05:06:16+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Mukai HOSOMAKI SNAKE\n  ¥693\n  https://www.backlash.co.jp/e/item/4513907462780/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-10T05:11:49+03:00"
 }
