@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571675034790": {
       "uid": "bl4571675034790",
       "name": "HMKL Rattlin' K-I Minnow 50",
@@ -949,14 +957,6 @@
       "name": "Undead Factory Rem 23HFSR 1091 Color",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4582615658334/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30794,5 +30794,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T15:02:01+03:00"
+  "last_check": "2026-12-10T15:06:27+03:00"
 }
