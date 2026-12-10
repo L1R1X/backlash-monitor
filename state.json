@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571675034790": {
+      "uid": "bl4571675034790",
+      "name": "HMKL Rattlin' K-I Minnow 50",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4571675034790/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671358049": {
       "uid": "bl4582671358049",
       "name": "Valkein Shine Ride 55",
@@ -949,14 +957,6 @@
       "name": "Evergreen Crush Diver 40F",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4533625155603/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580838921570": {
-      "uid": "bl4580838921570",
-      "name": "[BackLash Original Color] Saurib Shars DM BackLash Special Order",
-      "price": 530,
-      "link": "https://www.backlash.co.jp/e/item/4580838921570/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2437,14 +2437,6 @@
       "name": "Disprout x Ivy Line Eagle Player 50 Slim GJ",
       "price": 1323,
       "link": "https://www.backlash.co.jp/e/item/4548393377010/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571675034790": {
-      "uid": "bl4571675034790",
-      "name": "HMKL Rattlin' K-I Minnow 50",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4571675034790/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30794,5 +30786,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T13:11:40+03:00"
+  "last_check": "2026-12-10T13:16:33+03:00"
 }
