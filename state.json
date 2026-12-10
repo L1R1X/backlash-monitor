@@ -11296,14 +11296,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573581518944": {
-      "uid": "bl4573581518944",
-      "name": "Rob Lure Barbie Girl 1091 Color",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4573581518944/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447307807": {
       "uid": "bl4514447307807",
       "name": "Lucky Craft Wah 38 Surf Max Slow Sinking",
@@ -30794,5 +30786,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-10T16:36:25+03:00"
+  "last_check": "2026-12-10T16:46:47+03:00"
 }
