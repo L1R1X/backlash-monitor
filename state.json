@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807328677": {
+      "uid": "bl4525807328677",
+      "name": "JACKALL Timon ChibiFutten FS",
+      "price": 1449,
+      "link": "https://www.backlash.co.jp/e/item/4525807328677/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671348989": {
       "uid": "bl4582671348989",
       "name": "VALKEIN Li-worm Nano Arakawa Limited",
@@ -2077,14 +2085,6 @@
       "name": "Kokonoe Lures Koko Nyoro chibi",
       "price": 1300,
       "link": "https://www.backlash.co.jp/e/item/4562371543037/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807328677": {
-      "uid": "bl4525807328677",
-      "name": "JACKALL Timon ChibiFutten FS",
-      "price": 1449,
-      "link": "https://www.backlash.co.jp/e/item/4525807328677/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T13:51:45+03:00"
+  "last_check": "2026-12-11T13:56:42+03:00"
 }
