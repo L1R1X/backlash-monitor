@@ -13024,6 +13024,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581506996": {
+      "uid": "bl4573581506996",
+      "name": "rob lure　Punch explosive fishing tune",
+      "price": 990,
+      "link": "https://www.backlash.co.jp/e/item/4573581506996/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447077557": {
       "uid": "bl4514447077557",
       "name": "Lucky Craft Flat Crappie DR",
@@ -22480,14 +22488,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573581506996": {
-      "uid": "bl4573581506996",
-      "name": "rob lure　Punch explosive fishing tune",
-      "price": 990,
-      "link": "https://www.backlash.co.jp/e/item/4573581506996/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447295111": {
       "uid": "bl4514447295111",
       "name": "Lucky Craft Deep Cra-pea DRS SS",
@@ -30794,5 +30794,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T04:26:37+03:00"
+  "last_check": "2026-12-11T04:32:00+03:00"
 }
