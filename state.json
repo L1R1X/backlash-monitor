@@ -352,14 +352,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573213091463": {
-      "uid": "bl4573213091463",
-      "name": "sumlures Funa Minnow 77",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474341040": {
       "uid": "bl4511474341040",
       "name": "SMITH Kurun Type2　1.5g",
@@ -19528,6 +19520,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573213091463": {
+      "uid": "bl4573213091463",
+      "name": "sumlures Funa Minnow 77",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474342504": {
       "uid": "bl4511474342504",
       "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T18:41:34+03:00"
+  "last_check": "2026-12-11T18:46:53+03:00"
 }
