@@ -18048,14 +18048,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582759115328": {
-      "uid": "bl4582759115328",
-      "name": "GOD HANDS Stacca ViB 2.8g 1091 colors",
-      "price": 747,
-      "link": "https://www.backlash.co.jp/e/item/4582759115328/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393311076": {
       "uid": "bl4548393311076",
       "name": "DAYSPROUT FallZone 0.4g DAYSPROUT FallZone",
@@ -24848,6 +24840,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759115328": {
+      "uid": "bl4582759115328",
+      "name": "GOD HANDS Stacca ViB 2.8g 1091 colors",
+      "price": 747,
+      "link": "https://www.backlash.co.jp/e/item/4582759115328/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573648241570": {
       "uid": "bl4573648241570",
       "name": "Naburaya Tennyoro 1091 Color",
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T17:56:27+03:00"
+  "last_check": "2026-12-11T18:02:26+03:00"
 }
