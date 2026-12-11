@@ -7856,14 +7856,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580058375849": {
-      "uid": "bl4580058375849",
-      "name": "KARTELLAS Uruki 50",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4580058375849/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580058372510": {
       "uid": "bl4580058372510",
       "name": "KARTELLAS Parato 1.1g",
@@ -20792,6 +20784,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580058375849": {
+      "uid": "bl4580058375849",
+      "name": "KARTELLAS Uruki 50",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4580058375849/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580058375900": {
       "uid": "bl4580058375900",
       "name": "KARTELLAS Uruki70 【2】",
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T17:11:27+03:00"
+  "last_check": "2026-12-11T17:16:47+03:00"
 }
