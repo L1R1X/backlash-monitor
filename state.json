@@ -19544,6 +19544,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474342504": {
+      "uid": "bl4511474342504",
+      "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
+      "price": 1540,
+      "link": "https://www.backlash.co.jp/e/item/4511474342504/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513944001102": {
       "uid": "bl4513944001102",
       "name": "Pazdesign Mouton Fly Patch ZAC-811",
@@ -19557,14 +19565,6 @@
       "name": "[Set of 20 colors] Velvet Arts Daisy 0.7g (Changes and combined shipping not available after order placement)",
       "price": 10920,
       "link": "https://www.backlash.co.jp/e/item/4580790862776/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474342504": {
-      "uid": "bl4511474342504",
-      "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
-      "price": 1540,
-      "link": "https://www.backlash.co.jp/e/item/4511474342504/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30794,5 +30794,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T06:21:37+03:00"
+  "last_check": "2026-12-11T06:26:35+03:00"
 }
