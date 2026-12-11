@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580790862775": {
+      "uid": "bl4580790862775",
+      "name": "Velvet Arts Daisy 0.7g",
+      "price": 546,
+      "link": "https://www.backlash.co.jp/e/item/4580790862775/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580847001348": {
       "uid": "bl4580847001348",
       "name": "Rob Lure Barbie Girl F 1091 Color",
@@ -301,14 +317,6 @@
       "name": "rob lure　Punch explosive fishing tune",
       "price": 990,
       "link": "https://www.backlash.co.jp/e/item/4573581506996/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -725,14 +733,6 @@
       "name": "Rodio Craft MOCA DR 2Hook  DR-SS",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4571385604078/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580790862775": {
-      "uid": "bl4580790862775",
-      "name": "Velvet Arts Daisy 0.7g",
-      "price": 546,
-      "link": "https://www.backlash.co.jp/e/item/4580790862775/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T10:51:35+03:00"
+  "last_check": "2026-12-11T10:56:39+03:00"
 }
