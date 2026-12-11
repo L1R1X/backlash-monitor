@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671348989": {
+      "uid": "bl4582671348989",
+      "name": "VALKEIN Li-worm Nano Arakawa Limited",
+      "price": 1512,
+      "link": "https://www.backlash.co.jp/e/item/4582671348989/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570027035560": {
+      "uid": "bl4570027035560",
+      "name": "ValkeIN Li-Worm Nano【2】",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4570027035560/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838924106": {
       "uid": "bl4580838924106",
       "name": "[BackLash Exclusive] Sauribu Shaath DM Meister Color BackLash Original Color",
@@ -365,14 +381,6 @@
       "name": "ValkeIN Li-Worm Nano【1】",
       "price": 1422,
       "link": "https://www.backlash.co.jp/e/item/4589873950545/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570027035560": {
-      "uid": "bl4570027035560",
-      "name": "ValkeIN Li-Worm Nano【2】",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4570027035560/",
       "shop": "BackLash",
       "stock": true
     },
@@ -3973,14 +3981,6 @@
       "name": "Valke IN Li-Worm [2]",
       "price": 1422,
       "link": "https://www.backlash.co.jp/e/item/4570027035515/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671348989": {
-      "uid": "bl4582671348989",
-      "name": "VALKEIN Li-worm Nano Arakawa Limited",
-      "price": 1512,
-      "link": "https://www.backlash.co.jp/e/item/4582671348989/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T11:36:11+03:00"
+  "last_check": "2026-12-11T11:41:52+03:00"
 }
