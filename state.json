@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580838924106": {
+      "uid": "bl4580838924106",
+      "name": "[BackLash Exclusive] Sauribu Shaath DM Meister Color BackLash Original Color",
+      "price": 583,
+      "link": "https://www.backlash.co.jp/e/item/4580838924106/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790862775": {
       "uid": "bl4580790862775",
       "name": "Velvet Arts Daisy 0.7g",
@@ -1997,14 +2005,6 @@
       "name": "[BACKLASH Original Color] Lucky Craft x Rodeo Craft Wow 37HF Backlash Custom Color",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4573151277356/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632513690": {
-      "uid": "bl4573632513690",
-      "name": "[BackLash Original Colors] Lucky Craft × Rodio Craft: WAH 37HF & WAH 37F2 Meister Colors Blue Dragon",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573632513690/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5629,14 +5629,6 @@
       "name": "[BackLash Exclusive] Sauribu Shaath P Meister Color BackLash Original Color",
       "price": 583,
       "link": "https://www.backlash.co.jp/e/item/4580838924045/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580838924106": {
-      "uid": "bl4580838924106",
-      "name": "[BackLash Exclusive] Sauribu Shaath DM Meister Color BackLash Original Color",
-      "price": 583,
-      "link": "https://www.backlash.co.jp/e/item/4580838924106/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19792,6 +19784,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632513690": {
+      "uid": "bl4573632513690",
+      "name": "[BackLash Original Colors] Lucky Craft × Rodio Craft: WAH 37HF & WAH 37F2 Meister Colors Blue Dragon",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573632513690/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632514123": {
       "uid": "bl4573632514123",
       "name": "RodioCraft RC Drift Spin 42  2.0g【2】",
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-11T11:11:32+03:00"
+  "last_check": "2026-12-11T11:16:51+03:00"
 }
