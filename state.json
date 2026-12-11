@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847001348": {
+      "uid": "bl4580847001348",
+      "name": "Rob Lure Barbie Girl F 1091 Color",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4580847001348/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907462674": {
+      "uid": "bl4513907462674",
+      "name": "Mukai Fishing Upward Zanmu 35S Taniyama Color",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4513907462674/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393332569": {
       "uid": "bl4548393332569",
       "name": "DISPROUT PICO EAGLE PLAYER F G2",
@@ -30793,6 +30809,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-11T10:06:37+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Rob Lure Barbie Girl F 1091 Color\n  ¥1,440\n  https://www.backlash.co.jp/e/item/4580847001348/\n\n• Mukai Fishing Upward Zanmu 35S Taniyama Color\n  ¥1,530\n  https://www.backlash.co.jp/e/item/4513907462674/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-11T10:11:53+03:00"
 }
