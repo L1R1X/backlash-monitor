@@ -19528,11 +19528,19 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671324082": {
-      "uid": "bl4582671324082",
-      "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
-      "price": 590,
-      "link": "https://www.backlash.co.jp/e/item/4582671324082/",
+    "bl4582671308976": {
+      "uid": "bl4582671308976",
+      "name": "Valkein Astral Dream Collaboration Color",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582671308976/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671308938": {
+      "uid": "bl4582671308938",
+      "name": "Valkein Servant Spear Dream Collaboration Color 1.1g・1.4g",
+      "price": 570,
+      "link": "https://www.backlash.co.jp/e/item/4582671308938/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23245,22 +23253,6 @@
       "name": "Valkein Scheila Dream  1.2g Collaboration",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4582671338119/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671308938": {
-      "uid": "bl4582671308938",
-      "name": "Valkein Servant Spear Dream Collaboration Color 1.1g・1.4g",
-      "price": 570,
-      "link": "https://www.backlash.co.jp/e/item/4582671308938/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671308976": {
-      "uid": "bl4582671308976",
-      "name": "Valkein Astral Dream Collaboration Color",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4582671308976/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30802,5 +30794,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-12T10:26:24+03:00"
+  "last_check": "2026-12-12T10:31:50+03:00"
 }
