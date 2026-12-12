@@ -14096,14 +14096,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571420811393": {
-      "uid": "bl4571420811393",
-      "name": "HMKL ZAGGER 50F1 Non-plate blank model",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4571420811393/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570150685090": {
       "uid": "bl4570150685090",
       "name": "Anglerz System BUX 1091 Color 8.0g",
@@ -23392,6 +23384,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571420811393": {
+      "uid": "bl4571420811393",
+      "name": "HMKL ZAGGER 50F1 Non-plate blank model",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4571420811393/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573119917782": {
       "uid": "bl4573119917782",
       "name": "Naburaya 2 WIN 2g wholesaler bespoke color",
@@ -30786,5 +30786,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-12T12:41:28+03:00"
+  "last_check": "2026-12-12T12:46:48+03:00"
 }
