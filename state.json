@@ -11584,14 +11584,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671334388": {
-      "uid": "bl4582671334388",
-      "name": "ValkeIN Hydrum 100S",
-      "price": 2300,
-      "link": "https://www.backlash.co.jp/e/item/4582671334388/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570164761919": {
       "uid": "bl4570164761919",
       "name": "Rad Shivalry Locca KIWAMI Color",
@@ -30786,5 +30778,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-12T14:36:19+03:00"
+  "last_check": "2026-12-12T14:41:37+03:00"
 }
