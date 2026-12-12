@@ -3840,6 +3840,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570027039179": {
+      "uid": "bl4570027039179",
+      "name": "ValkeIN Cougar Dimension SS",
+      "price": 1485,
+      "link": "https://www.backlash.co.jp/e/item/4570027039179/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671343205": {
       "uid": "bl4582671343205",
       "name": "ValkeIN KUGA Dimension L size SS  CG Color",
@@ -30777,6 +30785,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-12T14:56:11+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ValkeIN Cougar Dimension SS\n  ¥1,485\n  https://www.backlash.co.jp/e/item/4570027039179/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-12T15:02:06+03:00"
 }
