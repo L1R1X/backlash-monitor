@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581494811": {
+      "uid": "bl4573581494811",
+      "name": "rob lure BaBeCon Giant HERO’S color",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4573581494811/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807328677": {
       "uid": "bl4525807328677",
       "name": "JACKALL Timon ChibiFutten FS",
@@ -2581,14 +2589,6 @@
       "name": "rob lure BaBeCon Giant 1091 Color",
       "price": 720,
       "link": "https://www.backlash.co.jp/e/item/4573581493807/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573581494811": {
-      "uid": "bl4573581494811",
-      "name": "rob lure BaBeCon Giant HERO’S color",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4573581494811/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-12T08:51:21+03:00"
+  "last_check": "2026-12-12T08:56:15+03:00"
 }
