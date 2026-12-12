@@ -19528,11 +19528,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671309027": {
-      "uid": "bl4582671309027",
-      "name": "ValkeIN High Burst Dream Collaboration Color",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4582671309027/",
+    "bl4582671324082": {
+      "uid": "bl4582671324082",
+      "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4582671324082/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23053,14 +23053,6 @@
       "name": "Yarie x Naburaya Piricamoa 1.0g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4511135833792/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671324082": {
-      "uid": "bl4582671324082",
-      "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
-      "price": 590,
-      "link": "https://www.backlash.co.jp/e/item/4582671324082/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30802,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-12T10:06:28+03:00"
+  "last_check": "2026-12-12T10:11:37+03:00"
 }
