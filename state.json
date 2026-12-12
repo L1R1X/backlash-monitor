@@ -5816,14 +5816,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573119918932": {
-      "uid": "bl4573119918932",
-      "name": "Naburaya 2 WIN 2g  1091 color",
-      "price": 612,
-      "link": "https://www.backlash.co.jp/e/item/4573119918932/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571549849253": {
       "uid": "bl4571549849253",
       "name": "Little Jack KyUryUo",
@@ -20208,6 +20200,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573119918932": {
+      "uid": "bl4573119918932",
+      "name": "Naburaya 2 WIN 2g  1091 color",
+      "price": 612,
+      "link": "https://www.backlash.co.jp/e/item/4573119918932/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671354898": {
       "uid": "bl4582671354898",
       "name": "ValkeIN Liohm Nano – Taniyama Original Color",
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-12T08:11:44+03:00"
+  "last_check": "2026-12-12T08:16:50+03:00"
 }
