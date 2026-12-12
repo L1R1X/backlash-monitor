@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4560456885454": {
+      "uid": "bl4560456885454",
+      "name": "Naburaya ACCURACY 0.9g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4560456885454/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671334388": {
+      "uid": "bl4582671334388",
+      "name": "ValkeIN Hydrum 100S",
+      "price": 2500,
+      "link": "https://www.backlash.co.jp/e/item/4582671334388/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581494811": {
       "uid": "bl4573581494811",
       "name": "rob lure BaBeCon Giant HERO’S color",
@@ -3821,14 +3837,6 @@
       "name": "ValkeIN KUGA",
       "price": 1395,
       "link": "https://www.backlash.co.jp/e/item/4570027035850/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570027039179": {
-      "uid": "bl4570027039179",
-      "name": "ValkeIN Cougar Dimension SS",
-      "price": 1485,
-      "link": "https://www.backlash.co.jp/e/item/4570027039179/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17720,14 +17728,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4560456885454": {
-      "uid": "bl4560456885454",
-      "name": "Naburaya ACCURACY 0.9g",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4560456885454/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4560456871020": {
       "uid": "bl4560456871020",
       "name": "Naburaya ACCURACY",
@@ -30777,6 +30777,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-12T14:51:42+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ValkeIN Hydrum 100S\n  ¥2,500\n  https://www.backlash.co.jp/e/item/4582671334388/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-12T14:56:11+03:00"
 }
