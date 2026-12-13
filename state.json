@@ -248,19 +248,27 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571385591392": {
-      "uid": "bl4571385591392",
-      "name": "Rodio Craft RC Glass Hopper",
-      "price": 1650,
-      "link": "https://www.backlash.co.jp/e/item/4571385591392/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151269993": {
       "uid": "bl4573151269993",
       "name": "RodioCraft×TIMON　Panicura DR",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4573151269993/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151269894": {
+      "uid": "bl4573151269894",
+      "name": "RodioCract×TIMON TIMON PaniCra MR",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4573151269894/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571385591392": {
+      "uid": "bl4571385591392",
+      "name": "Rodio Craft RC Glass Hopper",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4571385591392/",
       "shop": "BackLash",
       "stock": true
     },
@@ -3029,14 +3037,6 @@
       "name": "JACKALL TIMON TC Reigen MR",
       "price": 1287,
       "link": "https://www.backlash.co.jp/e/item/4525807277111/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151269894": {
-      "uid": "bl4573151269894",
-      "name": "RodioCract×TIMON TIMON PaniCra MR",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4573151269894/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-13T14:06:22+03:00"
+  "last_check": "2026-12-13T14:11:34+03:00"
 }
