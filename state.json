@@ -1,18 +1,18 @@
 {
   "items": {
-    "bl4580838923741": {
-      "uid": "bl4580838923741",
-      "name": "DAYSPROUT x Sauribu Eagle Player 50 Slim / GJ",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580838923741/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393350327": {
       "uid": "bl4548393350327",
       "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
       "price": 1170,
       "link": "https://www.backlash.co.jp/e/item/4548393350327/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580838923741": {
+      "uid": "bl4580838923741",
+      "name": "DAYSPROUT x Sauribu Eagle Player 50 Slim / GJ",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580838923741/",
       "shop": "BackLash",
       "stock": true
     },
@@ -248,6 +248,94 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571385608748": {
+      "uid": "bl4571385608748",
+      "name": "Rodio Craft Blind Flanker",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571385608748/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807327571": {
+      "uid": "bl4525807327571",
+      "name": "Jackall Timon Micro Panicra MR-F Rattle",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807327571/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807346152": {
+      "uid": "bl4525807346152",
+      "name": "Jackall TIMON KUROBALL 2.0g 1091 Color",
+      "price": 660,
+      "link": "https://www.backlash.co.jp/e/item/4525807346152/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571169082108": {
+      "uid": "bl4571169082108",
+      "name": "Rodio Craft NOA Jr 0.9g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571169082108/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571169081873": {
+      "uid": "bl4571169081873",
+      "name": "Rodio Craft NOA Jr 0.9g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571169081873/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151241760": {
+      "uid": "bl4573151241760",
+      "name": "Rodio Craft NOA Jr 0.9g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151241760/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580764716387": {
+      "uid": "bl4580764716387",
+      "name": "1089 Koubou Bottom Nyoro 30S",
+      "price": 1550,
+      "link": "https://www.backlash.co.jp/e/item/4580764716387/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340280": {
+      "uid": "bl4525807340280",
+      "name": "Timon Chibi Panicra DR Focus Color",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807340280/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340266": {
+      "uid": "bl4525807340266",
+      "name": "Timon Chibi Panicra SR-SS Focus Color",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807340266/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340242": {
+      "uid": "bl4525807340242",
+      "name": "Timon Chibi Panicra SR Focus Color",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807340242/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671326161": {
       "uid": "bl4582671326161",
       "name": "Valkein Hydram F (Floating) Backlash Special Color 2025",
@@ -333,14 +421,6 @@
       "name": "Velvet Arts Daisy 0.7g",
       "price": 546,
       "link": "https://www.backlash.co.jp/e/item/4580790862775/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -712,38 +792,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580764716387": {
-      "uid": "bl4580764716387",
-      "name": "1089 Koubou Bottom Nyoro 30S",
-      "price": 1550,
-      "link": "https://www.backlash.co.jp/e/item/4580764716387/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151241760": {
-      "uid": "bl4573151241760",
-      "name": "Rodio Craft NOA Jr 0.9g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151241760/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571169081873": {
-      "uid": "bl4571169081873",
-      "name": "Rodio Craft NOA Jr 0.9g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571169081873/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571169082108": {
-      "uid": "bl4571169082108",
-      "name": "Rodio Craft NOA Jr 0.9g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571169082108/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571637562637": {
       "uid": "bl4571637562637",
       "name": "O.S.P Melo DR-F / DR-SS",
@@ -829,14 +877,6 @@
       "name": "Daiwa Presso Wabukura Jr. 25F SR",
       "price": 1120,
       "link": "https://www.backlash.co.jp/e/item/4550133555824/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807346152": {
-      "uid": "bl4525807346152",
-      "name": "Jackall TIMON KUROBALL 2.0g 1091 Color",
-      "price": 660,
-      "link": "https://www.backlash.co.jp/e/item/4525807346152/",
       "shop": "BackLash",
       "stock": true
     },
@@ -973,14 +1013,6 @@
       "name": "SMITH Kurun Type1 1.1g",
       "price": 720,
       "link": "https://www.backlash.co.jp/e/item/4511474340944/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807327571": {
-      "uid": "bl4525807327571",
-      "name": "Jackall Timon Micro Panicra MR-F Rattle",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807327571/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2365,14 +2397,6 @@
       "name": "Rob Lure Barbie Girl F Taniyama Color",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4580847002383/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385608748": {
-      "uid": "bl4571385608748",
-      "name": "Rodio Craft Blind Flanker",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385608748/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30785,6 +30809,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-13T12:56:23+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• Timon Chibi Panicra DR Focus Color\n  ¥1,287\n  https://www.backlash.co.jp/e/item/4525807340280/\n\n• Timon Chibi Panicra SR-SS Focus Color\n  ¥1,287\n  https://www.backlash.co.jp/e/item/4525807340266/\n\n• Timon Chibi Panicra SR Focus Color\n  ¥1,287\n  https://www.backlash.co.jp/e/item/4525807340242/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-13T13:01:47+03:00"
 }
