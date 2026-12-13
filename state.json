@@ -208,6 +208,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671306989": {
+      "uid": "bl4582671306989",
+      "name": "Valkein Kuga F Backlash Custom Color (Original Color/Floating)",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582671306989/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447299881": {
       "uid": "bl4514447299881",
       "name": "Lucky Craft Deep Crappie Treble Body Single Hook Specification Backlash Custom Color",
@@ -224,14 +232,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671306989": {
-      "uid": "bl4582671306989",
-      "name": "Valkein Kuga F Backlash Custom Color (Original Color/Floating)",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4582671306989/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671306958": {
       "uid": "bl4582671306958",
       "name": "Valkein Haze F Backlash Custom Color (Original Color/Floating)",
@@ -245,6 +245,22 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671326161": {
+      "uid": "bl4582671326161",
+      "name": "Valkein Hydram F (Floating) Backlash Special Color 2025",
+      "price": 2000,
+      "link": "https://www.backlash.co.jp/e/item/4582671326161/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671321197": {
+      "uid": "bl4582671321197",
+      "name": "Valkein KUGA Nano Floating/Sinking Backlash Special Color 2024",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582671321197/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5669,22 +5685,6 @@
       "name": "[BACKLASH Original Color] Jackson Heko Heko Magic",
       "price": 1400,
       "link": "https://www.backlash.co.jp/e/item/4511729697625/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671326161": {
-      "uid": "bl4582671326161",
-      "name": "Valkein Hydram F (Floating) Backlash Special Color 2025",
-      "price": 2000,
-      "link": "https://www.backlash.co.jp/e/item/4582671326161/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671321197": {
-      "uid": "bl4582671321197",
-      "name": "Valkein KUGA Nano Floating/Sinking Backlash Special Color 2024",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4582671321197/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30786,5 +30786,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-13T07:41:32+03:00"
+  "last_check": "2026-12-13T07:46:33+03:00"
 }
