@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571385591392": {
+      "uid": "bl4571385591392",
+      "name": "Rodio Craft RC Glass Hopper",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4571385591392/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571385608748": {
       "uid": "bl4571385608748",
       "name": "Rodio Craft Blind Flanker",
@@ -7672,14 +7680,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580058373111": {
-      "uid": "bl4580058373111",
-      "name": "KARTELLAS Parato 2.1g 【1】",
-      "price": 700,
-      "link": "https://www.backlash.co.jp/e/item/4580058373111/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573435088067": {
       "uid": "bl4573435088067",
       "name": "Palms escape vibe EV100S1 11g",
@@ -10133,14 +10133,6 @@
       "name": "Rodio Craft RC Cicada Vertical Eye Specification",
       "price": 1650,
       "link": "https://www.backlash.co.jp/e/item/4573151250076/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385591392": {
-      "uid": "bl4571385591392",
-      "name": "Rodio Craft RC Glass Hopper",
-      "price": 1650,
-      "link": "https://www.backlash.co.jp/e/item/4571385591392/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30802,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-13T13:21:25+03:00"
+  "last_check": "2026-12-13T13:26:22+03:00"
 }
