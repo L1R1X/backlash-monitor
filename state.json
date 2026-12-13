@@ -7680,6 +7680,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580058373111": {
+      "uid": "bl4580058373111",
+      "name": "KARTELLAS Parato 2.1g 【1】",
+      "price": 700,
+      "link": "https://www.backlash.co.jp/e/item/4580058373111/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573435088067": {
       "uid": "bl4573435088067",
       "name": "Palms escape vibe EV100S1 11g",
@@ -30801,6 +30809,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-13T13:26:22+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• KARTELLAS Parato 2.1g 【1】\n  ¥700\n  https://www.backlash.co.jp/e/item/4580058373111/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-13T13:31:53+03:00"
 }
