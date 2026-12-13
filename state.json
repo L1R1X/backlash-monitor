@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151269993": {
+      "uid": "bl4573151269993",
+      "name": "RodioCraft×TIMON　Panicura DR",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4573151269993/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571385608748": {
       "uid": "bl4571385608748",
       "name": "Rodio Craft Blind Flanker",
@@ -3029,14 +3037,6 @@
       "name": "RodioCract×TIMON TIMON PaniCra MR",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4573151269894/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151269993": {
-      "uid": "bl4573151269993",
-      "name": "RodioCraft×TIMON　Panicura DR",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4573151269993/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30810,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-13T13:41:25+03:00"
+  "last_check": "2026-12-13T13:46:44+03:00"
 }
