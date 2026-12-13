@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847001720": {
+      "uid": "bl4580847001720",
+      "name": "Rob Lure Barbie Girl F Heroes Color",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4580847001720/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4560456885454": {
       "uid": "bl4560456885454",
       "name": "Naburaya ACCURACY 0.9g",
@@ -653,14 +661,6 @@
       "name": "DAYSPROUT DS BEVY VIBRATION 40  1091 colors",
       "price": 1305,
       "link": "https://www.backlash.co.jp/e/item/4548393313384/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580847001720": {
-      "uid": "bl4580847001720",
-      "name": "Rob Lure Barbie Girl F Heroes Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4580847001720/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30786,5 +30786,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-13T05:51:35+03:00"
+  "last_check": "2026-12-13T05:56:29+03:00"
 }
