@@ -368,14 +368,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807340280": {
-      "uid": "bl4525807340280",
-      "name": "Timon Chibi Panicra DR Focus Color",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807340280/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525807340266": {
       "uid": "bl4525807340266",
       "name": "Timon Chibi Panicra SR-SS Focus Color",
@@ -30842,5 +30834,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-15T00:11:27+03:00"
+  "last_check": "2026-12-15T00:16:33+03:00"
 }
