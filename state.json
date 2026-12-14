@@ -2872,14 +2872,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151271125": {
-      "uid": "bl4573151271125",
-      "name": "Rodio Craft Ussa XS Rattle Inn【2】",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573151271125/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151210759": {
       "uid": "bl4573151210759",
       "name": "Rodio Craft Ussa S RodioCraft",
@@ -30826,5 +30818,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-14T09:41:47+03:00"
+  "last_check": "2026-12-14T09:46:30+03:00"
 }
