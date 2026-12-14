@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582692474124": {
+      "uid": "bl4582692474124",
+      "name": "Nomadic Code Betts 1.16g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4582692474124/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4549761011529": {
       "uid": "bl4549761011529",
       "name": "Shimano Dive Rise 55F 1091 Color",
@@ -2869,6 +2877,14 @@
       "name": "Rodio Craft Blind Flanker 0.5g - FORODOX Color",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573632515137/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151271125": {
+      "uid": "bl4573151271125",
+      "name": "Rodio Craft Ussa XS Rattle Inn【2】",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4573151271125/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18224,6 +18240,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573435076828": {
+      "uid": "bl4573435076828",
+      "name": "PALMS Alexandra AX-43HW",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4573435076828/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570089783775": {
       "uid": "bl4570089783775",
       "name": "Office Eucalyptus Mini kura HF",
@@ -30817,6 +30841,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-14T09:56:25+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• Nomadic Code Betts 1.16g\n  ¥450\n  https://www.backlash.co.jp/e/item/4582692474124/\n\n• Rodio Craft Ussa XS Rattle Inn【2】\n  ¥1,750\n  https://www.backlash.co.jp/e/item/4573151271125/\n\n• PALMS Alexandra AX-43HW\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4573435076828/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-14T10:02:22+03:00"
 }
