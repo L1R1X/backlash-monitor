@@ -5616,14 +5616,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918097875": {
-      "uid": "bl4525918097875",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4525918097875/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4544565232217": {
       "uid": "bl4544565232217",
       "name": "deps BUZZJET TROUT MODEL【2】",
@@ -20104,6 +20096,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918097875": {
+      "uid": "bl4525918097875",
+      "name": "DUO SPEARHEAD RYUKI [1]",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4525918097875/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4549769273189": {
       "uid": "bl4549769273189",
       "name": "Tiemco Mighty 35F",
@@ -30842,5 +30842,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-14T14:26:28+03:00"
+  "last_check": "2026-12-14T14:32:12+03:00"
 }
