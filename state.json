@@ -19784,14 +19784,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573632513690": {
-      "uid": "bl4573632513690",
-      "name": "[BackLash Original Colors] Lucky Craft × Rodio Craft: WAH 37HF & WAH 37F2 Meister Colors Blue Dragon",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573632513690/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632514123": {
       "uid": "bl4573632514123",
       "name": "RodioCraft RC Drift Spin 42  2.0g【2】",
@@ -30842,5 +30834,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-14T13:41:38+03:00"
+  "last_check": "2026-12-14T13:46:55+03:00"
 }
