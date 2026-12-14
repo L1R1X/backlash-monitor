@@ -512,14 +512,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573213091463": {
-      "uid": "bl4573213091463",
-      "name": "sumlures Funa Minnow 77",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474341040": {
       "uid": "bl4511474341040",
       "name": "SMITH Kurun Type2　1.5g",
@@ -2877,14 +2869,6 @@
       "name": "Rodio Craft Ussa S RodioCraft",
       "price": 1700,
       "link": "https://www.backlash.co.jp/e/item/4573151210759/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807266825": {
-      "uid": "bl4525807266825",
-      "name": "[Special price while stocks last] Timon Buri Buri Minnow HF Rattle",
-      "price": 950,
-      "link": "https://www.backlash.co.jp/e/item/4525807266825/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19496,6 +19480,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573213091463": {
+      "uid": "bl4573213091463",
+      "name": "sumlures Funa Minnow 77",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474342504": {
       "uid": "bl4511474342504",
       "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
@@ -30818,5 +30810,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-14T07:41:27+03:00"
+  "last_check": "2026-12-14T07:46:50+03:00"
 }
