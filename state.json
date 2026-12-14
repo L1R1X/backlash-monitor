@@ -2872,6 +2872,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807266825": {
+      "uid": "bl4525807266825",
+      "name": "[Special price while stocks last] Timon Buri Buri Minnow HF Rattle",
+      "price": 950,
+      "link": "https://www.backlash.co.jp/e/item/4525807266825/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807188691": {
       "uid": "bl4525807188691",
       "name": "Chibi Buri Minnow",
@@ -30809,6 +30817,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-14T07:51:35+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• [Special price while stocks last] Timon Buri Buri Minnow HF Rattle\n  ¥950\n  https://www.backlash.co.jp/e/item/4525807266825/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-14T07:56:24+03:00"
 }
