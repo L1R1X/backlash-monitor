@@ -512,6 +512,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573213091463": {
+      "uid": "bl4573213091463",
+      "name": "sumlures Funa Minnow 77",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4511474341040": {
       "uid": "bl4511474341040",
       "name": "SMITH Kurun Type2　1.5g",
@@ -1261,30 +1269,6 @@
       "name": "Naburaya 2WIN Double-Sided Plated Color",
       "price": 612,
       "link": "https://www.backlash.co.jp/e/item/4573648243413/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918157166": {
-      "uid": "bl4525918157166",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918157166/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918145705": {
-      "uid": "bl4525918145705",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918145699": {
-      "uid": "bl4525918145699",
-      "name": "DUO SPEARHEAD RYUK [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145699/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2877,22 +2861,6 @@
       "name": "Rodio Craft Blind Flanker 0.5g - FORODOX Color",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573632515137/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151271125": {
-      "uid": "bl4573151271125",
-      "name": "Rodio Craft Ussa XS Rattle Inn【2】",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573151271125/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151210759": {
-      "uid": "bl4573151210759",
-      "name": "Rodio Craft Ussa S RodioCraft",
-      "price": 1700,
-      "link": "https://www.backlash.co.jp/e/item/4573151210759/",
       "shop": "BackLash",
       "stock": true
     },
@@ -10061,14 +10029,6 @@
       "name": "DUO SPEARHEAD RYUKI SPIN [1]",
       "price": 1035,
       "link": "https://www.backlash.co.jp/e/item/4525918104689/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918129125": {
-      "uid": "bl4525918129125",
-      "name": "DUO SPEARHEAD RYUKI SPIN [1]",
-      "price": 1035,
-      "link": "https://www.backlash.co.jp/e/item/4525918129125/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19560,14 +19520,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573213091463": {
-      "uid": "bl4573213091463",
-      "name": "sumlures Funa Minnow 77",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573213091463/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474342504": {
       "uid": "bl4511474342504",
       "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
@@ -19597,6 +19549,30 @@
       "name": "Disprout DS Baby Vibe 40mm Heroes Color",
       "price": 1450,
       "link": "https://www.backlash.co.jp/e/item/4548393318105/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918157166": {
+      "uid": "bl4525918157166",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918157166/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918145705": {
+      "uid": "bl4525918145705",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918145699": {
+      "uid": "bl4525918145699",
+      "name": "DUO SPEARHEAD RYUK [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145699/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21277,6 +21253,14 @@
       "name": "DUO x MAIRE Spearhead Ryuki 45S",
       "price": 1215,
       "link": "https://www.backlash.co.jp/e/item/4525918224516/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918129125": {
+      "uid": "bl4525918129125",
+      "name": "DUO SPEARHEAD RYUKI SPIN [1]",
+      "price": 1035,
+      "link": "https://www.backlash.co.jp/e/item/4525918129125/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30818,5 +30802,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-14T04:21:30+03:00"
+  "last_check": "2026-12-14T04:26:36+03:00"
 }
