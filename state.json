@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4549761011529": {
+      "uid": "bl4549761011529",
+      "name": "Shimano Dive Rise 55F 1091 Color",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4549761011529/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549761011482": {
+      "uid": "bl4549761011482",
+      "name": "Shimano Dive Rise 45F 1091 Color",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4549761011482/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447317158": {
       "uid": "bl4514447317158",
       "name": "Lucky Craft Bottom Crappie Bottom Max SS",
@@ -1901,22 +1917,6 @@
       "name": "Rodio Craft NOA Boss 3.5g",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4571169089183/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385593372": {
-      "uid": "bl4571385593372",
-      "name": "Rodio Craft NOA Boss 3.5g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4571385593372/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151229720": {
-      "uid": "bl4573151229720",
-      "name": "Rodio Craft NOA Boss 5.5g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4573151229720/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30817,6 +30817,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-14T08:26:27+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Shimano Dive Rise 55F 1091 Color\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4549761011529/\n\n• Shimano Dive Rise 45F 1091 Color\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4549761011482/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-14T08:32:07+03:00"
 }
