@@ -18232,14 +18232,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573435076828": {
-      "uid": "bl4573435076828",
-      "name": "PALMS Alexandra AX-43HW",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4573435076828/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570089783775": {
       "uid": "bl4570089783775",
       "name": "Office Eucalyptus Mini kura HF",
@@ -30834,5 +30826,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-14T09:36:17+03:00"
+  "last_check": "2026-12-14T09:41:47+03:00"
 }
