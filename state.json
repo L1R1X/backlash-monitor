@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4514447317158": {
+      "uid": "bl4514447317158",
+      "name": "Lucky Craft Bottom Crappie Bottom Max SS",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4514447317158/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151269993": {
       "uid": "bl4573151269993",
       "name": "RodioCraft×TIMON　Panicura DR",
@@ -1909,14 +1917,6 @@
       "name": "Rodio Craft NOA B 2.6g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571169082979/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571169089183": {
-      "uid": "bl4571169089183",
-      "name": "Rodio Craft NOA Boss 3.5g",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4571169089183/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30809,6 +30809,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-14T03:56:24+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Lucky Craft Bottom Crappie Bottom Max SS\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4514447317158/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-14T04:02:25+03:00"
 }
