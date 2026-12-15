@@ -23024,6 +23024,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628146835": {
+      "uid": "bl4537628146835",
+      "name": "Forest Pal 2.5g 23 matte black blue glitter",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146835/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146842": {
+      "uid": "bl4537628146842",
+      "name": "Forest Pal 2.5g 24 Pink GLOW",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628146842/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628146859": {
       "uid": "bl4537628146859",
       "name": "Forest Pal 2.5g 25 Green GLOW",
@@ -24928,14 +24944,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573166816670": {
-      "uid": "bl4573166816670",
-      "name": "I JET LINK Blast It Minnow 66S Area Hot Tune",
-      "price": 1800,
-      "link": "https://www.backlash.co.jp/e/item/4573166816670/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151246321": {
       "uid": "bl4573151246321",
       "name": "Rodio Craft RC Releaser 2",
@@ -25893,6 +25901,14 @@
       "name": "TIEMCO　LAKS　60S",
       "price": 1402,
       "link": "https://www.backlash.co.jp/e/item/4549769229490/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918132279": {
+      "uid": "bl4525918132279",
+      "name": "DUO SPEARHEAD RYUKI  50S wholesaler bespoke color",
+      "price": 990,
+      "link": "https://www.backlash.co.jp/e/item/4525918132279/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30825,6 +30841,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T08:41:32+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• Forest Pal 2.5g 23 matte black blue glitter\n  ¥522\n  https://www.backlash.co.jp/e/item/4537628146835/\n\n• Forest Pal 2.5g 24 Pink GLOW\n  ¥540\n  https://www.backlash.co.jp/e/item/4537628146842/\n\n• DUO SPEARHEAD RYUKI  50S wholesaler bespoke color\n  ¥990\n  https://www.backlash.co.jp/e/item/4525918132279/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T08:47:02+03:00"
 }
