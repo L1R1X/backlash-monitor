@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847002789": {
+      "uid": "bl4580847002789",
+      "name": "Rob Lure Barbie Girl F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4580847002789/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582692474124": {
       "uid": "bl4582692474124",
       "name": "Nomadic Code Betts 1.16g",
@@ -10549,14 +10557,6 @@
       "name": "Rodio Craft QM",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151215747/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151278384": {
-      "uid": "bl4573151278384",
-      "name": "RodioCraft　 RC Drift Spin 47　 3.2g【2】",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573151278384/",
       "shop": "BackLash",
       "stock": true
     },
@@ -25912,14 +25912,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918132217": {
-      "uid": "bl4525918132217",
-      "name": "DUO SPEARHEAD RYUKI  45S wholesaler bespoke color",
-      "price": 935,
-      "link": "https://www.backlash.co.jp/e/item/4525918132217/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580790861563": {
       "uid": "bl4580790861563",
       "name": "[Up to 1 piece of each color]VELVET ARTS　forte 0.9g",
@@ -30841,6 +30833,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T05:06:38+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rob Lure Barbie Girl F\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4580847002789/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T05:11:54+03:00"
 }
