@@ -17280,6 +17280,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571393642314": {
+      "uid": "bl4571393642314",
+      "name": "ZacTcraft　Buzz Ball",
+      "price": 1080,
+      "link": "https://www.backlash.co.jp/e/item/4571393642314/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571393651699": {
       "uid": "bl4571393651699",
       "name": "Zact Craft Buzz Ball 2 HEROS Color",
@@ -30841,6 +30849,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T05:26:41+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ZacTcraft　Buzz Ball\n  ¥1,080\n  https://www.backlash.co.jp/e/item/4571393642314/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T05:32:10+03:00"
 }
