@@ -10560,6 +10560,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151215747": {
+      "uid": "bl4573151215747",
+      "name": "Rodio Craft QM",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4573151215747/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151278384": {
       "uid": "bl4573151278384",
       "name": "RodioCraft　 RC Drift Spin 47　 3.2g【2】",
@@ -17264,14 +17272,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570089784727": {
-      "uid": "bl4570089784727",
-      "name": "Office Eucalyptus Minikura HF 1091 Color",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4570089784727/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571382996206": {
       "uid": "bl4571382996206",
       "name": "AALGLATT Carbon Vib 2.2g Limited Color",
@@ -18229,6 +18229,14 @@
       "name": "Jackal Cutbacker North SP 28g",
       "price": 855,
       "link": "https://www.backlash.co.jp/e/item/4525807268744/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549769190363": {
+      "uid": "bl4549769190363",
+      "name": "TIEMCO Nabia　50FS",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4549769190363/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23013,22 +23021,6 @@
       "name": "Forest Pal 2.5g 21 Olive Blue Glitter",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4537628146811/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146835": {
-      "uid": "bl4537628146835",
-      "name": "Forest Pal 2.5g 23 matte black blue glitter",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146835/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146842": {
-      "uid": "bl4537628146842",
-      "name": "Forest Pal 2.5g 24 Pink GLOW",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628146842/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30833,6 +30825,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T08:36:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Rodio Craft QM\n  ¥522\n  https://www.backlash.co.jp/e/item/4573151215747/\n\n• TIEMCO Nabia　50FS\n  ¥1,440\n  https://www.backlash.co.jp/e/item/4549769190363/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T08:41:32+03:00"
 }
