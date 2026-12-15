@@ -10560,6 +10560,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151215655": {
+      "uid": "bl4573151215655",
+      "name": "Rodio Craft QM",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151215655/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151215747": {
       "uid": "bl4573151215747",
       "name": "Rodio Craft QM",
@@ -18229,6 +18237,14 @@
       "name": "Jackal Cutbacker North SP 38g",
       "price": 891,
       "link": "https://www.backlash.co.jp/e/item/4525807268805/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807268744": {
+      "uid": "bl4525807268744",
+      "name": "Jackal Cutbacker North SP 28g",
+      "price": 855,
+      "link": "https://www.backlash.co.jp/e/item/4525807268744/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30857,6 +30873,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T09:21:43+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Rodio Craft QM\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151215655/\n\n• Jackal Cutbacker North SP 28g\n  ¥855\n  https://www.backlash.co.jp/e/item/4525807268744/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T09:26:31+03:00"
 }
