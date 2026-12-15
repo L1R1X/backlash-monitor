@@ -248,6 +248,86 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570164761704": {
+      "uid": "bl4570164761704",
+      "name": "Rad Shivarly Locca 1.3g",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4570164761704/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570164761407": {
+      "uid": "bl4570164761407",
+      "name": "Rad Shivarly Locca 2.1g",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4570164761407/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573119904386": {
+      "uid": "bl4573119904386",
+      "name": "Naburaya Exceed",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4573119904386/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573119904515": {
+      "uid": "bl4573119904515",
+      "name": "Naburaya Exceed 2.0g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4573119904515/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560456888141": {
+      "uid": "bl4560456888141",
+      "name": "Naburaya Exceed 2.4g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4560456888141/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560456888011": {
+      "uid": "bl4560456888011",
+      "name": "Naburaya Exceed",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4560456888011/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560456887410": {
+      "uid": "bl4560456887410",
+      "name": "Naburaya ACCURACY",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4560456887410/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560456887205": {
+      "uid": "bl4560456887205",
+      "name": "Naburaya Accuracy 1.0g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4560456887205/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580058376181": {
+      "uid": "bl4580058376181",
+      "name": "KARTELLAS　Parato +GF30 2.1g 【5】",
+      "price": 700,
+      "link": "https://www.backlash.co.jp/e/item/4580058376181/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580058373111": {
+      "uid": "bl4580058373111",
+      "name": "KARTELLAS Parato 2.1g 【1】",
+      "price": 700,
+      "link": "https://www.backlash.co.jp/e/item/4580058373111/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580058373517": {
       "uid": "bl4580058373517",
       "name": "KARTELLAS Parato",
@@ -6000,14 +6080,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4560456888141": {
-      "uid": "bl4560456888141",
-      "name": "Naburaya Exceed 2.4g",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4560456888141/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589454441196": {
       "uid": "bl4589454441196",
       "name": "KHOR khor 1.6g Brass blanks 3 pieces included",
@@ -6888,22 +6960,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570164761704": {
-      "uid": "bl4570164761704",
-      "name": "Rad Shivarly Locca 1.3g",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4570164761704/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570164761407": {
-      "uid": "bl4570164761407",
-      "name": "Rad Shivarly Locca 2.1g",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4570164761407/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570164760073": {
       "uid": "bl4570164760073",
       "name": "New Drawer Migthy 2.2g",
@@ -7704,14 +7760,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580058373111": {
-      "uid": "bl4580058373111",
-      "name": "KARTELLAS Parato 2.1g 【1】",
-      "price": 700,
-      "link": "https://www.backlash.co.jp/e/item/4580058373111/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573435088067": {
       "uid": "bl4573435088067",
       "name": "Palms escape vibe EV100S1 11g",
@@ -8077,14 +8125,6 @@
       "name": "KARTELLAS　Parato +GF30 1.3g【5】",
       "price": 700,
       "link": "https://www.backlash.co.jp/e/item/4580058376112/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580058376181": {
-      "uid": "bl4580058376181",
-      "name": "KARTELLAS　Parato +GF30 2.1g 【5】",
-      "price": 700,
-      "link": "https://www.backlash.co.jp/e/item/4580058376181/",
       "shop": "BackLash",
       "stock": true
     },
@@ -10517,46 +10557,6 @@
       "name": "RodioCraft　 RC Drift Spin 47",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573151271842/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385597882": {
-      "uid": "bl4571385597882",
-      "name": "Rodio Craft Blind Flanker",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385597882/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151248677": {
-      "uid": "bl4573151248677",
-      "name": "Rodio Craft　BLINDE FLANKER",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151248677/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151248875": {
-      "uid": "bl4573151248875",
-      "name": "Rodio Craft　BLINDE FLANKER",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151248875/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571169084416": {
-      "uid": "bl4571169084416",
-      "name": "Rodio Craft Jekyll Junior",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571169084416/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385590302": {
-      "uid": "bl4571385590302",
-      "name": "Rodio Craft QM",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385590302/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17136,14 +17136,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573119904515": {
-      "uid": "bl4573119904515",
-      "name": "Naburaya Exceed 2.0g",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4573119904515/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573119925008": {
       "uid": "bl4573119925008",
       "name": "Naburaya　CHIP 0.6g",
@@ -17157,14 +17149,6 @@
       "name": "Naburaya　CHIP 1.0g",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4573119925022/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573119904386": {
-      "uid": "bl4573119904386",
-      "name": "Naburaya Exceed",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4573119904386/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17792,22 +17776,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4560456887205": {
-      "uid": "bl4560456887205",
-      "name": "Naburaya Accuracy 1.0g",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4560456887205/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4560456887410": {
-      "uid": "bl4560456887410",
-      "name": "Naburaya ACCURACY",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4560456887410/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4560456877114": {
       "uid": "bl4560456877114",
       "name": "Naburaya Pridge",
@@ -17837,14 +17805,6 @@
       "name": "Naburaya ACCURACY 1.3g",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4560456885676/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4560456888011": {
-      "uid": "bl4560456888011",
-      "name": "Naburaya Exceed",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4560456888011/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30874,5 +30834,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-15T09:56:24+03:00"
+  "last_check": "2026-12-15T10:02:26+03:00"
 }
