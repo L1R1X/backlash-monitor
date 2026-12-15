@@ -10560,6 +10560,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151271842": {
+      "uid": "bl4573151271842",
+      "name": "RodioCraft　 RC Drift Spin 47",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151271842/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571385597882": {
       "uid": "bl4571385597882",
       "name": "Rodio Craft Blind Flanker",
@@ -30865,6 +30873,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T10:26:25+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• RodioCraft　 RC Drift Spin 47\n  ¥600\n  https://www.backlash.co.jp/e/item/4573151271842/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T10:31:55+03:00"
 }
