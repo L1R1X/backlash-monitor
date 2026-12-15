@@ -23040,6 +23040,38 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628146705": {
+      "uid": "bl4537628146705",
+      "name": "Forest Pal 2.5g 10 Fluorescent Green",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146705/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146712": {
+      "uid": "bl4537628146712",
+      "name": "Forest Pal 2.5g 11 Fluorescent Pink",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146712/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146729": {
+      "uid": "bl4537628146729",
+      "name": "Forest Pal 2.5g 12 Second Yellow 2",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146729/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628146743": {
+      "uid": "bl4537628146743",
+      "name": "Forest Pal 2.5g 14 Choco Pie",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4537628146743/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4537628146811": {
       "uid": "bl4537628146811",
       "name": "Forest Pal 2.5g 21 Olive Blue Glitter",
@@ -24925,14 +24957,6 @@
       "name": "Mukai fishing Tremo 28DR slow sinking ecstatic color",
       "price": 1170,
       "link": "https://www.backlash.co.jp/e/item/4513907437894/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513907435395": {
-      "uid": "bl4513907435395",
-      "name": "Mukai Fishing Tremo 28DR Floating Ecstatic Color",
-      "price": 1170,
-      "link": "https://www.backlash.co.jp/e/item/4513907435395/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30841,6 +30865,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T10:11:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (4)</b>\n\n• Forest Pal 2.5g 10 Fluorescent Green\n  ¥522\n  https://www.backlash.co.jp/e/item/4537628146705/\n\n• Forest Pal 2.5g 11 Fluorescent Pink\n  ¥522\n  https://www.backlash.co.jp/e/item/4537628146712/\n\n• Forest Pal 2.5g 12 Second Yellow 2\n  ¥522\n  https://www.backlash.co.jp/e/item/4537628146729/\n\n• Forest Pal 2.5g 14 Choco Pie\n  ¥522\n  https://www.backlash.co.jp/e/item/4537628146743/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T10:16:40+03:00"
 }
