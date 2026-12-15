@@ -25912,6 +25912,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918132217": {
+      "uid": "bl4525918132217",
+      "name": "DUO SPEARHEAD RYUKI  45S wholesaler bespoke color",
+      "price": 935,
+      "link": "https://www.backlash.co.jp/e/item/4525918132217/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790861563": {
       "uid": "bl4580790861563",
       "name": "[Up to 1 piece of each color]VELVET ARTS　forte 0.9g",
@@ -30833,6 +30841,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T05:21:57+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• DUO SPEARHEAD RYUKI  45S wholesaler bespoke color\n  ¥935\n  https://www.backlash.co.jp/e/item/4525918132217/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T05:26:41+03:00"
 }
