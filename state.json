@@ -17272,6 +17272,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570089784727": {
+      "uid": "bl4570089784727",
+      "name": "Office Eucalyptus Minikura HF 1091 Color",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4570089784727/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571382996206": {
       "uid": "bl4571382996206",
       "name": "AALGLATT Carbon Vib 2.2g Limited Color",
@@ -19821,6 +19829,14 @@
       "name": "Lucky Craft x Rodio Craft Wow 37HF 1091 Color",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4573151276519/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573632516929": {
+      "uid": "bl4573632516929",
+      "name": "Lucky Craft X Rodio Craft　 WAH 37F2",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573632516929/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30849,6 +30865,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T08:56:24+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Office Eucalyptus Minikura HF 1091 Color\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4570089784727/\n\n• Lucky Craft X Rodio Craft　 WAH 37F2\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4573632516929/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T09:02:17+03:00"
 }
