@@ -8584,14 +8584,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589454441165": {
-      "uid": "bl4589454441165",
-      "name": "Khor khor 1.6g Limited color",
-      "price": 530,
-      "link": "https://www.backlash.co.jp/e/item/4589454441165/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580847001195": {
       "uid": "bl4580847001195",
       "name": "Rob Lure Mecha Babel Ver.1 0.5g 1091 Color",
@@ -10557,6 +10549,14 @@
       "name": "RodioCraft　 RC Drift Spin 47",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573151271842/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571385597882": {
+      "uid": "bl4571385597882",
+      "name": "Rodio Craft Blind Flanker",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571385597882/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18232,6 +18232,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4549769190363": {
+      "uid": "bl4549769190363",
+      "name": "TIEMCO Nabia　50FS",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4549769190363/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918132255": {
       "uid": "bl4525918132255",
       "name": "DUO SPEARHEAD RYUKI  38S wholesaler bespoke color",
@@ -20989,6 +20997,14 @@
       "name": "Shonan Zero R134　1.3g【2】",
       "price": 528,
       "link": "https://www.backlash.co.jp/e/item/5580109261687/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589454441165": {
+      "uid": "bl4589454441165",
+      "name": "Khor khor 1.6g Limited color",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4589454441165/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30857,6 +30873,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T14:51:29+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Rodio Craft Blind Flanker\n  ¥495\n  https://www.backlash.co.jp/e/item/4571385597882/\n\n• TIEMCO Nabia　50FS\n  ¥1,440\n  https://www.backlash.co.jp/e/item/4549769190363/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T14:56:38+03:00"
 }
