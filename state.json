@@ -10560,6 +10560,46 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571385597882": {
+      "uid": "bl4571385597882",
+      "name": "Rodio Craft Blind Flanker",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571385597882/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151248677": {
+      "uid": "bl4573151248677",
+      "name": "Rodio Craft　BLINDE FLANKER",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151248677/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151248875": {
+      "uid": "bl4573151248875",
+      "name": "Rodio Craft　BLINDE FLANKER",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151248875/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571169084416": {
+      "uid": "bl4571169084416",
+      "name": "Rodio Craft Jekyll Junior",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571169084416/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571385590302": {
+      "uid": "bl4571385590302",
+      "name": "Rodio Craft QM",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571385590302/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151215655": {
       "uid": "bl4573151215655",
       "name": "Rodio Craft QM",
@@ -19480,6 +19520,38 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573166822688": {
+      "uid": "bl4573166822688",
+      "name": "iJetLink DEKA Pitt KC series",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573166822688/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573166821971": {
+      "uid": "bl4573166821971",
+      "name": "iJetLink DEKA Pitt",
+      "price": 432,
+      "link": "https://www.backlash.co.jp/e/item/4573166821971/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573166817363": {
+      "uid": "bl4573166817363",
+      "name": "iJetLink DEKA Pitt KC series",
+      "price": 432,
+      "link": "https://www.backlash.co.jp/e/item/4573166817363/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573119904584": {
+      "uid": "bl4573119904584",
+      "name": "Naburaya Exceed",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4573119904584/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807340280": {
       "uid": "bl4525807340280",
       "name": "Timon Chibi Panicra DR Focus Color",
@@ -22968,38 +23040,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628146705": {
-      "uid": "bl4537628146705",
-      "name": "Forest Pal 2.5g 10 Fluorescent Green",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146705/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146712": {
-      "uid": "bl4537628146712",
-      "name": "Forest Pal 2.5g 11 Fluorescent Pink",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146712/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146729": {
-      "uid": "bl4537628146729",
-      "name": "Forest Pal 2.5g 12 Second Yellow 2",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146729/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628146743": {
-      "uid": "bl4537628146743",
-      "name": "Forest Pal 2.5g 14 Choco Pie",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4537628146743/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4537628146811": {
       "uid": "bl4537628146811",
       "name": "Forest Pal 2.5g 21 Olive Blue Glitter",
@@ -24320,22 +24360,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573166821971": {
-      "uid": "bl4573166821971",
-      "name": "iJetLink DEKA Pitt",
-      "price": 432,
-      "link": "https://www.backlash.co.jp/e/item/4573166821971/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573166817363": {
-      "uid": "bl4573166817363",
-      "name": "iJetLink DEKA Pitt KC series",
-      "price": 432,
-      "link": "https://www.backlash.co.jp/e/item/4573166817363/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573166824156": {
       "uid": "bl4573166824156",
       "name": "iJetLink DEKA Pitt Heroes Color",
@@ -24741,14 +24765,6 @@
       "name": "ValkeIN　VALCYANOM",
       "price": 665,
       "link": "https://www.backlash.co.jp/e/item/4570027039711/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573119904584": {
-      "uid": "bl4573119904584",
-      "name": "Naburaya Exceed",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4573119904584/",
       "shop": "BackLash",
       "stock": true
     },
@@ -26389,14 +26405,6 @@
       "name": "sauribu　Shaath",
       "price": 425,
       "link": "https://www.backlash.co.jp/e/item/4573399363026/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573166822688": {
-      "uid": "bl4573166822688",
-      "name": "iJetLink DEKA Pitt KC series",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573166822688/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30833,6 +30841,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T10:06:26+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (5)</b>\n\n• Rodio Craft Blind Flanker\n  ¥495\n  https://www.backlash.co.jp/e/item/4571385597882/\n\n• Rodio Craft　BLINDE FLANKER\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151248677/\n\n• Rodio Craft　BLINDE FLANKER\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151248875/\n\n• Rodio Craft Jekyll Junior\n  ¥495\n  https://www.backlash.co.jp/e/item/4571169084416/\n\n• Rodio Craft QM\n  ¥495\n  https://www.backlash.co.jp/e/item/4571385590302/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T10:11:36+03:00"
 }
