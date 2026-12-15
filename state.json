@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580058373517": {
+      "uid": "bl4580058373517",
+      "name": "KARTELLAS Parato",
+      "price": 700,
+      "link": "https://www.backlash.co.jp/e/item/4580058373517/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671358896": {
       "uid": "bl4582671358896",
       "name": "ValkeIN Scheila – Dream Collaboration Color – 1.2g",
@@ -7693,14 +7701,6 @@
       "name": "Office eucalyptus B-SPARK",
       "price": 792,
       "link": "https://www.backlash.co.jp/e/item/4582493558436/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580058373517": {
-      "uid": "bl4580058373517",
-      "name": "KARTELLAS Parato",
-      "price": 700,
-      "link": "https://www.backlash.co.jp/e/item/4580058373517/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30874,5 +30874,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-15T09:36:16+03:00"
+  "last_check": "2026-12-15T09:41:39+03:00"
 }
