@@ -10560,6 +10560,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151278384": {
+      "uid": "bl4573151278384",
+      "name": "RodioCraft　 RC Drift Spin 47　 3.2g【2】",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151278384/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4527938059666": {
       "uid": "bl4527938059666",
       "name": "WaterLand Rolling Stick 80H",
@@ -13165,6 +13173,14 @@
       "name": "Forest Mew Native Series 4.2g Thick Plate 2",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4537628462027/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4537628462034": {
+      "uid": "bl4537628462034",
+      "name": "Forest Mew Native Series 4.2g Thick Plate 3",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628462034/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17261,14 +17277,6 @@
       "name": "AALGLATT Carbon Vib 2.2g Limited Color",
       "price": 630,
       "link": "https://www.backlash.co.jp/e/item/4571382996206/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571393642314": {
-      "uid": "bl4571393642314",
-      "name": "ZacTcraft　Buzz Ball",
-      "price": 1080,
-      "link": "https://www.backlash.co.jp/e/item/4571393642314/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22549,14 +22557,6 @@
       "name": "Forest Mew Native Series 4.2g Thick Plate 1",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4537628462010/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4537628462034": {
-      "uid": "bl4537628462034",
-      "name": "Forest Mew Native Series 4.2g Thick Plate 3",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628462034/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30833,6 +30833,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T05:11:54+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• RodioCraft　 RC Drift Spin 47　 3.2g【2】\n  ¥600\n  https://www.backlash.co.jp/e/item/4573151278384/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T05:16:38+03:00"
 }
