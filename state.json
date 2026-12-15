@@ -10560,14 +10560,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151271842": {
-      "uid": "bl4573151271842",
-      "name": "RodioCraft　 RC Drift Spin 47",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573151271842/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571385597882": {
       "uid": "bl4571385597882",
       "name": "Rodio Craft Blind Flanker",
@@ -18237,14 +18229,6 @@
       "name": "Jackal Cutbacker North SP 38g",
       "price": 891,
       "link": "https://www.backlash.co.jp/e/item/4525807268805/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807268744": {
-      "uid": "bl4525807268744",
-      "name": "Jackal Cutbacker North SP 28g",
-      "price": 855,
-      "link": "https://www.backlash.co.jp/e/item/4525807268744/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30874,5 +30858,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-15T14:16:27+03:00"
+  "last_check": "2026-12-15T14:21:35+03:00"
 }
