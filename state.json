@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671358896": {
+      "uid": "bl4582671358896",
+      "name": "ValkeIN Scheila – Dream Collaboration Color – 1.2g",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582671358896/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4533625155603": {
       "uid": "bl4533625155603",
       "name": "Evergreen Crush Diver 40F",
@@ -10552,14 +10560,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151215655": {
-      "uid": "bl4573151215655",
-      "name": "Rodio Craft QM",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151215655/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151215747": {
       "uid": "bl4573151215747",
       "name": "Rodio Craft QM",
@@ -18232,14 +18232,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807268744": {
-      "uid": "bl4525807268744",
-      "name": "Jackal Cutbacker North SP 28g",
-      "price": 855,
-      "link": "https://www.backlash.co.jp/e/item/4525807268744/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4549769190363": {
       "uid": "bl4549769190363",
       "name": "TIEMCO Nabia　50FS",
@@ -24952,6 +24944,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907437160": {
+      "uid": "bl4513907437160",
+      "name": "Mukai Fishing Tremo 28DR Floating",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4513907437160/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573166816670": {
       "uid": "bl4573166816670",
       "name": "I JET LINK Blast It Minnow 66S Area Hot Tune",
@@ -30857,6 +30857,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T09:11:44+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• ValkeIN Scheila – Dream Collaboration Color – 1.2g\n  ¥540\n  https://www.backlash.co.jp/e/item/4582671358896/\n\n• Mukai Fishing Tremo 28DR Floating\n  ¥1,170\n  https://www.backlash.co.jp/e/item/4513907437160/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T09:16:42+03:00"
 }
