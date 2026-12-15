@@ -10560,14 +10560,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571385597882": {
-      "uid": "bl4571385597882",
-      "name": "Rodio Craft Blind Flanker",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571385597882/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151248677": {
       "uid": "bl4573151248677",
       "name": "Rodio Craft　BLINDE FLANKER",
@@ -18237,14 +18229,6 @@
       "name": "Jackal Cutbacker North SP 28g",
       "price": 855,
       "link": "https://www.backlash.co.jp/e/item/4525807268744/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4549769190363": {
-      "uid": "bl4549769190363",
-      "name": "TIEMCO Nabia　50FS",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4549769190363/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30874,5 +30858,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-15T14:36:34+03:00"
+  "last_check": "2026-12-15T14:46:31+03:00"
 }
