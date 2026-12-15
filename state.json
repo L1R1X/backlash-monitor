@@ -6376,14 +6376,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4511474191041": {
-      "uid": "bl4511474191041",
-      "name": "Smith AR Spinner  Trout Model 4.5g",
-      "price": 828,
-      "link": "https://www.backlash.co.jp/e/item/4511474191041/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474183268": {
       "uid": "bl4511474183268",
       "name": "Smith Pure 3.5g  [2]",
@@ -10557,6 +10549,14 @@
       "name": "Rodio Craft Honeycomb T Hook Fluorine Coat Tournament",
       "price": 585,
       "link": "https://www.backlash.co.jp/e/item/4571385609868/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151271842": {
+      "uid": "bl4573151271842",
+      "name": "RodioCraft　 RC Drift Spin 47",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151271842/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18232,6 +18232,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807268744": {
+      "uid": "bl4525807268744",
+      "name": "Jackal Cutbacker North SP 28g",
+      "price": 855,
+      "link": "https://www.backlash.co.jp/e/item/4525807268744/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4549769190363": {
       "uid": "bl4549769190363",
       "name": "TIEMCO Nabia　50FS",
@@ -20357,6 +20365,14 @@
       "name": "Smith AR Spinner  Trout Model Trick Color 2.1g",
       "price": 810,
       "link": "https://www.backlash.co.jp/e/item/4511474209982/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4511474191041": {
+      "uid": "bl4511474191041",
+      "name": "Smith AR Spinner  Trout Model 4.5g",
+      "price": 828,
+      "link": "https://www.backlash.co.jp/e/item/4511474191041/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30857,6 +30873,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T14:26:20+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• RodioCraft　 RC Drift Spin 47\n  ¥600\n  https://www.backlash.co.jp/e/item/4573151271842/\n\n• Jackal Cutbacker North SP 28g\n  ¥855\n  https://www.backlash.co.jp/e/item/4525807268744/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T14:32:07+03:00"
 }
