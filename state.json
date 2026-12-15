@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671309102": {
+      "uid": "bl4582671309102",
+      "name": "ValkeIN High Burst Dream Collaboration Color",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582671309102/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570040693211": {
       "uid": "bl4570040693211",
       "name": "Alfred ALF Spoon 1.7g   #01 Stocking Special",
@@ -373,14 +389,6 @@
       "name": "1089 Koubou Bottom Nyoro 30S",
       "price": 1550,
       "link": "https://www.backlash.co.jp/e/item/4580764716387/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2645,14 +2653,6 @@
       "name": "Lucky Craft x Rodio Craft RC WAH 37F2 2026 Signature Color",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4573632514567/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632516929": {
-      "uid": "bl4573632516929",
-      "name": "Lucky Craft X Rodio Craft　 WAH 37F2",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573632516929/",
       "shop": "BackLash",
       "stock": true
     },
@@ -24944,6 +24944,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573166816670": {
+      "uid": "bl4573166816670",
+      "name": "I JET LINK Blast It Minnow 66S Area Hot Tune",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4573166816670/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151246321": {
       "uid": "bl4573151246321",
       "name": "Rodio Craft RC Releaser 2",
@@ -30841,6 +30849,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T08:51:34+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• ValkeIN High Burst Dream Collaboration Color\n  ¥540\n  https://www.backlash.co.jp/e/item/4582671309102/\n\n• I JET LINK Blast It Minnow 66S Area Hot Tune\n  ¥1,800\n  https://www.backlash.co.jp/e/item/4573166816670/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T08:56:24+03:00"
 }
