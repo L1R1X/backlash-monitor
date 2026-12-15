@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571385591392": {
+      "uid": "bl4571385591392",
+      "name": "Rodio Craft RC Glass Hopper",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4571385591392/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580847002789": {
       "uid": "bl4580847002789",
       "name": "Rob Lure Barbie Girl F",
@@ -301,14 +309,6 @@
       "name": "RodioCract×TIMON TIMON PaniCra MR",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4573151269894/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571385591392": {
-      "uid": "bl4571385591392",
-      "name": "Rodio Craft RC Glass Hopper",
-      "price": 1650,
-      "link": "https://www.backlash.co.jp/e/item/4571385591392/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30850,5 +30850,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-15T07:21:44+03:00"
+  "last_check": "2026-12-15T07:26:36+03:00"
 }
