@@ -1,5 +1,13 @@
 {
   "items": {
+    "bl4560295824126": {
+      "uid": "bl4560295824126",
+      "name": "rob lure　ARABESQUE　0.9g",
+      "price": 342,
+      "link": "https://www.backlash.co.jp/e/item/4560295824126/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393350327": {
       "uid": "bl4548393350327",
       "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
@@ -184,14 +192,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4560295824126": {
-      "uid": "bl4560295824126",
-      "name": "rob lure　ARABESQUE　0.9g",
-      "price": 342,
-      "link": "https://www.backlash.co.jp/e/item/4560295824126/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl0022677332574": {
       "uid": "bl0022677332574",
       "name": "RaPaLa　Count Down ELITE CDE95 【1】",
@@ -245,6 +245,46 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589789548331": {
+      "uid": "bl4589789548331",
+      "name": "Rob lure MINIBESQUE",
+      "price": 360,
+      "link": "https://www.backlash.co.jp/e/item/4589789548331/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589789545071": {
+      "uid": "bl4589789545071",
+      "name": "rob lure BABEL Gachipere",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4589789545071/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4560295828582": {
+      "uid": "bl4560295828582",
+      "name": "Rob lure DEKABESQUE",
+      "price": 342,
+      "link": "https://www.backlash.co.jp/e/item/4560295828582/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589789553298": {
+      "uid": "bl4589789553298",
+      "name": "rob lure　PAPA BARBIE",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4589789553298/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580374765652": {
+      "uid": "bl4580374765652",
+      "name": "rob lure　BABEL",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4580374765652/",
       "shop": "BackLash",
       "stock": true
     },
@@ -1472,27 +1512,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589789545071": {
-      "uid": "bl4589789545071",
-      "name": "rob lure BABEL Gachipere",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4589789545071/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589789545019": {
       "uid": "bl4589789545019",
       "name": "Rob Lure Babel Z Zero 0.45g Gachi Pere",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4589789545019/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580374765652": {
-      "uid": "bl4580374765652",
-      "name": "rob lure　BABEL",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4580374765652/",
       "shop": "BackLash",
       "stock": true
     },
@@ -8296,14 +8320,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589789553298": {
-      "uid": "bl4589789553298",
-      "name": "rob lure　PAPA BARBIE",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4589789553298/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570040692047": {
       "uid": "bl4570040692047",
       "name": "ALFRED Clear Alf 0.5g 0.8g Injection Model Distributor Color",
@@ -9720,14 +9736,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589789548331": {
-      "uid": "bl4589789548331",
-      "name": "Rob lure MINIBESQUE",
-      "price": 342,
-      "link": "https://www.backlash.co.jp/e/item/4589789548331/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570150702339": {
       "uid": "bl4570150702339",
       "name": "Anglers System Dohna 2.0g 2.5g 3.0g Limited Color",
@@ -10549,14 +10557,6 @@
       "name": "Rodio Craft Honeycomb T Hook Fluorine Coat Tournament",
       "price": 585,
       "link": "https://www.backlash.co.jp/e/item/4571385609868/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151271842": {
-      "uid": "bl4573151271842",
-      "name": "RodioCraft　 RC Drift Spin 47",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573151271842/",
       "shop": "BackLash",
       "stock": true
     },
@@ -17856,14 +17856,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4560295828582": {
-      "uid": "bl4560295828582",
-      "name": "Rob lure DEKABESQUE",
-      "price": 342,
-      "link": "https://www.backlash.co.jp/e/item/4560295828582/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4549769138327": {
       "uid": "bl4549769138327",
       "name": "【SALE】TIEMCO　LAKS　50S",
@@ -24960,6 +24952,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907435395": {
+      "uid": "bl4513907435395",
+      "name": "Mukai Fishing Tremo 28DR Floating Ecstatic Color",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4513907435395/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907437160": {
       "uid": "bl4513907437160",
       "name": "Mukai Fishing Tremo 28DR Floating",
@@ -30865,6 +30865,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-15T10:21:55+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Mukai Fishing Tremo 28DR Floating Ecstatic Color\n  ¥1,170\n  https://www.backlash.co.jp/e/item/4513907435395/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-15T10:26:25+03:00"
 }
