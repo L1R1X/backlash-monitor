@@ -11368,6 +11368,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907457397": {
+      "uid": "bl4513907457397",
+      "name": "Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4513907457397/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4541014406021": {
       "uid": "bl4541014406021",
       "name": "Zip Baits Rigge Flat 50S Light Salt",
@@ -11725,6 +11733,14 @@
       "name": "KARTELLAS Cepram 40F",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4573608250666/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907446841": {
+      "uid": "bl4513907446841",
+      "name": "Mukai Fishing x Hidden Fishing Addict Tremo pogo 38HS",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4513907446841/",
       "shop": "BackLash",
       "stock": true
     },
@@ -12365,14 +12381,6 @@
       "name": "Van Fook LC-12BL Reach 1.2 Chart White",
       "price": 405,
       "link": "https://www.backlash.co.jp/e/item/4949146026719/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4949146030938": {
-      "uid": "bl4949146030938",
-      "name": "Van Fook LL-11BL Leather Reach White 1.2g",
-      "price": 405,
-      "link": "https://www.backlash.co.jp/e/item/4949146030938/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21768,14 +21776,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907457397": {
-      "uid": "bl4513907457397",
-      "name": "Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4513907457397/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393314015": {
       "uid": "bl4548393314015",
       "name": "DAYSPROUT REACTION JABBER 2.5g DAYSPROUT REACTION JABBER",
@@ -22101,14 +22101,6 @@
       "name": "Little Jack Gillary 3.6g",
       "price": 1548,
       "link": "https://www.backlash.co.jp/e/item/4571549849031/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513907446841": {
-      "uid": "bl4513907446841",
-      "name": "Mukai Fishing x Hidden Fishing Addict Tremo pogo 38HS",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4513907446841/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30890,5 +30882,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-16T05:26:44+03:00"
+  "last_check": "2026-12-16T05:32:01+03:00"
 }
