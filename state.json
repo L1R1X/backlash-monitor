@@ -19584,6 +19584,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918157166": {
+      "uid": "bl4525918157166",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918157166/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918145705": {
+      "uid": "bl4525918145705",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918145699": {
       "uid": "bl4525918145699",
       "name": "DUO SPEARHEAD RYUK [2]",
@@ -19701,22 +19717,6 @@
       "name": "Disprout DS Baby Vibe 40mm Heroes Color",
       "price": 1450,
       "link": "https://www.backlash.co.jp/e/item/4548393318105/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918157166": {
-      "uid": "bl4525918157166",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918157166/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918145705": {
-      "uid": "bl4525918145705",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30962,5 +30962,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-16T09:56:37+03:00"
+  "last_check": "2026-12-16T10:02:29+03:00"
 }
