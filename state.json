@@ -11512,14 +11512,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907453641": {
-      "uid": "bl4513907453641",
-      "name": "MUKAI FISHING Tremo POGO 38WG",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4513907453641/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4539625055998": {
       "uid": "bl4539625055998",
       "name": "ima ISSEN 45S MAX",
@@ -30962,5 +30954,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-16T12:12:03+03:00"
+  "last_check": "2026-12-16T12:17:10+03:00"
 }
