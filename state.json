@@ -248,6 +248,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671358889": {
+      "uid": "bl4582671358889",
+      "name": "ValkeIN SCHEILA NANO 0.5g Dream Collaboration Color",
+      "price": 570,
+      "link": "https://www.backlash.co.jp/e/item/4582671358889/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918176228": {
+      "uid": "bl4525918176228",
+      "name": "DUO　ONIMASU　110F",
+      "price": 2160,
+      "link": "https://www.backlash.co.jp/e/item/4525918176228/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918184353": {
+      "uid": "bl4525918184353",
+      "name": "DUO　ONIMASU　110F",
+      "price": 2070,
+      "link": "https://www.backlash.co.jp/e/item/4525918184353/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671309034": {
       "uid": "bl4582671309034",
       "name": "ValkeIN High Burst Dream Collaboration Color",
@@ -1525,22 +1549,6 @@
       "name": "DUO SPEARHEAD RYUKI SPIN [2]",
       "price": 1035,
       "link": "https://www.backlash.co.jp/e/item/4525918160159/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918176228": {
-      "uid": "bl4525918176228",
-      "name": "DUO　ONIMASU　110F",
-      "price": 2160,
-      "link": "https://www.backlash.co.jp/e/item/4525918176228/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918184353": {
-      "uid": "bl4525918184353",
-      "name": "DUO　ONIMASU　110F",
-      "price": 2070,
-      "link": "https://www.backlash.co.jp/e/item/4525918184353/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21112,14 +21120,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4549769261315": {
-      "uid": "bl4549769261315",
-      "name": "Tiemco Shumari MD90F Ayu Game",
-      "price": 1800,
-      "link": "https://www.backlash.co.jp/e/item/4549769261315/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632513430": {
       "uid": "bl4573632513430",
       "name": "Rodio Craft Fat MOCA Junior DR-SS　1091color",
@@ -30945,6 +30945,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T09:12:11+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ValkeIN SCHEILA NANO 0.5g Dream Collaboration Color\n  ¥570\n  https://www.backlash.co.jp/e/item/4582671358889/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T09:16:37+03:00"
 }
