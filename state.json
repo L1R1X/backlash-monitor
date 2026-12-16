@@ -248,6 +248,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807340341": {
+      "uid": "bl4525807340341",
+      "name": "TIMON Buriburi Minnow HF  Rattle Focus Color",
+      "price": 1430,
+      "link": "https://www.backlash.co.jp/e/item/4525807340341/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340327": {
+      "uid": "bl4525807340327",
+      "name": "Timon Buriburi Minnow F  Focus Color",
+      "price": 1430,
+      "link": "https://www.backlash.co.jp/e/item/4525807340327/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671324082": {
+      "uid": "bl4582671324082",
+      "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4582671324082/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4533625155603": {
       "uid": "bl4533625155603",
       "name": "Evergreen Crush Diver 40F",
@@ -11509,6 +11533,14 @@
       "name": "ZactCraft Senor Tornado Slim Glow color",
       "price": 678,
       "link": "https://www.backlash.co.jp/e/item/4571393642611/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907453641": {
+      "uid": "bl4513907453641",
+      "name": "MUKAI FISHING Tremo POGO 38WG",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4513907453641/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30953,6 +30985,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T12:36:33+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (4)</b>\n\n• TIMON Buriburi Minnow HF  Rattle Focus Color\n  ¥1,430\n  https://www.backlash.co.jp/e/item/4525807340341/\n\n• Timon Buriburi Minnow F  Focus Color\n  ¥1,430\n  https://www.backlash.co.jp/e/item/4525807340327/\n\n• ValkeIN　 Black Blast 1.8g Dream collaboration color\n  ¥590\n  https://www.backlash.co.jp/e/item/4582671324082/\n\n• MUKAI FISHING Tremo POGO 38WG\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4513907453641/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T12:51:43+03:00"
 }
