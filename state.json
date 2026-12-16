@@ -248,6 +248,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671358919": {
+      "uid": "bl4582671358919",
+      "name": "ValkeIN　 Black Blast 1.3g Dream collaboration color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4582671358919/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782654832": {
+      "uid": "bl4582782654832",
+      "name": "[BackLash Original Color] Deep Paradox Kid—BackLash Special Edition",
+      "price": 580,
+      "link": "https://www.backlash.co.jp/e/item/4582782654832/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671358933": {
+      "uid": "bl4582671358933",
+      "name": "ValkeIN　 Black Blast 2.2g Dream collaboration color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4582671358933/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570150719818": {
       "uid": "bl4570150719818",
       "name": "Anglers System Dohna Dream Collaboration Color 1.0g",
@@ -5845,14 +5869,6 @@
       "name": "ROB lure Shell babel HERO’S color",
       "price": 700,
       "link": "https://www.backlash.co.jp/e/item/4573581498208/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782654832": {
-      "uid": "bl4582782654832",
-      "name": "[BackLash Original Color] Deep Paradox Kid—BackLash Special Edition",
-      "price": 580,
-      "link": "https://www.backlash.co.jp/e/item/4582782654832/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30897,6 +30913,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T06:36:19+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• ValkeIN　 Black Blast 1.3g Dream collaboration color\n  ¥590\n  https://www.backlash.co.jp/e/item/4582671358919/\n\n• ValkeIN　 Black Blast 2.2g Dream collaboration color\n  ¥590\n  https://www.backlash.co.jp/e/item/4582671358933/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T06:42:01+03:00"
 }
