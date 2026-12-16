@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671309027": {
+      "uid": "bl4582671309027",
+      "name": "ValkeIN High Burst Dream Collaboration Color",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582671309027/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570150719863": {
       "uid": "bl4570150719863",
       "name": "Anglers System Dohna Dream Collaboration Color 3.0g",
@@ -30929,6 +30937,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T08:26:23+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ValkeIN High Burst Dream Collaboration Color\n  ¥540\n  https://www.backlash.co.jp/e/item/4582671309027/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T08:32:18+03:00"
 }
