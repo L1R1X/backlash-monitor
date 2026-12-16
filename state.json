@@ -22312,6 +22312,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4949146030938": {
+      "uid": "bl4949146030938",
+      "name": "Van Fook LL-11BL Leather Reach White 1.2g",
+      "price": 405,
+      "link": "https://www.backlash.co.jp/e/item/4949146030938/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4949146030976": {
       "uid": "bl4949146030976",
       "name": "Van Fook LL-15BL Leather Reach Green 1.2g",
@@ -30881,6 +30889,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T05:32:01+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Van Fook LL-11BL Leather Reach White 1.2g\n  ¥405\n  https://www.backlash.co.jp/e/item/4949146030938/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T05:36:39+03:00"
 }
