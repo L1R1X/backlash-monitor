@@ -21120,6 +21120,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4549769261315": {
+      "uid": "bl4549769261315",
+      "name": "Tiemco Shumari MD90F Ayu Game",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4549769261315/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632513430": {
       "uid": "bl4573632513430",
       "name": "Rodio Craft Fat MOCA Junior DR-SS　1091color",
@@ -30945,6 +30953,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T09:16:37+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Tiemco Shumari MD90F Ayu Game\n  ¥1,800\n  https://www.backlash.co.jp/e/item/4549769261315/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T09:21:37+03:00"
 }
