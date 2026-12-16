@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807328479": {
       "uid": "bl4525807328479",
       "name": "Timon Tricolor 67HW",
@@ -509,14 +517,6 @@
       "name": "ValkeIN Scheila – Dream Collaboration Color – 1.2g",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4582671358896/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30962,5 +30962,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-16T11:51:34+03:00"
+  "last_check": "2026-12-16T11:56:49+03:00"
 }
