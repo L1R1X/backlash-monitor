@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807328479": {
+      "uid": "bl4525807328479",
+      "name": "Timon Tricolor 67HW",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4525807328479/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918160159": {
       "uid": "bl4525918160159",
       "name": "DUO SPEARHEAD RYUKI SPIN [2]",
@@ -5077,14 +5085,6 @@
       "name": "Jackall TIMON Tricoroll VIB 60",
       "price": 1242,
       "link": "https://www.backlash.co.jp/e/item/4525807224368/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807328479": {
-      "uid": "bl4525807328479",
-      "name": "Timon Tricolor 67HW",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4525807328479/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30962,5 +30962,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-16T10:41:29+03:00"
+  "last_check": "2026-12-16T10:46:59+03:00"
 }
