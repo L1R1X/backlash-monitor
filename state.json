@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570150719825": {
+      "uid": "bl4570150719825",
+      "name": "Anglers System Dohna Dream Collaboration Color 1.3g",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4570150719825/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918184322": {
+      "uid": "bl4525918184322",
+      "name": "Duo Onymas Kagura 77S",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4525918184322/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589789548331": {
       "uid": "bl4589789548331",
       "name": "Rob lure MINIBESQUE",
@@ -10061,14 +10077,6 @@
       "name": "Duo Spearhead Ryuki 50SP Suspend [1]",
       "price": 1125,
       "link": "https://www.backlash.co.jp/e/item/4525918225216/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918184322": {
-      "uid": "bl4525918184322",
-      "name": "Duo Onymas Kagura 77S",
-      "price": 1800,
-      "link": "https://www.backlash.co.jp/e/item/4525918184322/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30873,6 +30881,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T04:42:06+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Anglers System Dohna Dream Collaboration Color 1.3g\n  ¥590\n  https://www.backlash.co.jp/e/item/4570150719825/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T04:46:58+03:00"
 }
