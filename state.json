@@ -256,14 +256,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582782654832": {
-      "uid": "bl4582782654832",
-      "name": "[BackLash Original Color] Deep Paradox Kid—BackLash Special Edition",
-      "price": 580,
-      "link": "https://www.backlash.co.jp/e/item/4582782654832/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671358933": {
       "uid": "bl4582671358933",
       "name": "ValkeIN　 Black Blast 2.2g Dream collaboration color",
@@ -9189,14 +9181,6 @@
       "name": "HMKL x Earl Glatt ZAGGER 50F1-R Heroes Color",
       "price": 1550,
       "link": "https://www.backlash.co.jp/e/item/4571382990402/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513907447435": {
-      "uid": "bl4513907447435",
-      "name": "Mukai Fishing POGOCRA 30DR-F Limited Edition",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4513907447435/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19552,6 +19536,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782654832": {
+      "uid": "bl4582782654832",
+      "name": "[BackLash Original Color] Deep Paradox Kid—BackLash Special Edition",
+      "price": 580,
+      "link": "https://www.backlash.co.jp/e/item/4582782654832/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573166822688": {
       "uid": "bl4573166822688",
       "name": "iJetLink DEKA Pitt KC series",
@@ -21173,6 +21165,14 @@
       "name": "[Pre-orders now being accepted] [Set of all 20 colors] Velvet Arts Forte 1.5g VELVET ARTS forte",
       "price": 10500,
       "link": "https://www.backlash.co.jp/e/item/4580790862491/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907447435": {
+      "uid": "bl4513907447435",
+      "name": "Mukai Fishing POGOCRA 30DR-F Limited Edition",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4513907447435/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30914,5 +30914,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-16T06:56:19+03:00"
+  "last_check": "2026-12-16T07:02:15+03:00"
 }
