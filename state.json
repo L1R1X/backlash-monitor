@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570150719863": {
+      "uid": "bl4570150719863",
+      "name": "Anglers System Dohna Dream Collaboration Color 3.0g",
+      "price": 620,
+      "link": "https://www.backlash.co.jp/e/item/4570150719863/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570150719849": {
       "uid": "bl4570150719849",
       "name": "Anglers System Dohna Dream Collaboration Color 2.0g",
@@ -30921,6 +30929,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T07:41:21+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Anglers System Dohna Dream Collaboration Color 3.0g\n  ¥620\n  https://www.backlash.co.jp/e/item/4570150719863/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T07:46:46+03:00"
 }
