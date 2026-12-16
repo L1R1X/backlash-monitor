@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918160159": {
+      "uid": "bl4525918160159",
+      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
+      "price": 1035,
+      "link": "https://www.backlash.co.jp/e/item/4525918160159/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671358902": {
+      "uid": "bl4582671358902",
+      "name": "ValkeIN SCHEILA 1.5g Dream Collaboration Color",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582671358902/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671358889": {
       "uid": "bl4582671358889",
       "name": "ValkeIN SCHEILA NANO 0.5g Dream Collaboration Color",
@@ -1541,14 +1557,6 @@
       "name": "Naburaya 2WIN Double-Sided Plated Color",
       "price": 612,
       "link": "https://www.backlash.co.jp/e/item/4573648243413/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918160159": {
-      "uid": "bl4525918160159",
-      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
-      "price": 1035,
-      "link": "https://www.backlash.co.jp/e/item/4525918160159/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19576,6 +19584,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918145699": {
+      "uid": "bl4525918145699",
+      "name": "DUO SPEARHEAD RYUK [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145699/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918160135": {
+      "uid": "bl4525918160135",
+      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
+      "price": 1035,
+      "link": "https://www.backlash.co.jp/e/item/4525918160135/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582782654832": {
       "uid": "bl4582782654832",
       "name": "[BackLash Original Color] Deep Paradox Kid—BackLash Special Edition",
@@ -19693,22 +19717,6 @@
       "name": "DUO SPEARHEAD RYUKI [2]",
       "price": 1125,
       "link": "https://www.backlash.co.jp/e/item/4525918145705/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918145699": {
-      "uid": "bl4525918145699",
-      "name": "DUO SPEARHEAD RYUK [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145699/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918160135": {
-      "uid": "bl4525918160135",
-      "name": "DUO SPEARHEAD RYUKI SPIN [2]",
-      "price": 1035,
-      "link": "https://www.backlash.co.jp/e/item/4525918160135/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30953,6 +30961,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-16T09:36:26+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ValkeIN SCHEILA 1.5g Dream Collaboration Color\n  ¥540\n  https://www.backlash.co.jp/e/item/4582671358902/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-16T09:42:10+03:00"
 }
