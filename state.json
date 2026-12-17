@@ -248,6 +248,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573435106389": {
+      "uid": "bl4573435106389",
+      "name": "PALMS Little Diner Galette GL-31F",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4573435106389/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573527014899": {
+      "uid": "bl4573527014899",
+      "name": "HMKL ZAGGER　65F1",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4573527014899/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580764716387": {
       "uid": "bl4580764716387",
       "name": "1089 Koubou Bottom Nyoro 30S",
@@ -10133,14 +10149,6 @@
       "name": "Mukai Fishing Backstroke 55 Sinking Spiral Color",
       "price": 1800,
       "link": "https://www.backlash.co.jp/e/item/4513907449750/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573527014899": {
-      "uid": "bl4573527014899",
-      "name": "HMKL ZAGGER　65F1",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4573527014899/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31001,6 +31009,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T08:06:20+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• PALMS Little Diner Galette GL-31F\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4573435106389/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T08:11:50+03:00"
 }
