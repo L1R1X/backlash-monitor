@@ -1920,6 +1920,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571169082177": {
+      "uid": "bl4571169082177",
+      "name": "Rodio Craft NOA Jr 1.4g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571169082177/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571169083471": {
       "uid": "bl4571169083471",
       "name": "Rodio Craft NOA Boss 4.4g",
@@ -31025,6 +31033,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T13:41:31+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft NOA Jr 1.4g\n  ¥495\n  https://www.backlash.co.jp/e/item/4571169082177/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T13:46:50+03:00"
 }
