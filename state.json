@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580764716387": {
+      "uid": "bl4580764716387",
+      "name": "1089 Koubou Bottom Nyoro 30S",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4580764716387/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918157012": {
       "uid": "bl4525918157012",
       "name": "DUO SPEARHEAD RYUKI 80S【2】",
@@ -269,14 +277,6 @@
       "name": "rob lure BaBeCon Giant 2.5g HERO’S color",
       "price": 720,
       "link": "https://www.backlash.co.jp/e/item/4573581494811/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580764716387": {
-      "uid": "bl4580764716387",
-      "name": "1089 Koubou Bottom Nyoro 30S",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4580764716387/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31002,5 +31002,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T06:11:46+03:00"
+  "last_check": "2026-12-17T06:16:53+03:00"
 }
