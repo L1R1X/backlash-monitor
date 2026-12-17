@@ -251,7 +251,7 @@
     "bl4573151243498": {
       "uid": "bl4573151243498",
       "name": "Rodio Craft NOA S 1091 Color",
-      "price": 477,
+      "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151243498/",
       "shop": "BackLash",
       "stock": true
@@ -259,7 +259,7 @@
     "bl4573151243511": {
       "uid": "bl4573151243511",
       "name": "Rodio Craft NOA 1091 Color",
-      "price": 477,
+      "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151243511/",
       "shop": "BackLash",
       "stock": true
@@ -267,7 +267,7 @@
     "bl4573151231082": {
       "uid": "bl4573151231082",
       "name": "Rodio Craft NOA B 1091 Color",
-      "price": 477,
+      "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151231082/",
       "shop": "BackLash",
       "stock": true
@@ -1917,6 +1917,30 @@
       "name": "Rodio Craft NOA G 17g",
       "price": 900,
       "link": "https://www.backlash.co.jp/e/item/4573151268330/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151237107": {
+      "uid": "bl4573151237107",
+      "name": "Rodio Craft Noah S 1.0g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151237107/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151257235": {
+      "uid": "bl4573151257235",
+      "name": "Rodio Craft NOA L 0.7g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151257235/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151262116": {
+      "uid": "bl4573151262116",
+      "name": "RodioCraft NOA Heros Color 1.5g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151262116/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19680,6 +19704,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151231099": {
+      "uid": "bl4573151231099",
+      "name": "Rodio Craft NOA Boss  1091 Color",
+      "price": 549,
+      "link": "https://www.backlash.co.jp/e/item/4573151231099/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790861418": {
       "uid": "bl4580790861418",
       "name": "【8 colors total / 1 color set of each】Velvet Arts Golem 2.9g",
@@ -19917,14 +19949,6 @@
       "name": "Rodio Craft NOA B 2.6g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151235967/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151231099": {
-      "uid": "bl4573151231099",
-      "name": "Rodio Craft NOA Boss  1091 Color",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151231099/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31009,6 +31033,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T14:51:41+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (3)</b>\n\n• Rodio Craft Noah S 1.0g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151237107/\n\n• Rodio Craft NOA L 0.7g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151257235/\n\n• RodioCraft NOA Heros Color 1.5g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151262116/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T14:56:37+03:00"
 }
