@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573435106501": {
+      "uid": "bl4573435106501",
+      "name": "PALMS Little Diner Grande GANOFF GA-31S",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4573435106501/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573435106389": {
       "uid": "bl4573435106389",
       "name": "PALMS Little Diner Galette GL-31F",
@@ -31009,6 +31017,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T08:26:34+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• PALMS Little Diner Grande GANOFF GA-31S\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4573435106501/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T08:32:13+03:00"
 }
