@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782655588": {
+      "uid": "bl4582782655588",
+      "name": "[Set of 15, one of each color] Deep Paradox Tyson 1.6g",
+      "price": 9000,
+      "link": "https://www.backlash.co.jp/e/item/4582782655588/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562389260087": {
       "uid": "bl4562389260087",
       "name": "Hero's Dopamine 1.6g",
@@ -1909,14 +1917,6 @@
       "name": "RodioCraft NOA Heros Color 1.5g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151262116/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571169082177": {
-      "uid": "bl4571169082177",
-      "name": "Rodio Craft NOA Jr 1.4g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571169082177/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31025,6 +31025,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T13:36:25+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• [Set of 15, one of each color] Deep Paradox Tyson 1.6g\n  ¥9,000\n  https://www.backlash.co.jp/e/item/4582782655588/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T13:41:31+03:00"
 }
