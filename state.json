@@ -248,6 +248,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151243498": {
+      "uid": "bl4573151243498",
+      "name": "Rodio Craft NOA S 1091 Color",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4573151243498/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151243511": {
+      "uid": "bl4573151243511",
+      "name": "Rodio Craft NOA 1091 Color",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4573151243511/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151231082": {
+      "uid": "bl4573151231082",
+      "name": "Rodio Craft NOA B 1091 Color",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4573151231082/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582782655588": {
       "uid": "bl4582782655588",
       "name": "[Set of 15, one of each color] Deep Paradox Tyson 1.6g",
@@ -1896,30 +1920,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151237107": {
-      "uid": "bl4573151237107",
-      "name": "Rodio Craft Noah S 1.0g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151237107/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151257235": {
-      "uid": "bl4573151257235",
-      "name": "Rodio Craft NOA L 0.7g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151257235/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151262116": {
-      "uid": "bl4573151262116",
-      "name": "RodioCraft NOA Heros Color 1.5g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151262116/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571169082177": {
       "uid": "bl4571169082177",
       "name": "Rodio Craft NOA Jr 1.4g",
@@ -1968,14 +1968,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151243498": {
-      "uid": "bl4573151243498",
-      "name": "Rodio Craft NOA S 1091 Color",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4573151243498/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632515014": {
       "uid": "bl4573632515014",
       "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
@@ -2021,14 +2013,6 @@
       "name": "Rodio Craft NOA B 2.2g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151252650/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151231082": {
-      "uid": "bl4573151231082",
-      "name": "Rodio Craft NOA B 1091 Color",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4573151231082/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2157,14 +2141,6 @@
       "name": "Rodio Craft NOA Jr 1.2g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571385599510/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151243511": {
-      "uid": "bl4573151243511",
-      "name": "Rodio Craft NOA 1091 Color",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4573151243511/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31034,5 +31010,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T14:46:42+03:00"
+  "last_check": "2026-12-17T14:51:41+03:00"
 }
