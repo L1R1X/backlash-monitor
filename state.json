@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562389260087": {
+      "uid": "bl4562389260087",
+      "name": "Hero's Dopamine 1.6g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582782655389": {
       "uid": "bl4582782655389",
       "name": "Deep Paradx TYSON 1.3g",
@@ -333,14 +341,6 @@
       "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
       "price": 590,
       "link": "https://www.backlash.co.jp/e/item/4582671324082/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562389260087": {
-      "uid": "bl4562389260087",
-      "name": "Hero's Dopamine 1.6g",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31018,5 +31018,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T10:41:44+03:00"
+  "last_check": "2026-12-17T10:46:52+03:00"
 }
