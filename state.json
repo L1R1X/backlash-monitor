@@ -3504,14 +3504,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573581515608": {
-      "uid": "bl4573581515608",
-      "name": "rob lure　Punch explosive fishing tune",
-      "price": 990,
-      "link": "https://www.backlash.co.jp/e/item/4573581515608/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573581519835": {
       "uid": "bl4573581519835",
       "name": "rob lure　Pipe fishing guy punch (bottom)",
@@ -20112,6 +20104,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581515608": {
+      "uid": "bl4573581515608",
+      "name": "rob lure　Punch explosive fishing tune",
+      "price": 990,
+      "link": "https://www.backlash.co.jp/e/item/4573581515608/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790861211": {
       "uid": "bl4580790861211",
       "name": "Velvet Arts Daisy 0.8g",
@@ -31034,5 +31034,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-18T00:56:30+03:00"
+  "last_check": "2026-12-18T01:02:25+03:00"
 }
