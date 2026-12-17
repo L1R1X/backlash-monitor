@@ -280,14 +280,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4562389260087": {
-      "uid": "bl4562389260087",
-      "name": "Hero's Dopamine 1.6g",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582782655389": {
       "uid": "bl4582782655389",
       "name": "Deep Paradx TYSON 1.3g",
@@ -1917,6 +1909,14 @@
       "name": "Rodio Craft NOA G 17g",
       "price": 900,
       "link": "https://www.backlash.co.jp/e/item/4573151268330/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151237107": {
+      "uid": "bl4573151237107",
+      "name": "Rodio Craft Noah S 1.0g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151237107/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5749,6 +5749,14 @@
       "name": "Fishing Area Taishaku Splash Top SS Heroes Color",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4582782391331/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782394516": {
+      "uid": "bl4582782394516",
+      "name": "Fishing Area Taishaku Splash Top Heroes Color",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582782394516/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19704,6 +19712,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562389260087": {
+      "uid": "bl4562389260087",
+      "name": "Hero's Dopamine 1.6g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918172763": {
       "uid": "bl4525918172763",
       "name": "DUO SPEARHEAD RYUKI  60S【2】",
@@ -31017,6 +31033,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T15:26:20+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Rodio Craft Noah S 1.0g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151237107/\n\n• Fishing Area Taishaku Splash Top Heroes Color\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4582782394516/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T15:31:59+03:00"
 }
