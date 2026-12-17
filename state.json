@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562389260087": {
+      "uid": "bl4562389260087",
+      "name": "Hero's Dopamine 1.6g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807340341": {
       "uid": "bl4525807340341",
       "name": "TIMON Buriburi Minnow HF  Rattle Focus Color",
@@ -30985,6 +30993,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T03:36:21+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Hero&#x27;s Dopamine 1.6g\n  ¥600\n  https://www.backlash.co.jp/e/item/4562389260087/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T03:42:21+03:00"
 }
