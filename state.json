@@ -19688,6 +19688,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582692472342": {
+      "uid": "bl4582692472342",
+      "name": "NomadicCode Baster 0.7g【2】",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4582692472342/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918172763": {
       "uid": "bl4525918172763",
       "name": "DUO SPEARHEAD RYUKI  60S【2】",
@@ -20125,14 +20133,6 @@
       "name": "ValkeIN Ice Fake 1.1g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4562299495487/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582692472342": {
-      "uid": "bl4582692472342",
-      "name": "NomadicCode Baster 0.7g【2】",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4582692472342/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31018,5 +31018,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T09:36:30+03:00"
+  "last_check": "2026-12-17T09:42:11+03:00"
 }
