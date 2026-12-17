@@ -1920,14 +1920,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4571169082177": {
-      "uid": "bl4571169082177",
-      "name": "Rodio Craft NOA Jr 1.4g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4571169082177/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571169083471": {
       "uid": "bl4571169083471",
       "name": "Rodio Craft NOA Boss 4.4g",
@@ -5757,14 +5749,6 @@
       "name": "Fishing Area Taishaku Splash Top SS Heroes Color",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4582782391331/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782394516": {
-      "uid": "bl4582782394516",
-      "name": "Fishing Area Taishaku Splash Top Heroes Color",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4582782394516/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31026,5 +31010,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T12:11:43+03:00"
+  "last_check": "2026-12-17T12:16:47+03:00"
 }
