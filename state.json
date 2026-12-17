@@ -248,14 +248,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580790861418": {
-      "uid": "bl4580790861418",
-      "name": "【8 colors total / 1 color set of each】Velvet Arts Golem 2.9g",
-      "price": 6480,
-      "link": "https://www.backlash.co.jp/e/item/4580790861418/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4562389260087": {
       "uid": "bl4562389260087",
       "name": "Hero's Dopamine 1.6g",
@@ -1917,6 +1909,14 @@
       "name": "RodioCraft NOA Heros Color 1.5g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151262116/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571169082177": {
+      "uid": "bl4571169082177",
+      "name": "Rodio Craft NOA Jr 1.4g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4571169082177/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5749,6 +5749,14 @@
       "name": "Fishing Area Taishaku Splash Top SS Heroes Color",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4582782391331/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782394516": {
+      "uid": "bl4582782394516",
+      "name": "Fishing Area Taishaku Splash Top Heroes Color",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4582782394516/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19688,6 +19696,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580790861418": {
+      "uid": "bl4580790861418",
+      "name": "【8 colors total / 1 color set of each】Velvet Arts Golem 2.9g",
+      "price": 6480,
+      "link": "https://www.backlash.co.jp/e/item/4580790861418/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918172763": {
       "uid": "bl4525918172763",
       "name": "DUO SPEARHEAD RYUKI  60S【2】",
@@ -31009,6 +31025,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T12:26:23+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Rodio Craft NOA Jr 1.4g\n  ¥495\n  https://www.backlash.co.jp/e/item/4571169082177/\n\n• Fishing Area Taishaku Splash Top Heroes Color\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4582782394516/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T12:31:58+03:00"
 }
