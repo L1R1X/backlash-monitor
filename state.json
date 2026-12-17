@@ -272,14 +272,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582782655588": {
-      "uid": "bl4582782655588",
-      "name": "[Set of 15, one of each color] Deep Paradox Tyson 1.6g",
-      "price": 9000,
-      "link": "https://www.backlash.co.jp/e/item/4582782655588/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582782655389": {
       "uid": "bl4582782655389",
       "name": "Deep Paradx TYSON 1.3g",
@@ -19680,6 +19672,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782655588": {
+      "uid": "bl4582782655588",
+      "name": "[Set of 15, one of each color] Deep Paradox Tyson 1.6g",
+      "price": 9000,
+      "link": "https://www.backlash.co.jp/e/item/4582782655588/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790861418": {
       "uid": "bl4580790861418",
       "name": "【8 colors total / 1 color set of each】Velvet Arts Golem 2.9g",
@@ -31034,5 +31034,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-18T02:26:48+03:00"
+  "last_check": "2026-12-18T02:32:19+03:00"
 }
