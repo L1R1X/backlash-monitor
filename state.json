@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671324082": {
+      "uid": "bl4582671324082",
+      "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4582671324082/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562389260087": {
       "uid": "bl4562389260087",
       "name": "Hero's Dopamine 1.6g",
@@ -269,14 +277,6 @@
       "name": "Timon Buriburi Minnow F  Focus Color",
       "price": 1430,
       "link": "https://www.backlash.co.jp/e/item/4525807340327/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671324082": {
-      "uid": "bl4582671324082",
-      "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
-      "price": 590,
-      "link": "https://www.backlash.co.jp/e/item/4582671324082/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30994,5 +30994,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T04:21:49+03:00"
+  "last_check": "2026-12-17T04:26:44+03:00"
 }
