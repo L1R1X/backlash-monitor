@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782655389": {
+      "uid": "bl4582782655389",
+      "name": "Deep Paradx TYSON 1.3g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4582782655389/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582692472342": {
       "uid": "bl4582692472342",
       "name": "NomadicCode Baster 0.7g【2】",
@@ -6669,14 +6677,6 @@
       "name": "Mukai Fishing Barble",
       "price": 1080,
       "link": "https://www.backlash.co.jp/e/item/4513907403318/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782655389": {
-      "uid": "bl4582782655389",
-      "name": "Deep Paradx TYSON 1.3g",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4582782655389/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31018,5 +31018,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T10:21:44+03:00"
+  "last_check": "2026-12-17T10:26:37+03:00"
 }
