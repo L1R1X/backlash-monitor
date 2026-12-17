@@ -248,6 +248,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580790861418": {
+      "uid": "bl4580790861418",
+      "name": "【8 colors total / 1 color set of each】Velvet Arts Golem 2.9g",
+      "price": 6480,
+      "link": "https://www.backlash.co.jp/e/item/4580790861418/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562389260087": {
       "uid": "bl4562389260087",
       "name": "Hero's Dopamine 1.6g",
@@ -31017,6 +31025,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T11:21:35+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• 【8 colors total / 1 color set of each】Velvet Arts Golem 2.9g\n  ¥6,480\n  https://www.backlash.co.jp/e/item/4580790861418/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T11:26:36+03:00"
 }
