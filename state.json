@@ -4800,6 +4800,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580405087708": {
+      "uid": "bl4580405087708",
+      "name": "BOMBADA Yorozu Spoon,  #Rose Gold",
+      "price": 2000,
+      "link": "https://www.backlash.co.jp/e/item/4580405087708/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580405087692": {
       "uid": "bl4580405087692",
       "name": "BOMBADA Yorozu Spoon,  #Rose Gold",
@@ -30993,6 +31001,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-17T05:51:50+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• BOMBADA Yorozu Spoon,  #Rose Gold\n  ¥2,000\n  https://www.backlash.co.jp/e/item/4580405087708/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-17T05:56:41+03:00"
 }
