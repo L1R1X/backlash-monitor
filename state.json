@@ -368,22 +368,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807340341": {
-      "uid": "bl4525807340341",
-      "name": "TIMON Buriburi Minnow HF  Rattle Focus Color",
-      "price": 1430,
-      "link": "https://www.backlash.co.jp/e/item/4525807340341/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807340327": {
-      "uid": "bl4525807340327",
-      "name": "Timon Buriburi Minnow F  Focus Color",
-      "price": 1430,
-      "link": "https://www.backlash.co.jp/e/item/4525807340327/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4533625155603": {
       "uid": "bl4533625155603",
       "name": "Evergreen Crush Diver 40F",
@@ -19728,6 +19712,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525807340341": {
+      "uid": "bl4525807340341",
+      "name": "TIMON Buriburi Minnow HF  Rattle Focus Color",
+      "price": 1430,
+      "link": "https://www.backlash.co.jp/e/item/4525807340341/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340327": {
+      "uid": "bl4525807340327",
+      "name": "Timon Buriburi Minnow F  Focus Color",
+      "price": 1430,
+      "link": "https://www.backlash.co.jp/e/item/4525807340327/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918157166": {
       "uid": "bl4525918157166",
       "name": "DUO SPEARHEAD RYUKI [2]",
@@ -31034,5 +31034,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-18T00:11:45+03:00"
+  "last_check": "2026-12-18T00:17:07+03:00"
 }
