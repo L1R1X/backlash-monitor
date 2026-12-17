@@ -19672,6 +19672,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918172763": {
+      "uid": "bl4525918172763",
+      "name": "DUO SPEARHEAD RYUKI  60S【2】",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4525918172763/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918157166": {
       "uid": "bl4525918157166",
       "name": "DUO SPEARHEAD RYUKI [2]",
@@ -20317,14 +20325,6 @@
       "name": "DUO　SPEARHEAD RYUKI　95S",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4525918129163/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918172763": {
-      "uid": "bl4525918172763",
-      "name": "DUO SPEARHEAD RYUKI  60S",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4525918172763/",
       "shop": "BackLash",
       "stock": true
     },
@@ -24957,14 +24957,6 @@
       "name": "Naburaya　CHIP　0.8g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4573119919311/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573119925572": {
-      "uid": "bl4573119925572",
-      "name": "Naburaya accuracy Uchoten Color 0.6g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573119925572/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31002,5 +30994,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-17T05:02:30+03:00"
+  "last_check": "2026-12-17T05:06:55+03:00"
 }
