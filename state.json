@@ -299,7 +299,7 @@
     "bl4582493558979": {
       "uid": "bl4582493558979",
       "name": "HMKL ZAGGER　50F1",
-      "price": 1490,
+      "price": 1400,
       "link": "https://www.backlash.co.jp/e/item/4582493558979/",
       "shop": "BackLash",
       "stock": true
@@ -957,6 +957,78 @@
       "name": "ValkeIN High Burst Dream Collaboration Color",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4582671309102/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040693211": {
+      "uid": "bl4570040693211",
+      "name": "Alfred ALF Spoon 1.7g   #01 Stocking Special",
+      "price": 700,
+      "link": "https://www.backlash.co.jp/e/item/4570040693211/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571385591392": {
+      "uid": "bl4571385591392",
+      "name": "Rodio Craft RC Glass Hopper",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4571385591392/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580847002789": {
+      "uid": "bl4580847002789",
+      "name": "Rob Lure Barbie Girl F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4580847002789/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582692474124": {
+      "uid": "bl4582692474124",
+      "name": "Nomadic Code Betts 1.16g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4582692474124/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549761011529": {
+      "uid": "bl4549761011529",
+      "name": "Shimano Dive Rise 55F 1091 Color",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4549761011529/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549761011482": {
+      "uid": "bl4549761011482",
+      "name": "Shimano Dive Rise 45F 1091 Color",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4549761011482/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447317158": {
+      "uid": "bl4514447317158",
+      "name": "Lucky Craft Bottom Crappie Bottom Max SS",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4514447317158/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151269993": {
+      "uid": "bl4573151269993",
+      "name": "RodioCraft×TIMON　Panicura DR",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4573151269993/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151269894": {
+      "uid": "bl4573151269894",
+      "name": "RodioCract×TIMON TIMON PaniCra MR",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4573151269894/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2757,14 +2829,6 @@
       "name": "Kokonoe Lures Koko Nyoro chibi",
       "price": 1300,
       "link": "https://www.backlash.co.jp/e/item/4562371543037/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582493548789": {
-      "uid": "bl4582493548789",
-      "name": "Office Eucalyptus Takumi Snap JPS",
-      "price": 900,
-      "link": "https://www.backlash.co.jp/e/item/4582493548789/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30969,6 +31033,15 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T11:36:33+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (9)</b>\n\n• Alfred ALF Spoon 1.7g   #01 Stocking Special\n  ¥700\n  https://www.backlash.co.jp/e/item/4570040693211/\n\n• Rodio Craft RC Glass Hopper\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4571385591392/\n\n• Rob Lure Barbie Girl F\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4580847002789/\n\n• Nomadic Code Betts 1.16g\n  ¥450\n  https://www.backlash.co.jp/e/item/4582692474124/\n\n• Shimano Dive Rise 55F 1091 Color\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4549761011529/\n\n• Shimano Dive Rise 45F 1091 Color\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4549761011482/\n\n• Lucky Craft Bottom Crappie Bottom Max SS\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4514447317158/\n\n• RodioCraft×TIMON　Panicura DR\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4573151269993/\n\n• RodioCract×TIMON TIMON PaniCra MR\n  ¥1,350\n  https://www.backlash.co.jp/e/item/4573151269894/",
+      "delivered": []
+    },
+    {
+      "text": "📉 <b>BackLash — снижение цены (1)</b>\n\n• HMKL ZAGGER　50F1\n  ¥1,490 → ¥1,400\n  https://www.backlash.co.jp/e/item/4582493558979/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T11:41:55+03:00"
 }
