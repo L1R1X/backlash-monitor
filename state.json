@@ -256,11 +256,91 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582759114659": {
-      "uid": "bl4582759114659",
-      "name": "God Hands Stacker Vibe Titanium 2.8g",
-      "price": 900,
-      "link": "https://www.backlash.co.jp/e/item/4582759114659/",
+    "bl4582493557323": {
+      "uid": "bl4582493557323",
+      "name": "Office Eucalyptus Tact 1.2g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4582493557323/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582493559129": {
+      "uid": "bl4582493559129",
+      "name": "Office eucalyptus B-SPARK 1091 color",
+      "price": 702,
+      "link": "https://www.backlash.co.jp/e/item/4582493559129/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570089783478": {
+      "uid": "bl4570089783478",
+      "name": "Office eucalyptus B-SPARK Uchoten color 2.5g",
+      "price": 702,
+      "link": "https://www.backlash.co.jp/e/item/4570089783478/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759113607": {
+      "uid": "bl4582759113607",
+      "name": "God Hands Fuga Tournament Edition 0.5g【2】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759113607/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759114109": {
+      "uid": "bl4582759114109",
+      "name": "God Hands Fuga 0.5g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114109/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582211343481": {
+      "uid": "bl4582211343481",
+      "name": "God Hands Fuga Tournament Edition 0.5g【1】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582211343481/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759114758": {
+      "uid": "bl4582759114758",
+      "name": "God Hands Fuga Tournament Edition 0.4g【1】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759114758/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759114956": {
+      "uid": "bl4582759114956",
+      "name": "God Hands Fuga Tournament Edition 0.4g【2】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759114956/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582211343627": {
+      "uid": "bl4582211343627",
+      "name": "God Hands Fuga Tournament Edition 0.8g 【1】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582211343627/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759113522": {
+      "uid": "bl4582759113522",
+      "name": "God Hands Fuga Tournament Edition 0.8g【2】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759113522/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759111122": {
+      "uid": "bl4582759111122",
+      "name": "God Hands Fuga Tournament Edition 1.0g",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759111122/",
       "shop": "BackLash",
       "stock": true
     },
@@ -272,11 +352,67 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759113775": {
+      "uid": "bl4582759113775",
+      "name": "God Hands Gigas lavin 1.6g 2.4g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759113775/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759113898": {
+      "uid": "bl4582759113898",
+      "name": "God Hands MidRabin Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759113898/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759114000": {
+      "uid": "bl4582759114000",
+      "name": "God Hands Rabin 1.0g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114000/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759114659": {
+      "uid": "bl4582759114659",
+      "name": "God Hands Stacker Vibe Titanium 2.8g",
+      "price": 900,
+      "link": "https://www.backlash.co.jp/e/item/4582759114659/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759110569": {
       "uid": "bl4582759110569",
       "name": "God Hands　 Stacker Vibe 23mm",
       "price": 738,
       "link": "https://www.backlash.co.jp/e/item/4582759110569/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570089784727": {
+      "uid": "bl4570089784727",
+      "name": "Office Eucalyptus Minikura HF 1091 Color",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4570089784727/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570089784185": {
+      "uid": "bl4570089784185",
+      "name": "Office Eucalyptus Minikura HF 1091 Color",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4570089784185/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570089781269": {
+      "uid": "bl4570089781269",
+      "name": "HMKL x Office Eucalyptus Zagger 50F1-R",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4570089781269/",
       "shop": "BackLash",
       "stock": true
     },
@@ -821,38 +957,6 @@
       "name": "Valkein Hydram F (Floating) Backlash Special Color 2025",
       "price": 2000,
       "link": "https://www.backlash.co.jp/e/item/4582671326161/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671321197": {
-      "uid": "bl4582671321197",
-      "name": "Valkein KUGA Nano Floating/Sinking Backlash Special Color 2024",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4582671321197/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580847001720": {
-      "uid": "bl4580847001720",
-      "name": "Rob Lure Barbie Girl F Heroes Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4580847001720/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4560456885454": {
-      "uid": "bl4560456885454",
-      "name": "Naburaya ACCURACY 0.9g",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4560456885454/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671334388": {
-      "uid": "bl4582671334388",
-      "name": "ValkeIN Hydrum 100S",
-      "price": 2500,
-      "link": "https://www.backlash.co.jp/e/item/4582671334388/",
       "shop": "BackLash",
       "stock": true
     },
@@ -14021,30 +14125,6 @@
       "name": "Office eucalyptus　Bug　0.8g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4582493547089/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582493557323": {
-      "uid": "bl4582493557323",
-      "name": "Office Eucalyptus Tact 1.2g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4582493557323/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582493559129": {
-      "uid": "bl4582493559129",
-      "name": "Office eucalyptus B-SPARK 1091 color",
-      "price": 702,
-      "link": "https://www.backlash.co.jp/e/item/4582493559129/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570089783478": {
-      "uid": "bl4570089783478",
-      "name": "Office eucalyptus B-SPARK Uchoten color 2.5g",
-      "price": 702,
-      "link": "https://www.backlash.co.jp/e/item/4570089783478/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30937,6 +31017,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T11:06:14+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (14)</b>\n\n• God Hands Fuga Tournament Edition 0.5g【2】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759113607/\n\n• God Hands Fuga 0.5g Dream collaboration color\n  ¥500\n  https://www.backlash.co.jp/e/item/4582759114109/\n\n• God Hands Fuga Tournament Edition 0.5g【1】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582211343481/\n\n• God Hands Fuga Tournament Edition 0.4g【1】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759114758/\n\n• God Hands Fuga Tournament Edition 0.4g【2】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759114956/\n\n• God Hands Fuga Tournament Edition 0.8g 【1】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582211343627/\n\n• God Hands Fuga Tournament Edition 0.8g【2】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759113522/\n\n• God Hands Fuga Tournament Edition 1.0g\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759111122/\n\n• God Hands Gigas lavin 1.6g 2.4g Dream collaboration color\n  ¥500\n  https://www.backlash.co.jp/e/item/4582759113775/\n\n• God Hands MidRabin Dream collaboration color\n  ¥500\n  https://www.backlash.co.jp/e/item/4582759113898/\n\n• God Hands Rabin 1.0g Dream collaboration color\n  ¥500\n  https://www.backlash.co.jp/e/item/4582759114000/\n\n• Office Eucalyptus Minikura HF 1091 Color\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4570089784727/\n\n• Office Eucalyptus Minikura HF 1091 Color\n  ¥1,305\n  https://www.backlash.co.jp/e/item/4570089784185/\n\n• HMKL x Office Eucalyptus Zagger 50F1-R\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4570089781269/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T11:11:50+03:00"
 }
