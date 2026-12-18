@@ -13424,6 +13424,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4514447287215": {
+      "uid": "bl4514447287215",
+      "name": "Lucky Craft Deep Cra-pea SFT Bell",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4514447287215/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447307029": {
+      "uid": "bl4514447307029",
+      "name": "Lucky Craft Deep Cra-pea LC MAX-F",
+      "price": 1378,
+      "link": "https://www.backlash.co.jp/e/item/4514447307029/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447098880": {
       "uid": "bl4514447098880",
       "name": "Lucky Craft Magnum Cra-pea MR",
@@ -31017,6 +31033,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T14:21:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Lucky Craft Deep Cra-pea SFT Bell\n  ¥1,400\n  https://www.backlash.co.jp/e/item/4514447287215/\n\n• Lucky Craft Deep Cra-pea LC MAX-F\n  ¥1,378\n  https://www.backlash.co.jp/e/item/4514447307029/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T14:26:38+03:00"
 }
