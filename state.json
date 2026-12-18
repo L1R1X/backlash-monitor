@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573527014899": {
+      "uid": "bl4573527014899",
+      "name": "HMKL ZAGGER　65F1",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4573527014899/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151243498": {
       "uid": "bl4573151243498",
       "name": "Rodio Craft NOA S 1091 Color",
@@ -325,14 +333,6 @@
       "name": "PALMS Little Diner Galette GL-31F",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4573435106389/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573527014899": {
-      "uid": "bl4573527014899",
-      "name": "HMKL ZAGGER　65F1",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4573527014899/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-18T10:16:35+03:00"
+  "last_check": "2026-12-18T10:22:07+03:00"
 }
