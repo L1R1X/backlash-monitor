@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671339529": {
+      "uid": "bl4582671339529",
+      "name": "【8 colors】 Valkein Liome Nano 【3】",
+      "price": 1422,
+      "link": "https://www.backlash.co.jp/e/item/4582671339529/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580847002680": {
       "uid": "bl4580847002680",
       "name": "Rob Lure x KARTELLAS  RURAN",
@@ -31041,6 +31049,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T06:21:37+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• 【8 colors】 Valkein Liome Nano 【3】\n  ¥1,422\n  https://www.backlash.co.jp/e/item/4582671339529/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T06:26:30+03:00"
 }
