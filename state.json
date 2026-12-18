@@ -1,5 +1,13 @@
 {
   "items": {
+    "bl4548393350914": {
+      "uid": "bl4548393350914",
+      "name": "DAYSPROUT Eagle Player 50 Slim / GJ Canta color",
+      "price": 1300,
+      "link": "https://www.backlash.co.jp/e/item/4548393350914/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4560295824126": {
       "uid": "bl4560295824126",
       "name": "rob lure　ARABESQUE　0.9g",
@@ -248,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151243498": {
       "uid": "bl4573151243498",
       "name": "Rodio Craft NOA S 1091 Color",
@@ -365,14 +381,6 @@
       "name": "ValkeIN　 Black Blast 1.8g Dream collaboration color",
       "price": 590,
       "link": "https://www.backlash.co.jp/e/item/4582671324082/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -949,14 +957,6 @@
       "name": "ValkeIN Li-Worm Nano【1】",
       "price": 1422,
       "link": "https://www.backlash.co.jp/e/item/4589873950545/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671339529": {
-      "uid": "bl4582671339529",
-      "name": "【8 colors】 Valkein Liome Nano 【3】",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4582671339529/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31041,6 +31041,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T06:11:46+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• DAYSPROUT Eagle Player 50 Slim / GJ Canta color\n  ¥1,300\n  https://www.backlash.co.jp/e/item/4548393350914/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T06:16:38+03:00"
 }
