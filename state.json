@@ -272,6 +272,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151231099": {
+      "uid": "bl4573151231099",
+      "name": "Rodio Craft NOA Boss  1091 Color",
+      "price": 549,
+      "link": "https://www.backlash.co.jp/e/item/4573151231099/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582782655389": {
       "uid": "bl4582782655389",
       "name": "Deep Paradx TYSON 1.3g",
@@ -31033,6 +31041,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T05:06:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft NOA Boss  1091 Color\n  ¥549\n  https://www.backlash.co.jp/e/item/4573151231099/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T05:12:02+03:00"
 }
