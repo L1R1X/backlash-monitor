@@ -256,6 +256,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570150715728": {
+      "uid": "bl4570150715728",
+      "name": "Angler's System x Disprout Eagle Player 50 Slim GJ",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4570150715728/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570150715704": {
+      "uid": "bl4570150715704",
+      "name": "Angler's System × DAYSPROUT Pico Pico Eagle Player MS",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4570150715704/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570089784307": {
       "uid": "bl4570089784307",
       "name": "Office Eucalyptus esa 25.3mm",
@@ -31033,6 +31049,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T14:26:38+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• Angler&#x27;s System x Disprout Eagle Player 50 Slim GJ\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4570150715728/\n\n• Angler&#x27;s System × DAYSPROUT Pico Pico Eagle Player MS\n  ¥1,500\n  https://www.backlash.co.jp/e/item/4570150715704/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T14:31:59+03:00"
 }
