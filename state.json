@@ -19672,19 +19672,19 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918246266": {
+      "uid": "bl4525918246266",
+      "name": "DUO　SPEARHEAD RYUKI　110S【2】",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4525918246266/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918129163": {
       "uid": "bl4525918129163",
       "name": "DUO　SPEARHEAD RYUKI　95S",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4525918129163/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151231099": {
-      "uid": "bl4573151231099",
-      "name": "Rodio Craft NOA Boss  1091 Color",
-      "price": 549,
-      "link": "https://www.backlash.co.jp/e/item/4573151231099/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31033,6 +31033,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T04:41:52+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• DUO　SPEARHEAD RYUKI　110S【2】\n  ¥1,530\n  https://www.backlash.co.jp/e/item/4525918246266/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T04:47:12+03:00"
 }
