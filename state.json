@@ -16880,14 +16880,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907451692": {
-      "uid": "bl4513907451692",
-      "name": "Mukai Fishing x Hidden Fishing Tremopogo 38HSWG",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4513907451692/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4513907453986": {
       "uid": "bl4513907453986",
       "name": "Mukai Fishing Smash 25MR SSWG",
@@ -24496,6 +24488,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907451692": {
+      "uid": "bl4513907451692",
+      "name": "Mukai Fishing x Hidden Fishing Tremopogo 38HSWG",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4513907451692/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907444946": {
       "uid": "bl4513907444946",
       "name": "Mukai Fishing Grand Tremo 40MR Floating 1091 Color",
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-18T15:26:36+03:00"
+  "last_check": "2026-12-18T15:32:16+03:00"
 }
