@@ -256,6 +256,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759114659": {
+      "uid": "bl4582759114659",
+      "name": "God Hands Stacker Vibe Titanium 2.8g",
+      "price": 900,
+      "link": "https://www.backlash.co.jp/e/item/4582759114659/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562375006750": {
+      "uid": "bl4562375006750",
+      "name": "Peach Bison Peach 0.8g Limited Edition Kitagata Special Color 2026",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4562375006750/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759110569": {
+      "uid": "bl4582759110569",
+      "name": "God Hands　 Stacker Vibe 23mm",
+      "price": 738,
+      "link": "https://www.backlash.co.jp/e/item/4582759110569/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573527014899": {
       "uid": "bl4573527014899",
       "name": "HMKL ZAGGER　65F1",
@@ -933,30 +957,6 @@
       "name": "SMITH Kurun Type2　1.5g",
       "price": 720,
       "link": "https://www.backlash.co.jp/e/item/4511474341040/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571675034790": {
-      "uid": "bl4571675034790",
-      "name": "HMKL Rattlin' K-I Minnow 50",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4571675034790/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671358049": {
-      "uid": "bl4582671358049",
-      "name": "Valkein Shine Ride 55",
-      "price": 1530,
-      "link": "https://www.backlash.co.jp/e/item/4582671358049/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4589873950545": {
-      "uid": "bl4589873950545",
-      "name": "ValkeIN Li-Worm Nano【1】",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4589873950545/",
       "shop": "BackLash",
       "stock": true
     },
@@ -8933,22 +8933,6 @@
       "name": "Jackall OTORI MINNOW VIB 98 HEAVY",
       "price": 1665,
       "link": "https://www.backlash.co.jp/e/item/4525807307856/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759110569": {
-      "uid": "bl4582759110569",
-      "name": "God Hands　 Stacker Vibe 23mm",
-      "price": 738,
-      "link": "https://www.backlash.co.jp/e/item/4582759110569/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759114659": {
-      "uid": "bl4582759114659",
-      "name": "God Hands Stacker Vibe Titanium 2.8g",
-      "price": 900,
-      "link": "https://www.backlash.co.jp/e/item/4582759114659/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31049,6 +31033,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-18T10:41:48+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Peach Bison Peach 0.8g Limited Edition Kitagata Special Color 2026\n  ¥495\n  https://www.backlash.co.jp/e/item/4562375006750/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-18T10:46:36+03:00"
 }
