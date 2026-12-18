@@ -992,6 +992,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513944001102": {
+      "uid": "bl4513944001102",
+      "name": "Pazdesign Mouton Fly Patch ZAC-811",
+      "price": 360,
+      "link": "https://www.backlash.co.jp/e/item/4513944001102/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838923789": {
       "uid": "bl4580838923789",
       "name": "DAYSPROUT x Sauribu PicoPico Eagle Player MS",
@@ -19664,6 +19672,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918129163": {
+      "uid": "bl4525918129163",
+      "name": "DUO　SPEARHEAD RYUKI　95S",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4525918129163/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151231099": {
       "uid": "bl4573151231099",
       "name": "Rodio Craft NOA Boss  1091 Color",
@@ -19829,14 +19845,6 @@
       "name": "[BackLash Exclusive] Smith Dangouo (Dumpling Fish) Meister Color BackLash Original Color",
       "price": 1540,
       "link": "https://www.backlash.co.jp/e/item/4511474342504/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513944001102": {
-      "uid": "bl4513944001102",
-      "name": "Pazdesign Mouton Fly Patch ZAC-811",
-      "price": 360,
-      "link": "https://www.backlash.co.jp/e/item/4513944001102/",
       "shop": "BackLash",
       "stock": true
     },
@@ -20349,14 +20357,6 @@
       "name": "DUO　SPEARHEAD RYUKI　110S",
       "price": 1530,
       "link": "https://www.backlash.co.jp/e/item/4525918111687/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918129163": {
-      "uid": "bl4525918129163",
-      "name": "DUO　SPEARHEAD RYUKI　95S",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4525918129163/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31034,5 +31034,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-18T04:21:40+03:00"
+  "last_check": "2026-12-18T04:26:37+03:00"
 }
