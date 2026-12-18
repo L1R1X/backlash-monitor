@@ -256,14 +256,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570150715728": {
-      "uid": "bl4570150715728",
-      "name": "Angler's System x Disprout Eagle Player 50 Slim GJ",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4570150715728/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570150715704": {
       "uid": "bl4570150715704",
       "name": "Angler's System × DAYSPROUT Pico Pico Eagle Player MS",
@@ -957,6 +949,14 @@
       "name": "KARTELLAS Parato",
       "price": 700,
       "link": "https://www.backlash.co.jp/e/item/4580058373517/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671358896": {
+      "uid": "bl4582671358896",
+      "name": "ValkeIN Scheila – Dream Collaboration Color – 1.2g",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582671358896/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19672,6 +19672,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570150715728": {
+      "uid": "bl4570150715728",
+      "name": "Angler's System x Disprout Eagle Player 50 Slim GJ",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4570150715728/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918246266": {
       "uid": "bl4525918246266",
       "name": "DUO　SPEARHEAD RYUKI　110S【2】",
@@ -31041,6 +31049,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-19T02:02:15+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• ValkeIN Scheila – Dream Collaboration Color – 1.2g\n  ¥540\n  https://www.backlash.co.jp/e/item/4582671358896/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-19T02:06:23+03:00"
 }
