@@ -1,5 +1,13 @@
 {
   "items": {
+    "bl4548393350327": {
+      "uid": "bl4548393350327",
+      "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
+      "price": 1170,
+      "link": "https://www.backlash.co.jp/e/item/4548393350327/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838923741": {
       "uid": "bl4580838923741",
       "name": "DAYSPROUT x Sauribu Eagle Player 50 Slim / GJ",
@@ -21,14 +29,6 @@
       "name": "rob lure　ARABESQUE　0.9g",
       "price": 342,
       "link": "https://www.backlash.co.jp/e/item/4560295824126/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4548393350327": {
-      "uid": "bl4548393350327",
-      "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
-      "price": 1170,
-      "link": "https://www.backlash.co.jp/e/item/4548393350327/",
       "shop": "BackLash",
       "stock": true
     },
@@ -253,6 +253,70 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580790862171": {
+      "uid": "bl4580790862171",
+      "name": "Velvet Arts Daisy 0.4g",
+      "price": 546,
+      "link": "https://www.backlash.co.jp/e/item/4580790862171/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580790860412": {
+      "uid": "bl4580790860412",
+      "name": "Velvet Arts Forte 2.1g",
+      "price": 546,
+      "link": "https://www.backlash.co.jp/e/item/4580790860412/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151263519": {
+      "uid": "bl4573151263519",
+      "name": "Rodio Craft/Jackal Rodio Ver Chibi Panicla SR",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4573151263519/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151263618": {
+      "uid": "bl4573151263618",
+      "name": "Rodio Craft/Jackall Rodio Ver Chibi PaniclaDR",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4573151263618/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580790862775": {
+      "uid": "bl4580790862775",
+      "name": "Velvet Arts Daisy 0.7g",
+      "price": 546,
+      "link": "https://www.backlash.co.jp/e/item/4580790862775/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340242": {
+      "uid": "bl4525807340242",
+      "name": "Timon Chibi Panicra SR Focus Color",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807340242/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340266": {
+      "uid": "bl4525807340266",
+      "name": "Timon Chibi Panicra SR-SS Focus Color",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807340266/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580847002789": {
+      "uid": "bl4580847002789",
+      "name": "Rob Lure Barbie Girl F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4580847002789/",
       "shop": "BackLash",
       "stock": true
     },
@@ -1008,14 +1072,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580847002789": {
-      "uid": "bl4580847002789",
-      "name": "Rob Lure Barbie Girl F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4580847002789/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582692474124": {
       "uid": "bl4582692474124",
       "name": "Nomadic Code Betts 1.16g",
@@ -1112,22 +1168,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807340266": {
-      "uid": "bl4525807340266",
-      "name": "Timon Chibi Panicra SR-SS Focus Color",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807340266/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807340242": {
-      "uid": "bl4525807340242",
-      "name": "Timon Chibi Panicra SR Focus Color",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807340242/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671326161": {
       "uid": "bl4582671326161",
       "name": "Valkein Hydram F (Floating) Backlash Special Color 2025",
@@ -1197,14 +1237,6 @@
       "name": "[BackLash Exclusive] Sauribu Shaath DM Meister Color BackLash Original Color",
       "price": 583,
       "link": "https://www.backlash.co.jp/e/item/4580838924106/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580790862775": {
-      "uid": "bl4580790862775",
-      "name": "Velvet Arts Daisy 0.7g",
-      "price": 546,
-      "link": "https://www.backlash.co.jp/e/item/4580790862775/",
       "shop": "BackLash",
       "stock": true
     },
@@ -3733,22 +3765,6 @@
       "name": "JACKALL TIMON Chibi Panicura DR  [1]",
       "price": 1287,
       "link": "https://www.backlash.co.jp/e/item/4582418085832/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151263618": {
-      "uid": "bl4573151263618",
-      "name": "Rodio Craft/Jackall Rodio Ver Chibi PaniclaDR",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4573151263618/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151263519": {
-      "uid": "bl4573151263519",
-      "name": "Rodio Craft/Jackal Rodio Ver Chibi Panicla SR",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4573151263519/",
       "shop": "BackLash",
       "stock": true
     },
@@ -6440,14 +6456,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580790860412": {
-      "uid": "bl4580790860412",
-      "name": "Velvet Arts Forte 2.1g",
-      "price": 546,
-      "link": "https://www.backlash.co.jp/e/item/4580790860412/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447256136": {
       "uid": "bl4514447256136",
       "name": "LUCKY CRAFT UN-FAIR SUPER SLIM 50F",
@@ -7845,14 +7853,6 @@
       "name": "Retreex  Pylon60 RX Tune",
       "price": 1575,
       "link": "https://www.backlash.co.jp/e/item/4573687820170/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580790862171": {
-      "uid": "bl4580790862171",
-      "name": "Velvet Arts Daisy 0.4g",
-      "price": 546,
-      "link": "https://www.backlash.co.jp/e/item/4580790862171/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T08:51:47+03:00"
+  "last_check": "2026-12-19T08:56:47+03:00"
 }
