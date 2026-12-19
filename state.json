@@ -256,6 +256,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759113775": {
+      "uid": "bl4582759113775",
+      "name": "God Hands Gigas lavin 1.6g 2.4g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759113775/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759113898": {
+      "uid": "bl4582759113898",
+      "name": "God Hands MidRabin Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759113898/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759114000": {
+      "uid": "bl4582759114000",
+      "name": "God Hands Rabin 1.0g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114000/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759114109": {
       "uid": "bl4582759114109",
       "name": "God Hands Fuga 0.5g Dream collaboration color",
@@ -581,30 +605,6 @@
       "name": "Peach Bison Peach 0.8g Limited Edition Kitagata Special Color 2026",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4562375006750/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759113775": {
-      "uid": "bl4582759113775",
-      "name": "God Hands Gigas lavin 1.6g 2.4g Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759113775/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759113898": {
-      "uid": "bl4582759113898",
-      "name": "God Hands MidRabin Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759113898/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759114000": {
-      "uid": "bl4582759114000",
-      "name": "God Hands Rabin 1.0g Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759114000/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T10:01:47+03:00"
+  "last_check": "2026-12-19T10:03:14+03:00"
 }
