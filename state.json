@@ -256,6 +256,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4514447308552": {
+      "uid": "bl4514447308552",
+      "name": "Lucky Craft 　 WAH 37F",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4514447308552/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447315772": {
+      "uid": "bl4514447315772",
+      "name": "Lucky Craft WAH 33F Heroes Color",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4514447315772/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759113775": {
       "uid": "bl4582759113775",
       "name": "God Hands Gigas lavin 1.6g 2.4g Dream collaboration color",
@@ -3392,14 +3408,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447308552": {
-      "uid": "bl4514447308552",
-      "name": "Lucky Craft 　 WAH 37F",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4514447308552/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573581494835": {
       "uid": "bl4573581494835",
       "name": "rob lure　 BARBIE LONG Floating",
@@ -3501,14 +3509,6 @@
       "name": "TIEMCO x Lucky Craft WAH 33F",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4549769273073/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4514447315772": {
-      "uid": "bl4514447315772",
-      "name": "Lucky Craft WAH 33F Heroes Color",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4514447315772/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T10:21:29+03:00"
+  "last_check": "2026-12-19T10:26:32+03:00"
 }
