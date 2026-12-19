@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581517022": {
+      "uid": "bl4573581517022",
+      "name": "Roble lure Babel WZ 1.2g, Zero 0.55g",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4573581517022/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447308552": {
       "uid": "bl4514447308552",
       "name": "Lucky Craft 　 WAH 37F",
@@ -11197,14 +11205,6 @@
       "name": "[BACLASH Original Color] Rob Lure Babel A  0.4,0.7,1.1g Babel Ace",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4573581517008/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573581517022": {
-      "uid": "bl4573581517022",
-      "name": "Roble lure Babel WZ 1.2g, Zero 0.55g",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4573581517022/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T11:06:16+03:00"
+  "last_check": "2026-12-19T11:11:42+03:00"
 }
