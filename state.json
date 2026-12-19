@@ -12832,14 +12832,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570150689340": {
-      "uid": "bl4570150689340",
-      "name": "Anglers System DOHNA CG Color",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4570150689340/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573319741484": {
       "uid": "bl4573319741484",
       "name": "Anglers System DOHNA 1091 Color",
@@ -22552,6 +22544,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570150689340": {
+      "uid": "bl4570150689340",
+      "name": "Anglers System DOHNA CG Color",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4570150689340/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447294138": {
       "uid": "bl4514447294138",
       "name": "LUCKY CRAFT　WAH　40F",
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T06:11:28+03:00"
+  "last_check": "2026-12-19T06:17:04+03:00"
 }
