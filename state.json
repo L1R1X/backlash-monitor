@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759114109": {
+      "uid": "bl4582759114109",
+      "name": "God Hands Fuga 0.5g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114109/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790862171": {
       "uid": "bl4580790862171",
       "name": "Velvet Arts Daisy 0.4g",
@@ -517,14 +525,6 @@
       "name": "God Hands Fuga Tournament Edition 0.5g【2】",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4582759113607/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759114109": {
-      "uid": "bl4582759114109",
-      "name": "God Hands Fuga 0.5g Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759114109/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19672,6 +19672,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759114031": {
+      "uid": "bl4582759114031",
+      "name": "God Hands Fuga 0.8g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114031/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570150715728": {
       "uid": "bl4570150715728",
       "name": "Angler's System x Disprout Eagle Player 50 Slim GJ",
@@ -23605,14 +23613,6 @@
       "name": "ValkeIN genuine flat split ring ring",
       "price": 180,
       "link": "https://www.backlash.co.jp/e/item/4589934351175/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759114031": {
-      "uid": "bl4582759114031",
-      "name": "God Hands Fuga 0.8g Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759114031/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T09:36:25+03:00"
+  "last_check": "2026-12-19T09:42:00+03:00"
 }
