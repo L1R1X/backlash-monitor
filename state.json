@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4541014406021": {
+      "uid": "bl4541014406021",
+      "name": "Zip Baits Rigge Flat 50S Light Salt",
+      "price": 1980,
+      "link": "https://www.backlash.co.jp/e/item/4541014406021/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513964297011": {
       "uid": "bl4513964297011",
       "name": "Bassday SUGAR MINNOW　Bottom Twitcher 50ES",
@@ -11725,14 +11733,6 @@
       "name": "Mukai x Introvert, Get Hooked on Fishing - Pogo 38 HSWG",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4513907457397/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4541014406021": {
-      "uid": "bl4541014406021",
-      "name": "Zip Baits Rigge Flat 50S Light Salt",
-      "price": 1654,
-      "link": "https://www.backlash.co.jp/e/item/4541014406021/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T13:41:52+03:00"
+  "last_check": "2026-12-19T13:46:52+03:00"
 }
