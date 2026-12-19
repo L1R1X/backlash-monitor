@@ -1,5 +1,13 @@
 {
   "items": {
+    "bl4580838923741": {
+      "uid": "bl4580838923741",
+      "name": "DAYSPROUT x Sauribu Eagle Player 50 Slim / GJ",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580838923741/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393350914": {
       "uid": "bl4548393350914",
       "name": "DAYSPROUT Eagle Player 50 Slim / GJ Canta color",
@@ -21,14 +29,6 @@
       "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
       "price": 1170,
       "link": "https://www.backlash.co.jp/e/item/4548393350327/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580838923741": {
-      "uid": "bl4580838923741",
-      "name": "DAYSPROUT x Sauribu Eagle Player 50 Slim / GJ",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580838923741/",
       "shop": "BackLash",
       "stock": true
     },
@@ -253,6 +253,14 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393343176": {
+      "uid": "bl4548393343176",
+      "name": "Disprout Moot 1.2g  DAYSPROUT",
+      "price": 522,
+      "link": "https://www.backlash.co.jp/e/item/4548393343176/",
       "shop": "BackLash",
       "stock": true
     },
@@ -13253,14 +13261,6 @@
       "name": "DAYSPROUT Dish 0.6gDAYSPROUT Dish",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4548393353014/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4548393343176": {
-      "uid": "bl4548393343176",
-      "name": "Disprout Moot 1.2g  DAYSPROUT",
-      "price": 522,
-      "link": "https://www.backlash.co.jp/e/item/4548393343176/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T08:02:07+03:00"
+  "last_check": "2026-12-19T08:06:59+03:00"
 }
