@@ -256,6 +256,102 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513964297011": {
+      "uid": "bl4513964297011",
+      "name": "Bassday SUGAR MINNOW　Bottom Twitcher 50ES",
+      "price": 1755,
+      "link": "https://www.backlash.co.jp/e/item/4513964297011/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964735018": {
+      "uid": "bl4513964735018",
+      "name": "Bassday　MONONOFU　45S",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4513964735018/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964736015": {
+      "uid": "bl4513964736015",
+      "name": "Bassday　MONONOFU　50S",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4513964736015/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964752015": {
+      "uid": "bl4513964752015",
+      "name": "Bassday Monofu 64S Sinking minnow",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4513964752015/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964310017": {
+      "uid": "bl4513964310017",
+      "name": "Bassday SUGAR MINNOW　Bottom Twitcher 42ES",
+      "price": 1710,
+      "link": "https://www.backlash.co.jp/e/item/4513964310017/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964737012": {
+      "uid": "bl4513964737012",
+      "name": "Bassday　Mononofu Trout　70S",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4513964737012/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964754019": {
+      "uid": "bl4513964754019",
+      "name": "Bassday　Mononofu Great Trout Deep D70S",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4513964754019/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964314046": {
+      "uid": "bl4513964314046",
+      "name": "Bassday　Pellet Pellet　F",
+      "price": 855,
+      "link": "https://www.backlash.co.jp/e/item/4513964314046/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964315036": {
+      "uid": "bl4513964315036",
+      "name": "Bassday　Pellet Pellet　S",
+      "price": 855,
+      "link": "https://www.backlash.co.jp/e/item/4513964315036/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964316033": {
+      "uid": "bl4513964316033",
+      "name": "Bassday　Pellet Pellet　　SS",
+      "price": 855,
+      "link": "https://www.backlash.co.jp/e/item/4513964316033/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964324144": {
+      "uid": "bl4513964324144",
+      "name": "Bassday　SUGAR MINNOW　SLIM 70F　RIGID AREA EDITION",
+      "price": 1710,
+      "link": "https://www.backlash.co.jp/e/item/4513964324144/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964756013": {
+      "uid": "bl4513964756013",
+      "name": "Bassday Fly Hatch HF",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4513964756013/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581517022": {
       "uid": "bl4573581517022",
       "name": "Roble lure Babel WZ 1.2g, Zero 0.55g",
@@ -3496,14 +3592,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513964756013": {
-      "uid": "bl4513964756013",
-      "name": "Bassday Fly Hatch HF",
-      "price": 1152,
-      "link": "https://www.backlash.co.jp/e/item/4513964756013/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573608253483": {
       "uid": "bl4573608253483",
       "name": "KARTELLAS x Rob Lure: RURAN",
@@ -4397,14 +4485,6 @@
       "name": "Valkein Black Blast 1.3g Uchoten Color",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4582671355680/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671300208": {
-      "uid": "bl4582671300208",
-      "name": "ValkeIN HI BURST Uchoten color 1.3g",
-      "price": 477,
-      "link": "https://www.backlash.co.jp/e/item/4582671300208/",
       "shop": "BackLash",
       "stock": true
     },
@@ -9272,38 +9352,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513964736015": {
-      "uid": "bl4513964736015",
-      "name": "Bassday　MONONOFU　50S",
-      "price": 1450,
-      "link": "https://www.backlash.co.jp/e/item/4513964736015/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964737012": {
-      "uid": "bl4513964737012",
-      "name": "Bassday　Mononofu Trout　70S",
-      "price": 1550,
-      "link": "https://www.backlash.co.jp/e/item/4513964737012/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964754019": {
-      "uid": "bl4513964754019",
-      "name": "Bassday　Mononofu Great Trout Deep D70S",
-      "price": 1550,
-      "link": "https://www.backlash.co.jp/e/item/4513964754019/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964752015": {
-      "uid": "bl4513964752015",
-      "name": "Bassday Monofu 64S Sinking minnow",
-      "price": 1550,
-      "link": "https://www.backlash.co.jp/e/item/4513964752015/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573581515899": {
       "uid": "bl4573581515899",
       "name": "Rob Lure Barbie Long Slow Sinking",
@@ -9365,14 +9413,6 @@
       "name": "New Drawer Hunt Grande 1.0g / 1.3g – 2026 Limited Colors",
       "price": 550,
       "link": "https://www.backlash.co.jp/e/item/4570164767898/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964735018": {
-      "uid": "bl4513964735018",
-      "name": "Bassday　MONONOFU　45S",
-      "price": 1450,
-      "link": "https://www.backlash.co.jp/e/item/4513964735018/",
       "shop": "BackLash",
       "stock": true
     },
@@ -12792,22 +12832,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513964316033": {
-      "uid": "bl4513964316033",
-      "name": "Bassday　Pellet Pellet　　SS",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4513964316033/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964314046": {
-      "uid": "bl4513964314046",
-      "name": "Bassday　Pellet Pellet　F",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4513964314046/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589948265871": {
       "uid": "bl4589948265871",
       "name": "HALCYON Lapse 73S Area",
@@ -14557,14 +14581,6 @@
       "name": "Lucky Craft Wonder 45AM",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4514447038657/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964324144": {
-      "uid": "bl4513964324144",
-      "name": "Bassday　SUGAR MINNOW　SLIM 70F　RIGID AREA EDITION",
-      "price": 1450,
-      "link": "https://www.backlash.co.jp/e/item/4513964324144/",
       "shop": "BackLash",
       "stock": true
     },
@@ -16493,14 +16509,6 @@
       "name": "Lucky Craft Unfair 38 Tsubu Max Slow Sinking",
       "price": 1305,
       "link": "https://www.backlash.co.jp/e/item/4514447307586/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964315036": {
-      "uid": "bl4513964315036",
-      "name": "Bassday　Pellet Pellet　S",
-      "price": 630,
-      "link": "https://www.backlash.co.jp/e/item/4513964315036/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18800,22 +18808,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513964310017": {
-      "uid": "bl4513964310017",
-      "name": "Bassday SUGAR MINNOW　Bottom Twitcher 42ES",
-      "price": 1422,
-      "link": "https://www.backlash.co.jp/e/item/4513964310017/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964297011": {
-      "uid": "bl4513964297011",
-      "name": "Bassday SUGAR MINNOW　Bottom Twitcher 50ES",
-      "price": 1467,
-      "link": "https://www.backlash.co.jp/e/item/4513964297011/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4905789149420": {
       "uid": "bl4905789149420",
       "name": "NORIES　SOFIA",
@@ -19664,6 +19656,94 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513964181679": {
+      "uid": "bl4513964181679",
+      "name": "Bassday　SUGAR MINNOW　Drift Twitcher 85S",
+      "price": 1845,
+      "link": "https://www.backlash.co.jp/e/item/4513964181679/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964718011": {
+      "uid": "bl4513964718011",
+      "name": "Bassday　SUGAR MINNOW　Bottom Twitcher 85 ES",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4513964718011/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964747516": {
+      "uid": "bl4513964747516",
+      "name": "Bassday　SUGAR MINNOW　Bottom Twitcher 85 ES Light",
+      "price": 1935,
+      "link": "https://www.backlash.co.jp/e/item/4513964747516/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964220033": {
+      "uid": "bl4513964220033",
+      "name": "Bassday　SUGAR MINNOW　SG 60F",
+      "price": 1530,
+      "link": "https://www.backlash.co.jp/e/item/4513964220033/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964219464": {
+      "uid": "bl4513964219464",
+      "name": "Bassday　SUGAR MINNOW　SG 70F",
+      "price": 1575,
+      "link": "https://www.backlash.co.jp/e/item/4513964219464/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964722018": {
+      "uid": "bl4513964722018",
+      "name": "Bassday　PALM BALL NEXT",
+      "price": 945,
+      "link": "https://www.backlash.co.jp/e/item/4513964722018/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964723015": {
+      "uid": "bl4513964723015",
+      "name": "Bassday　PALM BALL NEXT",
+      "price": 945,
+      "link": "https://www.backlash.co.jp/e/item/4513964723015/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964243018": {
+      "uid": "bl4513964243018",
+      "name": "Bassday　Caramba",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4513964243018/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964275019": {
+      "uid": "bl4513964275019",
+      "name": "Bassday　Caramba",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4513964275019/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964019514": {
+      "uid": "bl4513964019514",
+      "name": "Bassday　Sugar Minnow Slim 120F",
+      "price": 1890,
+      "link": "https://www.backlash.co.jp/e/item/4513964019514/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513964082492": {
+      "uid": "bl4513964082492",
+      "name": "Bath day Sugar Minnow Slim 95F",
+      "price": 1800,
+      "link": "https://www.backlash.co.jp/e/item/4513964082492/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759114031": {
       "uid": "bl4582759114031",
       "name": "God Hands Fuga 0.8g Dream collaboration color",
@@ -20157,6 +20237,14 @@
       "name": "ValkeIN Ice Fake 1.1g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4562299495487/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671300208": {
+      "uid": "bl4582671300208",
+      "name": "ValkeIN HI BURST Uchoten color 1.3g",
+      "price": 477,
+      "link": "https://www.backlash.co.jp/e/item/4582671300208/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30288,14 +30376,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513964082492": {
-      "uid": "bl4513964082492",
-      "name": "Bath day Sugar Minnow Slim 95F",
-      "price": 1650,
-      "link": "https://www.backlash.co.jp/e/item/4513964082492/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl5580109210326": {
       "uid": "bl5580109210326",
       "name": "M3s Koubou　 Landing net　Karin",
@@ -30341,14 +30421,6 @@
       "name": "SSY LABEL　Provia Holo　Naked abalone",
       "price": 792,
       "link": "https://www.backlash.co.jp/e/item/4562438355344/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964019514": {
-      "uid": "bl4513964019514",
-      "name": "Bassday　Sugar Minnow Slim 120F",
-      "price": 1647,
-      "link": "https://www.backlash.co.jp/e/item/4513964019514/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30541,22 +30613,6 @@
       "name": "Halcyon System Lapse 73S Area",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4589948263471/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964275019": {
-      "uid": "bl4513964275019",
-      "name": "Bassday　Caramba",
-      "price": 945,
-      "link": "https://www.backlash.co.jp/e/item/4513964275019/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964243018": {
-      "uid": "bl4513964243018",
-      "name": "Bassday　Caramba",
-      "price": 945,
-      "link": "https://www.backlash.co.jp/e/item/4513964243018/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30800,22 +30856,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513964723015": {
-      "uid": "bl4513964723015",
-      "name": "Bassday　PALM BALL NEXT",
-      "price": 675,
-      "link": "https://www.backlash.co.jp/e/item/4513964723015/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964722018": {
-      "uid": "bl4513964722018",
-      "name": "Bassday　PALM BALL NEXT",
-      "price": 675,
-      "link": "https://www.backlash.co.jp/e/item/4513964722018/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4571420825819": {
       "uid": "bl4571420825819",
       "name": "HMKL ZAGGER 50F1 1091 color  HMKL ZAGGER",
@@ -30845,38 +30885,6 @@
       "name": "SHIMANO　CARDIFF　 dirt heat",
       "price": 1003,
       "link": "https://www.backlash.co.jp/e/item/4969363545107/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964181679": {
-      "uid": "bl4513964181679",
-      "name": "Bassday　SUGAR MINNOW　Drift Twitcher 85S",
-      "price": 1575,
-      "link": "https://www.backlash.co.jp/e/item/4513964181679/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964718011": {
-      "uid": "bl4513964718011",
-      "name": "Bassday　SUGAR MINNOW　Bottom Twitcher 85 ES",
-      "price": 1690,
-      "link": "https://www.backlash.co.jp/e/item/4513964718011/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964220033": {
-      "uid": "bl4513964220033",
-      "name": "Bassday　SUGAR MINNOW　SG 60F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4513964220033/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964219464": {
-      "uid": "bl4513964219464",
-      "name": "Bassday　SUGAR MINNOW　SG 70F",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4513964219464/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30917,14 +30925,6 @@
       "name": "Megabass Great Hunting 55 Heavy Duty (S) GREAT HUNTING 55 Heavy Duty",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4513473437175/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513964747516": {
-      "uid": "bl4513964747516",
-      "name": "Bassday　SUGAR MINNOW　Bottom Twitcher 85 ES Light",
-      "price": 1690,
-      "link": "https://www.backlash.co.jp/e/item/4513964747516/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31049,6 +31049,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-19T13:21:25+03:00"
+  "pending_notifications": [
+    {
+      "text": "📉 <b>BackLash — снижение цены (5)</b>\n\n• Bassday　MONONOFU　45S\n  ¥1,450 → ¥1,440\n  https://www.backlash.co.jp/e/item/4513964735018/\n\n• Bassday　MONONOFU　50S\n  ¥1,450 → ¥1,440\n  https://www.backlash.co.jp/e/item/4513964736015/\n\n• Bassday Monofu 64S Sinking minnow\n  ¥1,550 → ¥1,530\n  https://www.backlash.co.jp/e/item/4513964752015/\n\n• Bassday　Mononofu Trout　70S\n  ¥1,550 → ¥1,530\n  https://www.backlash.co.jp/e/item/4513964737012/\n\n• Bassday　Mononofu Great Trout Deep D70S\n  ¥1,550 → ¥1,530\n  https://www.backlash.co.jp/e/item/4513964754019/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-19T13:26:53+03:00"
 }
