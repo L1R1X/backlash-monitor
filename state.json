@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847002680": {
+      "uid": "bl4580847002680",
+      "name": "Rob Lure x KARTELLAS  RURAN",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580847002680/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570150715704": {
       "uid": "bl4570150715704",
       "name": "Angler's System × DAYSPROUT Pico Pico Eagle Player MS",
@@ -1277,14 +1285,6 @@
       "name": "【8 colors】 Valkein Liome Nano 【3】",
       "price": 1422,
       "link": "https://www.backlash.co.jp/e/item/4582671339529/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580847002680": {
-      "uid": "bl4580847002680",
-      "name": "Rob Lure x KARTELLAS  RURAN",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580847002680/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31050,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-19T05:26:34+03:00"
+  "last_check": "2026-12-19T05:32:08+03:00"
 }
