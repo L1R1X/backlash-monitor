@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847002406": {
+      "uid": "bl4580847002406",
+      "name": "[BackLash Original Color] Rob Lure Barbie Girl F Meister Color Skyscraper",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4580847002406/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570089785786": {
       "uid": "bl4570089785786",
       "name": "Office Eucalyptus B-Spark (B-Spark) Mani-Kichi-Rush Trade-exclusive colors available at 3 locations",
@@ -31057,6 +31065,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-21T13:26:37+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• [BackLash Original Color] Rob Lure Barbie Girl F Meister Color Skyscraper\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4580847002406/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-21T13:32:08+03:00"
 }
