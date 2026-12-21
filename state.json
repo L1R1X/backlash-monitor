@@ -15144,14 +15144,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589873942496": {
-      "uid": "bl4589873942496",
-      "name": "ValkeIN Gyro Hook  Ride 15 pieces",
-      "price": 430,
-      "link": "https://www.backlash.co.jp/e/item/4589873942496/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589873970529": {
       "uid": "bl4589873970529",
       "name": "ValkeIN Gyro Hook  Fluorine 15 pieces",
@@ -31058,5 +31050,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-21T08:36:22+03:00"
+  "last_check": "2026-12-21T08:42:03+03:00"
 }
