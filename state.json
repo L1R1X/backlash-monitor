@@ -920,14 +920,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4562389260087": {
-      "uid": "bl4562389260087",
-      "name": "Hero's Dopamine 1.6g",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582782655389": {
       "uid": "bl4582782655389",
       "name": "Deep Paradx TYSON 1.3g",
@@ -19784,6 +19776,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562389260087": {
+      "uid": "bl4562389260087",
+      "name": "Hero's Dopamine 1.6g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918172763": {
       "uid": "bl4525918172763",
       "name": "DUO SPEARHEAD RYUKI  60S【2】",
@@ -31058,5 +31058,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-21T09:21:49+03:00"
+  "last_check": "2026-12-21T09:26:47+03:00"
 }
