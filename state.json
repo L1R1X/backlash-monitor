@@ -256,6 +256,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4595058388010": {
+      "uid": "bl4595058388010",
+      "name": "Focus Sway (1.7g) – 20 Shades Available",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4595058388010/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447320752": {
+      "uid": "bl4514447320752",
+      "name": "Lucky Craft 　 WAH 37F",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4514447320752/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447315772": {
       "uid": "bl4514447315772",
       "name": "Lucky Craft WAH 33F Heroes Color",
@@ -413,6 +429,14 @@
       "name": "God Hands Fuga 0.5g Dream collaboration color",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4582759114109/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759114031": {
+      "uid": "bl4582759114031",
+      "name": "God Hands Fuga 0.8g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114031/",
       "shop": "BackLash",
       "stock": true
     },
@@ -6261,14 +6285,6 @@
       "name": "Rodio Craft Blind Flanker",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571385607079/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4595058388010": {
-      "uid": "bl4595058388010",
-      "name": "Focus Sway (1.7g) – 20 Shades Available",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4595058388010/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19736,14 +19752,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582759114031": {
-      "uid": "bl4582759114031",
-      "name": "God Hands Fuga 0.8g Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759114031/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570150715728": {
       "uid": "bl4570150715728",
       "name": "Angler's System x Disprout Eagle Player 50 Slim GJ",
@@ -31049,6 +31057,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-21T04:51:36+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Lucky Craft 　 WAH 37F\n  ¥1,400\n  https://www.backlash.co.jp/e/item/4514447320752/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-21T04:56:34+03:00"
 }
