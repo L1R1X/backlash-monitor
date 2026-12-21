@@ -1560,14 +1560,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573581506996": {
-      "uid": "bl4573581506996",
-      "name": "rob lure　Punch explosive fishing tune",
-      "price": 990,
-      "link": "https://www.backlash.co.jp/e/item/4573581506996/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474341040": {
       "uid": "bl4511474341040",
       "name": "SMITH Kurun Type2　1.5g",
@@ -19920,6 +19912,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581506996": {
+      "uid": "bl4573581506996",
+      "name": "rob lure　Punch explosive fishing tune",
+      "price": 990,
+      "link": "https://www.backlash.co.jp/e/item/4573581506996/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573213091463": {
       "uid": "bl4573213091463",
       "name": "sumlures Funa Minnow 77",
@@ -31114,5 +31114,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-21T17:21:28+03:00"
+  "last_check": "2026-12-21T17:26:40+03:00"
 }
