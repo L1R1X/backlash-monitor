@@ -336,14 +336,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447320752": {
-      "uid": "bl4514447320752",
-      "name": "Lucky Craft 　 WAH 37F",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4514447320752/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447315772": {
       "uid": "bl4514447315772",
       "name": "Lucky Craft WAH 33F Heroes Color",
@@ -549,14 +541,6 @@
       "name": "Timon Chibi Panicra SR Focus Color",
       "price": 1287,
       "link": "https://www.backlash.co.jp/e/item/4525807340242/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807340266": {
-      "uid": "bl4525807340266",
-      "name": "Timon Chibi Panicra SR-SS Focus Color",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807340266/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19656,6 +19640,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4514447320752": {
+      "uid": "bl4514447320752",
+      "name": "Lucky Craft 　 WAH 37F",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4514447320752/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513964181679": {
       "uid": "bl4513964181679",
       "name": "Bassday　SUGAR MINNOW　Drift Twitcher 85S",
@@ -19741,6 +19733,14 @@
       "name": "Bath day Sugar Minnow Slim 95F",
       "price": 1800,
       "link": "https://www.backlash.co.jp/e/item/4513964082492/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807340266": {
+      "uid": "bl4525807340266",
+      "name": "Timon Chibi Panicra SR-SS Focus Color",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807340266/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31058,5 +31058,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-21T09:41:48+03:00"
+  "last_check": "2026-12-21T09:46:55+03:00"
 }
