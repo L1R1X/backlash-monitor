@@ -256,6 +256,54 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573648243413": {
+      "uid": "bl4573648243413",
+      "name": "Naburaya 2WIN Double-Sided Plated Color",
+      "price": 612,
+      "link": "https://www.backlash.co.jp/e/item/4573648243413/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573119916822": {
+      "uid": "bl4573119916822",
+      "name": "Naburaya 2win 2.0g",
+      "price": 657,
+      "link": "https://www.backlash.co.jp/e/item/4573119916822/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573119928108": {
+      "uid": "bl4573119928108",
+      "name": "Nabura Two Win Heroes Color 2g",
+      "price": 730,
+      "link": "https://www.backlash.co.jp/e/item/4573119928108/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393350013": {
+      "uid": "bl4548393350013",
+      "name": "DAYSPROUT EAGLE PLAYER 55DT DAYSPROUT EAGLE PLAYER 55DT",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4548393350013/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393336192": {
+      "uid": "bl4548393336192",
+      "name": "DAYSPROUT DS Baby Vibe G2",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4548393336192/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151232645": {
+      "uid": "bl4573151232645",
+      "name": "RodioCraft Moca DR SS Rattle in",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4573151232645/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151271125": {
       "uid": "bl4573151271125",
       "name": "Rodio Craft Ussa XS Rattle Inn【2】",
@@ -2128,14 +2176,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4548393336192": {
-      "uid": "bl4548393336192",
-      "name": "DAYSPROUT DS Baby Vibe G2",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4548393336192/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393350600": {
       "uid": "bl4548393350600",
       "name": "【Sale】DAYSPROUT Eagle Player 40 Slim GJ",
@@ -2205,14 +2245,6 @@
       "name": "Deep Paradx KID 0.8g",
       "price": 546,
       "link": "https://www.backlash.co.jp/e/item/4582782651145/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573648243413": {
-      "uid": "bl4573648243413",
-      "name": "Naburaya 2WIN Double-Sided Plated Color",
-      "price": 612,
-      "link": "https://www.backlash.co.jp/e/item/4573648243413/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4181,14 +4213,6 @@
       "name": "Rodio Craft x SMITH　 Still Area T2 Rodio Color",
       "price": 1650,
       "link": "https://www.backlash.co.jp/e/item/4573151270111/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4548393350013": {
-      "uid": "bl4548393350013",
-      "name": "DAYSPROUT EAGLE PLAYER 55DT DAYSPROUT EAGLE PLAYER 55DT",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4548393350013/",
       "shop": "BackLash",
       "stock": true
     },
@@ -7240,14 +7264,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573119928108": {
-      "uid": "bl4573119928108",
-      "name": "Nabura Two Win Heroes Color 2g",
-      "price": 730,
-      "link": "https://www.backlash.co.jp/e/item/4573119928108/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151271170": {
       "uid": "bl4573151271170",
       "name": "Rodio Craft Ussa XS Non Rattle 【2】",
@@ -8509,14 +8525,6 @@
       "name": "Office eucalyptus B crush",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4570089780309/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573119916822": {
-      "uid": "bl4573119916822",
-      "name": "Naburaya 2win 2.0g",
-      "price": 657,
-      "link": "https://www.backlash.co.jp/e/item/4573119916822/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18088,14 +18096,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4548393362016": {
-      "uid": "bl4548393362016",
-      "name": "DAYSPROUT Rita DR-SS",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4548393362016/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393362306": {
       "uid": "bl4548393362306",
       "name": "DAYSPROUT Rita DR-F",
@@ -19653,6 +19653,14 @@
       "name": "Valkein BlackBlast 1.8g Backlash special color 2024",
       "price": 580,
       "link": "https://www.backlash.co.jp/e/item/4582671327779/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393362016": {
+      "uid": "bl4548393362016",
+      "name": "DAYSPROUT Rita DR-SS",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4548393362016/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31049,6 +31057,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-21T07:26:31+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• RodioCraft Moca DR SS Rattle in\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4573151232645/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-21T07:32:19+03:00"
 }
