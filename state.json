@@ -256,6 +256,54 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582671354331": {
+      "uid": "bl4582671354331",
+      "name": "[BackLash Original Color] Valkein, HI BURST, Scheila, ASTRAR —BackLash 30th Anniversary Color— BackLash Special Edition",
+      "price": 580,
+      "link": "https://www.backlash.co.jp/e/item/4582671354331/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151277363": {
+      "uid": "bl4573151277363",
+      "name": "【BACKLASH Original Color】 Lucky Craft x Rodio Craft Deep Crappie LC MAX-F Meister Color, Backlash Custom Color",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573151277363/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4544447317837": {
+      "uid": "bl4544447317837",
+      "name": "[BackLash Original Color] Lucky Craft Wow 33S Fuwa Meister Color - BackLash Special Order",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4544447317837/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573632511108": {
+      "uid": "bl4573632511108",
+      "name": "[BackLash Original Color] Rodeo Craft Mocha & Fat Mocha Jr. Meister Color",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573632511108/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573632511184": {
+      "uid": "bl4573632511184",
+      "name": "[BACKLASH Original Color] Rodio Craft Ussa S & Ussa XS Meister Color",
+      "price": 1700,
+      "link": "https://www.backlash.co.jp/e/item/4573632511184/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447319916": {
+      "uid": "bl4514447319916",
+      "name": "[BackLash Original Color] Lucky Craft Wow 33SDS Fuwa Meister Color - BackLash Special Order",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4514447319916/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580847002406": {
       "uid": "bl4580847002406",
       "name": "[BackLash Original Color] Rob Lure Barbie Girl F Meister Color Skyscraper",
@@ -9344,14 +9392,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918061869": {
-      "uid": "bl4525918061869",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447303854": {
       "uid": "bl4514447303854",
       "name": "Lucky Craft Wah 65 Long Max Slow Sinking",
@@ -10432,22 +10472,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918203993": {
-      "uid": "bl4525918203993",
-      "name": "DUO Spearhead Ryuki 45S D3 Single",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4525918203993/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918204112": {
-      "uid": "bl4525918204112",
-      "name": "Duo Spearhead Ryuki 46S D3 Single Ryuuki x D3 Custom Lures Collaboration Color",
-      "price": 1485,
-      "link": "https://www.backlash.co.jp/e/item/4525918204112/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918204174": {
       "uid": "bl4525918204174",
       "name": "DUO Spearhead Ryuki 51S D3 Single",
@@ -10469,14 +10493,6 @@
       "name": "DUO Onimasu Masakage 110F Kiriryu",
       "price": 6555,
       "link": "https://www.backlash.co.jp/e/item/4525918188047/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918225216": {
-      "uid": "bl4525918225216",
-      "name": "Duo Spearhead Ryuki 50SP Suspend [1]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918225216/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21408,6 +21424,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918061869": {
+      "uid": "bl4525918061869",
+      "name": "DUO SPEARHEAD RYUKI [1]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907447435": {
       "uid": "bl4513907447435",
       "name": "Mukai Fishing POGOCRA 30DR-F Limited Edition",
@@ -21496,6 +21520,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918203993": {
+      "uid": "bl4525918203993",
+      "name": "DUO Spearhead Ryuki 45S D3 Single",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4525918203993/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918204112": {
+      "uid": "bl4525918204112",
+      "name": "Duo Spearhead Ryuki 46S D3 Single Ryuuki x D3 Custom Lures Collaboration Color",
+      "price": 1485,
+      "link": "https://www.backlash.co.jp/e/item/4525918204112/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918204051": {
       "uid": "bl4525918204051",
       "name": "DUO Spearhead Ryuki 50S D3 Single",
@@ -21509,6 +21549,14 @@
       "name": "DUO SPEARHEAD RYUKI TAKUMI",
       "price": 1305,
       "link": "https://www.backlash.co.jp/e/item/4525918136444/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918225216": {
+      "uid": "bl4525918225216",
+      "name": "Duo Spearhead Ryuki 50SP Suspend [1]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918225216/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31065,6 +31113,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-21T13:51:43+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (6)</b>\n\n• [BackLash Original Color] Valkein, HI BURST, Scheila, ASTRAR —BackLash 30th Anniversary Color— BackLash Special Edition\n  ¥580\n  https://www.backlash.co.jp/e/item/4582671354331/\n\n• 【BACKLASH Original Color】 Lucky Craft x Rodio Craft Deep Crappie LC MAX-F Meister Color, Backlash Custom Color\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4573151277363/\n\n• [BackLash Original Color] Lucky Craft Wow 33S Fuwa Meister Color - BackLash Special Order\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4544447317837/\n\n• [BackLash Original Color] Rodeo Craft Mocha &amp; Fat Mocha Jr. Meister Color\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4573632511108/\n\n• [BACKLASH Original Color] Rodio Craft Ussa S &amp; Ussa XS Meister Color\n  ¥1,700\n  https://www.backlash.co.jp/e/item/4573632511184/\n\n• [BackLash Original Color] Lucky Craft Wow 33SDS Fuwa Meister Color - BackLash Special Order\n  ¥1,600\n  https://www.backlash.co.jp/e/item/4514447319916/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-21T13:56:42+03:00"
 }
