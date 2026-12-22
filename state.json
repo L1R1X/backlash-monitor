@@ -11520,6 +11520,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782653728": {
+      "uid": "bl4582782653728",
+      "name": "Pre-order item [15-color set] Deep Paradox Kid 0.3g",
+      "price": 8550,
+      "link": "https://www.backlash.co.jp/e/item/4582782653728/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl5580109255280": {
+      "uid": "bl5580109255280",
+      "name": "[Total 10 colors/set of 1 each]Deep Paradx KID DADY 1.2g",
+      "price": 5700,
+      "link": "https://www.backlash.co.jp/e/item/5580109255280/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513473529740": {
+      "uid": "bl4513473529740",
+      "name": "Megabass GH120",
+      "price": 1520,
+      "link": "https://www.backlash.co.jp/e/item/4513473529740/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573608253209": {
       "uid": "bl4573608253209",
       "name": "KARTELLAS Cepram 60S【2】",
@@ -13413,6 +13437,30 @@
       "name": "Lucky Craft　Poko Poko Cra-Pea【2】",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4514447222667/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573527015490": {
+      "uid": "bl4573527015490",
+      "name": "HMKL K1 Minnow 50 F1",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4573527015490/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550665894262": {
+      "uid": "bl4550665894262",
+      "name": "Mukai x New Era Cap LP950MF Navy",
+      "price": 5800,
+      "link": "https://www.backlash.co.jp/e/item/4550665894262/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4550665894767": {
+      "uid": "bl4550665894767",
+      "name": "Mukai x New Era 940AFTR Cap, Black",
+      "price": 4000,
+      "link": "https://www.backlash.co.jp/e/item/4550665894767/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19445,6 +19493,14 @@
       "name": "NORIES　SOFIA",
       "price": 405,
       "link": "https://www.backlash.co.jp/e/item/4905789142728/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807185102": {
+      "uid": "bl4525807185102",
+      "name": "Jackall Egg Nuts  Jackall EGG NUTS",
+      "price": 980,
+      "link": "https://www.backlash.co.jp/e/item/4525807185102/",
       "shop": "BackLash",
       "stock": true
     },
@@ -30752,14 +30808,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807185102": {
-      "uid": "bl4525807185102",
-      "name": "Jackall Egg Nuts  Jackall EGG NUTS",
-      "price": 980,
-      "link": "https://www.backlash.co.jp/e/item/4525807185102/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525807206555": {
       "uid": "bl4525807206555",
       "name": "【SALE】JACKALL Confy Package  Area Trout Starter Set",
@@ -31073,6 +31121,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-22T13:51:45+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (6)</b>\n\n• Pre-order item [15-color set] Deep Paradox Kid 0.3g\n  ¥8,550\n  https://www.backlash.co.jp/e/item/4582782653728/\n\n• [Total 10 colors/set of 1 each]Deep Paradx KID DADY 1.2g\n  ¥5,700\n  https://www.backlash.co.jp/e/item/5580109255280/\n\n• Megabass GH120\n  ¥1,520\n  https://www.backlash.co.jp/e/item/4513473529740/\n\n• HMKL K1 Minnow 50 F1\n  ¥1,215\n  https://www.backlash.co.jp/e/item/4573527015490/\n\n• Mukai x New Era Cap LP950MF Navy\n  ¥5,800\n  https://www.backlash.co.jp/e/item/4550665894262/\n\n• Mukai x New Era 940AFTR Cap, Black\n  ¥4,000\n  https://www.backlash.co.jp/e/item/4550665894767/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-22T13:56:49+03:00"
 }
