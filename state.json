@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580847002406": {
+      "uid": "bl4580847002406",
+      "name": "[BackLash Original Color] Rob Lure Barbie Girl F Meister Color Skyscraper",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4580847002406/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759114109": {
       "uid": "bl4582759114109",
       "name": "God Hands Fuga 0.5g Dream collaboration color",
@@ -341,14 +349,6 @@
       "name": "[BackLash Original Color] Lucky Craft Wow 33SDS Fuwa Meister Color - BackLash Special Order",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4514447319916/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580847002406": {
-      "uid": "bl4580847002406",
-      "name": "[BackLash Original Color] Rob Lure Barbie Girl F Meister Color Skyscraper",
-      "price": 1650,
-      "link": "https://www.backlash.co.jp/e/item/4580847002406/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31122,5 +31122,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-22T08:51:50+03:00"
+  "last_check": "2026-12-22T08:56:47+03:00"
 }
