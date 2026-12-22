@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759114109": {
+      "uid": "bl4582759114109",
+      "name": "God Hands Fuga 0.5g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114109/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759114031": {
       "uid": "bl4582759114031",
       "name": "God Hands Fuga 0.8g Dream collaboration color",
@@ -565,14 +573,6 @@
       "name": "Roble lure Babel WZ 1.2g, Zero 0.55g",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4573581517022/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759114109": {
-      "uid": "bl4582759114109",
-      "name": "God Hands Fuga 0.5g Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759114109/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31122,5 +31122,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-22T05:06:35+03:00"
+  "last_check": "2026-12-22T05:11:53+03:00"
 }
