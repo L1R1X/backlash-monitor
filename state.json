@@ -1072,6 +1072,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918145705": {
+      "uid": "bl4525918145705",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918160159": {
       "uid": "bl4525918160159",
       "name": "DUO SPEARHEAD RYUKI SPIN [2]",
@@ -6408,6 +6416,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918097875": {
+      "uid": "bl4525918097875",
+      "name": "DUO SPEARHEAD RYUKI [1]",
+      "price": 1215,
+      "link": "https://www.backlash.co.jp/e/item/4525918097875/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4544565232217": {
       "uid": "bl4544565232217",
       "name": "deps BUZZJET TROUT MODEL【2】",
@@ -9392,6 +9408,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918061869": {
+      "uid": "bl4525918061869",
+      "name": "DUO SPEARHEAD RYUKI [1]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4514447303854": {
       "uid": "bl4514447303854",
       "name": "Lucky Craft Wah 65 Long Max Slow Sinking",
@@ -11496,30 +11520,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582782653728": {
-      "uid": "bl4582782653728",
-      "name": "Pre-order item [15-color set] Deep Paradox Kid 0.3g",
-      "price": 8550,
-      "link": "https://www.backlash.co.jp/e/item/4582782653728/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl5580109255280": {
-      "uid": "bl5580109255280",
-      "name": "[Total 10 colors/set of 1 each]Deep Paradx KID DADY 1.2g",
-      "price": 5700,
-      "link": "https://www.backlash.co.jp/e/item/5580109255280/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4513473529740": {
-      "uid": "bl4513473529740",
-      "name": "Megabass GH120",
-      "price": 1520,
-      "link": "https://www.backlash.co.jp/e/item/4513473529740/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573608253209": {
       "uid": "bl4573608253209",
       "name": "KARTELLAS Cepram 60S【2】",
@@ -13413,30 +13413,6 @@
       "name": "Lucky Craft　Poko Poko Cra-Pea【2】",
       "price": 1260,
       "link": "https://www.backlash.co.jp/e/item/4514447222667/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573527015490": {
-      "uid": "bl4573527015490",
-      "name": "HMKL K1 Minnow 50 F1",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4573527015490/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4550665894262": {
-      "uid": "bl4550665894262",
-      "name": "Mukai x New Era Cap LP950MF Navy",
-      "price": 5800,
-      "link": "https://www.backlash.co.jp/e/item/4550665894262/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4550665894767": {
-      "uid": "bl4550665894767",
-      "name": "Mukai x New Era 940AFTR Cap, Black",
-      "price": 4000,
-      "link": "https://www.backlash.co.jp/e/item/4550665894767/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19840,14 +19816,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918145705": {
-      "uid": "bl4525918145705",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918145699": {
       "uid": "bl4525918145699",
       "name": "DUO SPEARHEAD RYUK [2]",
@@ -20477,14 +20445,6 @@
       "name": "DUO　SPEARHEAD RYUKI　110S",
       "price": 1530,
       "link": "https://www.backlash.co.jp/e/item/4525918111687/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918097875": {
-      "uid": "bl4525918097875",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1215,
-      "link": "https://www.backlash.co.jp/e/item/4525918097875/",
       "shop": "BackLash",
       "stock": true
     },
@@ -21429,14 +21389,6 @@
       "name": "[Pre-orders now being accepted] [Set of all 20 colors] Velvet Arts Forte 1.5g VELVET ARTS forte",
       "price": 10500,
       "link": "https://www.backlash.co.jp/e/item/4580790862491/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918061869": {
-      "uid": "bl4525918061869",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31122,5 +31074,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-22T13:41:59+03:00"
+  "last_check": "2026-12-22T13:47:00+03:00"
 }
