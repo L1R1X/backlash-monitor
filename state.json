@@ -12040,6 +12040,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4550133263903": {
+      "uid": "bl4550133263903",
+      "name": "Daiwa Silver Creek Minnow Diving Custom 50FS",
+      "price": 1080,
+      "link": "https://www.backlash.co.jp/e/item/4550133263903/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4550133232275": {
       "uid": "bl4550133232275",
       "name": "DAIWA Twig of trout",
@@ -13429,6 +13437,14 @@
       "name": "Mukai x New Era 940AFTR Cap, Black",
       "price": 4000,
       "link": "https://www.backlash.co.jp/e/item/4550665894767/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589789540014": {
+      "uid": "bl4589789540014",
+      "name": "rob lure　Rush hook α",
+      "price": 765,
+      "link": "https://www.backlash.co.jp/e/item/4589789540014/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22320,14 +22336,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4550133263903": {
-      "uid": "bl4550133263903",
-      "name": "Daiwa Silver Creek Minnow Diving Custom 50FS",
-      "price": 1080,
-      "link": "https://www.backlash.co.jp/e/item/4550133263903/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4550133358111": {
       "uid": "bl4550133358111",
       "name": "DAIWA Silver Creek Minnow 40S",
@@ -31113,6 +31121,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-22T13:26:40+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• rob lure　Rush hook α\n  ¥765\n  https://www.backlash.co.jp/e/item/4589789540014/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-22T13:32:05+03:00"
 }
