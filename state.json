@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759114031": {
+      "uid": "bl4582759114031",
+      "name": "God Hands Fuga 0.8g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759114031/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759113898": {
       "uid": "bl4582759113898",
       "name": "God Hands MidRabin Dream collaboration color",
@@ -565,14 +573,6 @@
       "name": "God Hands Fuga 0.5g Dream collaboration color",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4582759114109/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759114031": {
-      "uid": "bl4582759114031",
-      "name": "God Hands Fuga 0.8g Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759114031/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2749,6 +2749,14 @@
       "name": "Rodio Craft x New Drawer Noa jr 1.2g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4573151264516/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151264653": {
+      "uid": "bl4573151264653",
+      "name": "Rodio Craft x New Drawer Noa 1.5g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151264653/",
       "shop": "BackLash",
       "stock": true
     },
@@ -20080,14 +20088,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151264653": {
-      "uid": "bl4573151264653",
-      "name": "Rodio Craft x New Drawer Noa 1.5g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573151264653/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151264721": {
       "uid": "bl4573151264721",
       "name": "Rodio Craft x New Drawer Noa 1.8g",
@@ -31122,5 +31122,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-22T04:41:50+03:00"
+  "last_check": "2026-12-22T04:46:44+03:00"
 }
