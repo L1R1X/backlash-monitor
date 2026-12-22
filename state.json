@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570164769021": {
+      "uid": "bl4570164769021",
+      "name": "Ride Marvel Switchback Mini 0.8g / 1.0g",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4570164769021/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582671354331": {
       "uid": "bl4582671354331",
       "name": "[BackLash Original Color] Valkein, HI BURST, Scheila, ASTRAR —BackLash 30th Anniversary Color— BackLash Special Edition",
@@ -31113,6 +31121,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-22T03:11:48+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Ride Marvel Switchback Mini 0.8g / 1.0g\n  ¥550\n  https://www.backlash.co.jp/e/item/4570164769021/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-22T03:16:58+03:00"
 }
