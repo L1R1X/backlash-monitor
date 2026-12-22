@@ -16264,14 +16264,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573527019948": {
-      "uid": "bl4573527019948",
-      "name": "HMKL Zagger 50B1 Heavy",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4573527019948/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573581494644": {
       "uid": "bl4573581494644",
       "name": "rob lure BARBIE LONG Floating 1091 color",
@@ -24336,6 +24328,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573527019948": {
+      "uid": "bl4573527019948",
+      "name": "HMKL Zagger 50B1 Heavy",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4573527019948/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573435082348": {
       "uid": "bl4573435082348",
       "name": "PALMS Harpe Vib 0.7g",
@@ -31122,5 +31122,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-22T16:51:42+03:00"
+  "last_check": "2026-12-22T16:56:36+03:00"
 }
