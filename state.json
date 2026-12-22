@@ -256,6 +256,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759113898": {
+      "uid": "bl4582759113898",
+      "name": "God Hands MidRabin Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759113898/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582759113775": {
+      "uid": "bl4582759113775",
+      "name": "God Hands Gigas lavin 1.6g 2.4g Dream collaboration color",
+      "price": 500,
+      "link": "https://www.backlash.co.jp/e/item/4582759113775/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570164769021": {
       "uid": "bl4570164769021",
       "name": "Ride Marvel Switchback Mini 0.8g / 1.0g",
@@ -541,14 +557,6 @@
       "name": "Roble lure Babel WZ 1.2g, Zero 0.55g",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4573581517022/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759113898": {
-      "uid": "bl4582759113898",
-      "name": "God Hands MidRabin Dream collaboration color",
-      "price": 500,
-      "link": "https://www.backlash.co.jp/e/item/4582759113898/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31113,6 +31121,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-22T03:56:33+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• God Hands Gigas lavin 1.6g 2.4g Dream collaboration color\n  ¥500\n  https://www.backlash.co.jp/e/item/4582759113775/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-22T04:02:33+03:00"
 }
