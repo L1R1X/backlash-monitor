@@ -13432,14 +13432,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589789540014": {
-      "uid": "bl4589789540014",
-      "name": "rob lure　Rush hook α",
-      "price": 765,
-      "link": "https://www.backlash.co.jp/e/item/4589789540014/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447027019": {
       "uid": "bl4514447027019",
       "name": "Lucky Craft Medium Crappie",
@@ -31122,5 +31114,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-22T13:21:33+03:00"
+  "last_check": "2026-12-22T13:26:40+03:00"
 }
