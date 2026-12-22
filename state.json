@@ -1,5 +1,13 @@
 {
   "items": {
+    "bl4548393350914": {
+      "uid": "bl4548393350914",
+      "name": "DAYSPROUT Eagle Player 50 Slim / GJ Canta color",
+      "price": 1300,
+      "link": "https://www.backlash.co.jp/e/item/4548393350914/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393350327": {
       "uid": "bl4548393350327",
       "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
@@ -13,14 +21,6 @@
       "name": "DAYSPROUT x Sauribu Eagle Player 50 Slim / GJ",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4580838923741/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4548393350914": {
-      "uid": "bl4548393350914",
-      "name": "DAYSPROUT Eagle Player 50 Slim / GJ Canta color",
-      "price": 1300,
-      "link": "https://www.backlash.co.jp/e/item/4548393350914/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31122,5 +31122,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-22T12:56:24+03:00"
+  "last_check": "2026-12-22T13:02:24+03:00"
 }
