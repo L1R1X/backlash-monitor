@@ -256,6 +256,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782650223": {
+      "uid": "bl4582782650223",
+      "name": "Deep Paradox Gravity 1.35g",
+      "price": 546,
+      "link": "https://www.backlash.co.jp/e/item/4582782650223/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582782650421": {
+      "uid": "bl4582782650421",
+      "name": "Deep Paradx KID 0.6g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4582782650421/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589454445620": {
       "uid": "bl4589454445620",
       "name": "[BackLash Original Color] Khor 1.6g — BackLash Special Order",
@@ -8256,14 +8272,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582782650223": {
-      "uid": "bl4582782650223",
-      "name": "Deep Paradox Gravity 1.35g",
-      "price": 546,
-      "link": "https://www.backlash.co.jp/e/item/4582782650223/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570027036185": {
       "uid": "bl4570027036185",
       "name": "ValkeIN lure wallet WM size",
@@ -13149,14 +13157,6 @@
       "name": "SMITH Panish Area 70R",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4511474337777/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582782650421": {
-      "uid": "bl4582782650421",
-      "name": "Deep Paradx KID 0.6g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4582782650421/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31146,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-23T08:02:12+03:00"
+  "last_check": "2026-12-23T08:06:55+03:00"
 }
