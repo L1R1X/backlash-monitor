@@ -664,14 +664,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580790860412": {
-      "uid": "bl4580790860412",
-      "name": "Velvet Arts Forte 2.1g",
-      "price": 546,
-      "link": "https://www.backlash.co.jp/e/item/4580790860412/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151263519": {
       "uid": "bl4573151263519",
       "name": "Rodio Craft/Jackal Rodio Ver Chibi Panicla SR",
@@ -8120,14 +8112,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907458202": {
-      "uid": "bl4513907458202",
-      "name": "Mukai Fishing x Moriken Backstroke 55S",
-      "price": 1440,
-      "link": "https://www.backlash.co.jp/e/item/4513907458202/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4550133307829": {
       "uid": "bl4550133307829",
       "name": "DAIWA Presso Double Clutch 60SHF",
@@ -11541,14 +11525,6 @@
       "name": "Rodio Craft Jekyll L 0.4g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4573632511375/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580790861617": {
-      "uid": "bl4580790861617",
-      "name": "Velvet Arts Puppet Surface",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4580790861617/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19928,6 +19904,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580790860412": {
+      "uid": "bl4580790860412",
+      "name": "Velvet Arts Forte 2.1g",
+      "price": 546,
+      "link": "https://www.backlash.co.jp/e/item/4580790860412/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807340266": {
       "uid": "bl4525807340266",
       "name": "Timon Chibi Panicra SR-SS Focus Color",
@@ -21096,6 +21080,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907458202": {
+      "uid": "bl4513907458202",
+      "name": "Mukai Fishing x Moriken Backstroke 55S",
+      "price": 1440,
+      "link": "https://www.backlash.co.jp/e/item/4513907458202/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589873968328": {
       "uid": "bl4589873968328",
       "name": "ValkeIN HYDRAM",
@@ -22165,6 +22157,14 @@
       "name": "Waterland Deep Copper #Copper 3.7g (Made of copper)",
       "price": 500,
       "link": "https://www.backlash.co.jp/e/item/4527938061911/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4580790861617": {
+      "uid": "bl4580790861617",
+      "name": "Velvet Arts Puppet Surface",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4580790861617/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31146,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-23T12:56:26+03:00"
+  "last_check": "2026-12-23T13:02:41+03:00"
 }
