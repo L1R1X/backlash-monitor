@@ -256,6 +256,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589454445620": {
+      "uid": "bl4589454445620",
+      "name": "[BackLash Original Color] Khor 1.6g — BackLash Special Order",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4589454445620/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4589454445637": {
+      "uid": "bl4589454445637",
+      "name": "[BackLash Original Colors] Various Khor Frea Models—BackLash Special Order",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4589454445637/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393385831": {
       "uid": "bl4548393385831",
       "name": "DAYSPROUT NIKI Rita DR-F",
@@ -31129,6 +31145,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-23T05:26:20+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• [BackLash Original Color] Khor 1.6g — BackLash Special Order\n  ¥530\n  https://www.backlash.co.jp/e/item/4589454445620/\n\n• [BackLash Original Colors] Various Khor Frea Models—BackLash Special Order\n  ¥550\n  https://www.backlash.co.jp/e/item/4589454445637/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-23T05:32:19+03:00"
 }
