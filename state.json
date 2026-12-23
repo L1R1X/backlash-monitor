@@ -256,14 +256,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589454445620": {
-      "uid": "bl4589454445620",
-      "name": "[BackLash Original Color] Khor 1.6g — BackLash Special Order",
-      "price": 530,
-      "link": "https://www.backlash.co.jp/e/item/4589454445620/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4589454445637": {
       "uid": "bl4589454445637",
       "name": "[BackLash Original Colors] Various Khor Frea Models—BackLash Special Order",
@@ -19776,6 +19768,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589454445620": {
+      "uid": "bl4589454445620",
+      "name": "[BackLash Original Color] Khor 1.6g — BackLash Special Order",
+      "price": 530,
+      "link": "https://www.backlash.co.jp/e/item/4589454445620/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632516929": {
       "uid": "bl4573632516929",
       "name": "Lucky Craft X Rodio Craft　 WAH 37F2",
@@ -31146,5 +31146,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-23T21:56:21+03:00"
+  "last_check": "2026-12-23T22:02:26+03:00"
 }
