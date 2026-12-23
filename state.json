@@ -1144,14 +1144,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918145705": {
-      "uid": "bl4525918145705",
-      "name": "DUO SPEARHEAD RYUKI [2]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525918160159": {
       "uid": "bl4525918160159",
       "name": "DUO SPEARHEAD RYUKI SPIN [2]",
@@ -9429,14 +9421,6 @@
       "name": "HMKL Power Minnow 50 Area Ver.",
       "price": 1395,
       "link": "https://www.backlash.co.jp/e/item/4571675030440/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918061869": {
-      "uid": "bl4525918061869",
-      "name": "DUO SPEARHEAD RYUKI [1]",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19992,6 +19976,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918145705": {
+      "uid": "bl4525918145705",
+      "name": "DUO SPEARHEAD RYUKI [2]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918145705/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918145699": {
       "uid": "bl4525918145699",
       "name": "DUO SPEARHEAD RYUK [2]",
@@ -21573,6 +21565,14 @@
       "name": "[Pre-orders now being accepted] [Set of all 20 colors] Velvet Arts Forte 1.5g VELVET ARTS forte",
       "price": 10500,
       "link": "https://www.backlash.co.jp/e/item/4580790862491/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525918061869": {
+      "uid": "bl4525918061869",
+      "name": "DUO SPEARHEAD RYUKI [1]",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918061869/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31146,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-23T13:41:59+03:00"
+  "last_check": "2026-12-23T13:46:53+03:00"
 }
