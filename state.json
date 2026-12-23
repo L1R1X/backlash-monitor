@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4511474341040": {
+      "uid": "bl4511474341040",
+      "name": "SMITH Kurun Type2　1.5g",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4511474341040/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582782650223": {
       "uid": "bl4582782650223",
       "name": "Deep Paradox Gravity 1.35g",
@@ -1637,14 +1645,6 @@
       "name": "(18 colors) Disprout MEGA GAMEKURA DATSPROUT MEGA GAMEKURA (Floating) (Area Crank)",
       "price": 1395,
       "link": "https://www.backlash.co.jp/e/item/4548393344180/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4511474341040": {
-      "uid": "bl4511474341040",
-      "name": "SMITH Kurun Type2　1.5g",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4511474341040/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31146,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-23T08:26:36+03:00"
+  "last_check": "2026-12-23T08:32:20+03:00"
 }
