@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573648246728": {
+      "uid": "bl4573648246728",
+      "name": "Naburaya Accuracy – 2026 Limited Colors",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4573648246728/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4544565232019": {
       "uid": "bl4544565232019",
       "name": "deps BUZZJET TROUT MODEL",
@@ -14680,14 +14688,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4562199819284": {
-      "uid": "bl4562199819284",
-      "name": "Palms Spin Walk Clevis SPW-CV-2.6",
-      "price": 693,
-      "link": "https://www.backlash.co.jp/e/item/4562199819284/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4511474261713": {
       "uid": "bl4511474261713",
       "name": "Smith Bottom Knock Immers 35",
@@ -24024,6 +24024,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562199819284": {
+      "uid": "bl4562199819284",
+      "name": "Palms Spin Walk Clevis SPW-CV-2.6",
+      "price": 693,
+      "link": "https://www.backlash.co.jp/e/item/4562199819284/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393319270": {
       "uid": "bl4548393319270",
       "name": "DAYSPROUT Pico ChatteCra DR-SS DAYSPROUT Pico ChatteCra [2]",
@@ -31121,6 +31129,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-23T04:21:45+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Naburaya Accuracy – 2026 Limited Colors\n  ¥550\n  https://www.backlash.co.jp/e/item/4573648246728/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-23T04:26:42+03:00"
 }
