@@ -264,6 +264,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632516929": {
+      "uid": "bl4573632516929",
+      "name": "Lucky Craft X Rodio Craft　 WAH 37F2",
+      "price": 1600,
+      "link": "https://www.backlash.co.jp/e/item/4573632516929/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4515744178039": {
       "uid": "bl4515744178039",
       "name": "Tackle house mini cicada heavy sinking heros color",
@@ -517,6 +525,14 @@
       "name": "Focus Sway (1.7g) – 20 Shades Available",
       "price": 550,
       "link": "https://www.backlash.co.jp/e/item/4595058388010/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447320752": {
+      "uid": "bl4514447320752",
+      "name": "Lucky Craft 　 WAH 37F",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4514447320752/",
       "shop": "BackLash",
       "stock": true
     },
@@ -941,22 +957,6 @@
       "name": "God Hands Fuga Tournament Edition 0.8g【2】",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4582759113522/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759111122": {
-      "uid": "bl4582759111122",
-      "name": "God Hands Fuga Tournament Edition 1.0g",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4582759111122/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4562375006750": {
-      "uid": "bl4562375006750",
-      "name": "Peach Bison Peach 0.8g Limited Edition Kitagata Special Color 2026",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4562375006750/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19776,27 +19776,11 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573632516929": {
-      "uid": "bl4573632516929",
-      "name": "Lucky Craft X Rodio Craft　 WAH 37F2",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4573632516929/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393362016": {
       "uid": "bl4548393362016",
       "name": "DAYSPROUT Rita DR-SS",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4548393362016/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4514447320752": {
-      "uid": "bl4514447320752",
-      "name": "Lucky Craft 　 WAH 37F",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4514447320752/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31130,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-24T03:51:46+03:00"
+  "last_check": "2026-12-24T03:56:23+03:00"
 }
