@@ -960,6 +960,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759111122": {
+      "uid": "bl4582759111122",
+      "name": "God Hands Fuga Tournament Edition 1.0g",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759111122/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4562375006750": {
+      "uid": "bl4562375006750",
+      "name": "Peach Bison Peach 0.8g Limited Edition Kitagata Special Color 2026",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4562375006750/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759114659": {
       "uid": "bl4582759114659",
       "name": "God Hands Stacker Vibe Titanium 2.8g",
@@ -2581,6 +2597,22 @@
       "name": "RodioCraft NOA Heros Color 1.5g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151262116/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151262130": {
+      "uid": "bl4573151262130",
+      "name": "RodioCraft NOA B Heros Color 2.2g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151262130/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151221366": {
+      "uid": "bl4573151221366",
+      "name": "RodioCraft NOA Heros Color 1.8 g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151221366/",
       "shop": "BackLash",
       "stock": true
     },
@@ -5301,6 +5333,14 @@
       "name": "ValkeIN Shine Ride 【3】",
       "price": 1485,
       "link": "https://www.backlash.co.jp/e/item/4582671337150/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671299090": {
+      "uid": "bl4582671299090",
+      "name": "VALKEIN　Shine Ride Nano Sinking Limited Staff Color",
+      "price": 1575,
+      "link": "https://www.backlash.co.jp/e/item/4582671299090/",
       "shop": "BackLash",
       "stock": true
     },
@@ -11509,6 +11549,14 @@
       "name": "Pre-order item [15-color set] Deep Paradox Kid 0.3g",
       "price": 8550,
       "link": "https://www.backlash.co.jp/e/item/4582782653728/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl5580109253460": {
+      "uid": "bl5580109253460",
+      "name": "[Total 15 colors/set of 1 each]Deep Paradx KID 0.6g",
+      "price": 8550,
+      "link": "https://www.backlash.co.jp/e/item/5580109253460/",
       "shop": "BackLash",
       "stock": true
     },
@@ -20128,22 +20176,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151262130": {
-      "uid": "bl4573151262130",
-      "name": "RodioCraft NOA B Heros Color 2.2g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151262130/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151221366": {
-      "uid": "bl4573151221366",
-      "name": "RodioCraft NOA Heros Color 1.8 g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4573151221366/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151250779": {
       "uid": "bl4573151250779",
       "name": "Rodio Craft NOA 1.2g",
@@ -20429,14 +20461,6 @@
       "name": "ValkeIN  HYDRAM sinking wholesaler bespoke color",
       "price": 1800,
       "link": "https://www.backlash.co.jp/e/item/4589873977498/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582671299090": {
-      "uid": "bl4582671299090",
-      "name": "VALKEIN　Shine Ride Nano Sinking Limited Staff Color",
-      "price": 1575,
-      "link": "https://www.backlash.co.jp/e/item/4582671299090/",
       "shop": "BackLash",
       "stock": true
     },
@@ -22165,14 +22189,6 @@
       "name": "[Total 15 colors/set of 1 each]Deep Paradx KID 0.8g",
       "price": 8550,
       "link": "https://www.backlash.co.jp/e/item/5580109254641/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl5580109253460": {
-      "uid": "bl5580109253460",
-      "name": "[Total 15 colors/set of 1 each]Deep Paradx KID 0.6g",
-      "price": 8550,
-      "link": "https://www.backlash.co.jp/e/item/5580109253460/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31129,6 +31145,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-24T03:56:23+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• God Hands Fuga Tournament Edition 1.0g\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759111122/\n\n• Peach Bison Peach 0.8g Limited Edition Kitagata Special Color 2026\n  ¥495\n  https://www.backlash.co.jp/e/item/4562375006750/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-24T04:02:26+03:00"
 }
