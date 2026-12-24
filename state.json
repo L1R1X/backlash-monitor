@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570089781689": {
+      "uid": "bl4570089781689",
+      "name": "Office eucalyptus KOKORO 1.8g Uchoten color",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4570089781689/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570089781863": {
       "uid": "bl4570089781863",
       "name": "Office eucalyptus Trigger 1.6g Uchoten Color",
@@ -31145,6 +31153,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-24T14:06:39+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Office eucalyptus KOKORO 1.8g Uchoten color\n  ¥450\n  https://www.backlash.co.jp/e/item/4570089781689/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-24T14:12:05+03:00"
 }
