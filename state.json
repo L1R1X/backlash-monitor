@@ -256,6 +256,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570027047792": {
+      "uid": "bl4570027047792",
+      "name": "ValkeIN KUGA WW",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4570027047792/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582671318777": {
+      "uid": "bl4582671318777",
+      "name": "ValkeIN   VALCYANOM 1.8g",
+      "price": 702,
+      "link": "https://www.backlash.co.jp/e/item/4582671318777/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573581494811": {
       "uid": "bl4573581494811",
       "name": "rob lure BaBeCon Giant 2.5g HERO’S color",
@@ -941,22 +957,6 @@
       "name": "Office eucalyptus B-SPARK Uchoten color 2.5g",
       "price": 702,
       "link": "https://www.backlash.co.jp/e/item/4570089783478/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759113607": {
-      "uid": "bl4582759113607",
-      "name": "God Hands Fuga Tournament Edition 0.5g【2】",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4582759113607/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582211343481": {
-      "uid": "bl4582211343481",
-      "name": "God Hands Fuga Tournament Edition 0.5g【1】",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4582211343481/",
       "shop": "BackLash",
       "stock": true
     },
@@ -14672,14 +14672,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671318777": {
-      "uid": "bl4582671318777",
-      "name": "ValkeIN   VALCYANOM 1.8g",
-      "price": 702,
-      "link": "https://www.backlash.co.jp/e/item/4582671318777/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582671291513": {
       "uid": "bl4582671291513",
       "name": "ValkeIN VALCYANOM",
@@ -17853,14 +17845,6 @@
       "name": "ValkeIN Cougar Dimension SF",
       "price": 1485,
       "link": "https://www.backlash.co.jp/e/item/4570027039162/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570027047792": {
-      "uid": "bl4570027047792",
-      "name": "ValkeIN KUGA WW",
-      "price": 1260,
-      "link": "https://www.backlash.co.jp/e/item/4570027047792/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31130,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-24T10:56:37+03:00"
+  "last_check": "2026-12-24T11:02:23+03:00"
 }
