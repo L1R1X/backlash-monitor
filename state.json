@@ -1136,14 +1136,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573581494811": {
-      "uid": "bl4573581494811",
-      "name": "rob lure BaBeCon Giant 2.5g HERO’S color",
-      "price": 720,
-      "link": "https://www.backlash.co.jp/e/item/4573581494811/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570150719856": {
       "uid": "bl4570150719856",
       "name": "Anglers System Dohna Dream Collaboration Color 2.5g",
@@ -31146,5 +31138,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-24T10:21:58+03:00"
+  "last_check": "2026-12-24T10:26:50+03:00"
 }
