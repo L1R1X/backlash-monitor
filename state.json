@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573581494811": {
+      "uid": "bl4573581494811",
+      "name": "rob lure BaBeCon Giant 2.5g HERO’S color",
+      "price": 720,
+      "link": "https://www.backlash.co.jp/e/item/4573581494811/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582418083654": {
       "uid": "bl4582418083654",
       "name": "JACKALL TIMON　T-GROVEL",
@@ -31137,6 +31145,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-24T10:36:42+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• rob lure BaBeCon Giant 2.5g HERO’S color\n  ¥720\n  https://www.backlash.co.jp/e/item/4573581494811/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-24T10:41:40+03:00"
 }
