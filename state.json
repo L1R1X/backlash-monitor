@@ -960,6 +960,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759113522": {
+      "uid": "bl4582759113522",
+      "name": "God Hands Fuga Tournament Edition 0.8g【2】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759113522/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759111122": {
       "uid": "bl4582759111122",
       "name": "God Hands Fuga Tournament Edition 1.0g",
@@ -31137,6 +31145,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-24T04:41:31+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• God Hands Fuga Tournament Edition 0.8g【2】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759113522/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-24T04:46:54+03:00"
 }
