@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582418083654": {
+      "uid": "bl4582418083654",
+      "name": "JACKALL TIMON　T-GROVEL",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4582418083654/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4533625155689": {
       "uid": "bl4533625155689",
       "name": "[8 Colors Available] Evergreen Crush Diver FEvergreen Crush Diver F 52",
@@ -949,14 +957,6 @@
       "name": "God Hands Fuga Tournament Edition 0.4g【1】",
       "price": 540,
       "link": "https://www.backlash.co.jp/e/item/4582759114758/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582759114956": {
-      "uid": "bl4582759114956",
-      "name": "God Hands Fuga Tournament Edition 0.4g【2】",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4582759114956/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4477,14 +4477,6 @@
       "name": "Jackall Timon  Tea Gravel 1.7g [2]",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4525807190373/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582418083654": {
-      "uid": "bl4582418083654",
-      "name": "JACKALL TIMON　T-GROVEL",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4582418083654/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31138,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-24T09:51:54+03:00"
+  "last_check": "2026-12-24T09:56:55+03:00"
 }
