@@ -1,18 +1,18 @@
 {
   "items": {
-    "bl4548393350914": {
-      "uid": "bl4548393350914",
-      "name": "DAYSPROUT Eagle Player 50 Slim / GJ Canta color",
-      "price": 1300,
-      "link": "https://www.backlash.co.jp/e/item/4548393350914/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393350327": {
       "uid": "bl4548393350327",
       "name": "Disprout Eagle Player 50 Slim GJ　 [NEW Proper Color]",
       "price": 1170,
       "link": "https://www.backlash.co.jp/e/item/4548393350327/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4548393350914": {
+      "uid": "bl4548393350914",
+      "name": "DAYSPROUT Eagle Player 50 Slim / GJ Canta color",
+      "price": 1300,
+      "link": "https://www.backlash.co.jp/e/item/4548393350914/",
       "shop": "BackLash",
       "stock": true
     },
@@ -253,6 +253,54 @@
       "name": "Valkein Kuga S Backlash Custom Color (Original Color/Sinking)",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4582671306941/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807279337": {
+      "uid": "bl4525807279337",
+      "name": "Timon Panicra Dash　DDR",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807279337/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807285765": {
+      "uid": "bl4525807285765",
+      "name": "JACKALL Timon Chibi Panicura SR-SS",
+      "price": 1287,
+      "link": "https://www.backlash.co.jp/e/item/4525807285765/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807327250": {
+      "uid": "bl4525807327250",
+      "name": "TIMON Chibi Pepino MR",
+      "price": 1305,
+      "link": "https://www.backlash.co.jp/e/item/4525807327250/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4525807294798": {
+      "uid": "bl4525807294798",
+      "name": "Jackall Timon Rekuze 1.7g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4525807294798/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570164768734": {
+      "uid": "bl4570164768734",
+      "name": "New Drawer Hunt 0.9g【3】",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4570164768734/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570150695860": {
+      "uid": "bl4570150695860",
+      "name": "Anglers System Dohna Heros Color",
+      "price": 590,
+      "link": "https://www.backlash.co.jp/e/item/4570150695860/",
       "shop": "BackLash",
       "stock": true
     },
@@ -909,38 +957,6 @@
       "name": "Office eucalyptus KOKORO 1.8g Uchoten color",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4570089781689/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570089781863": {
-      "uid": "bl4570089781863",
-      "name": "Office eucalyptus Trigger 1.6g Uchoten Color",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4570089781863/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582493545825": {
-      "uid": "bl4582493545825",
-      "name": "Office Eucalyptus Trigger Micro μ 1.0g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4582493545825/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582493544149": {
-      "uid": "bl4582493544149",
-      "name": "Office eucalyptus　Strainer Large 2.3g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4582493544149/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4582493557323": {
-      "uid": "bl4582493557323",
-      "name": "Office Eucalyptus Tact 1.2g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4582493557323/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4016,14 +4032,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807279337": {
-      "uid": "bl4525807279337",
-      "name": "Timon Panicra Dash　DDR",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807279337/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525807286090": {
       "uid": "bl4525807286090",
       "name": "Timon Panicla´ SR",
@@ -4072,14 +4080,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525807285765": {
-      "uid": "bl4525807285765",
-      "name": "JACKALL Timon Chibi Panicura SR-SS",
-      "price": 1287,
-      "link": "https://www.backlash.co.jp/e/item/4525807285765/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4525807316636": {
       "uid": "bl4525807316636",
       "name": "Timon Panikura Dash DR Rattle",
@@ -4101,14 +4101,6 @@
       "name": "JACKALL TIMON Pepino DR",
       "price": 1305,
       "link": "https://www.backlash.co.jp/e/item/4525807205220/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807327250": {
-      "uid": "bl4525807327250",
-      "name": "TIMON Chibi Pepino MR",
-      "price": 1305,
-      "link": "https://www.backlash.co.jp/e/item/4525807327250/",
       "shop": "BackLash",
       "stock": true
     },
@@ -6069,14 +6061,6 @@
       "name": "Timon Rhomy 2.1g",
       "price": 468,
       "link": "https://www.backlash.co.jp/e/item/4525807265958/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525807294798": {
-      "uid": "bl4525807294798",
-      "name": "Jackall Timon Rekuze 1.7g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4525807294798/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31129,6 +31113,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-24T11:21:41+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• New Drawer Hunt 0.9g【3】\n  ¥550\n  https://www.backlash.co.jp/e/item/4570164768734/\n\n• Anglers System Dohna Heros Color\n  ¥590\n  https://www.backlash.co.jp/e/item/4570150695860/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-24T11:26:41+03:00"
 }
