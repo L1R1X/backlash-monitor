@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782655587": {
+      "uid": "bl4582782655587",
+      "name": "Deep Paradx TYSON 1.6g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4582782655587/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525807279337": {
       "uid": "bl4525807279337",
       "name": "Timon Panicra Dash　DDR",
@@ -949,14 +957,6 @@
       "name": "Office eucalyptus Trigger 1.6g",
       "price": 450,
       "link": "https://www.backlash.co.jp/e/item/4582493544774/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570089781689": {
-      "uid": "bl4570089781689",
-      "name": "Office eucalyptus KOKORO 1.8g Uchoten color",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4570089781689/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31145,6 +31145,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-24T13:56:37+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Deep Paradx TYSON 1.6g\n  ¥600\n  https://www.backlash.co.jp/e/item/4582782655587/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-24T14:02:13+03:00"
 }
