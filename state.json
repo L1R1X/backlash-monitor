@@ -256,6 +256,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4533625155603": {
+      "uid": "bl4533625155603",
+      "name": "Evergreen Crush Diver 40F",
+      "price": 1350,
+      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589454445637": {
       "uid": "bl4589454445637",
       "name": "[BackLash Original Colors] Various Khor Frea Models—BackLash Special Order",
@@ -952,14 +960,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582759113522": {
-      "uid": "bl4582759113522",
-      "name": "God Hands Fuga Tournament Edition 0.8g【2】",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4582759113522/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582759111122": {
       "uid": "bl4582759111122",
       "name": "God Hands Fuga Tournament Edition 1.0g",
@@ -1029,14 +1029,6 @@
       "name": "Rodio Craft NOA S 1091 Color",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151243498/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4533625155603": {
-      "uid": "bl4533625155603",
-      "name": "Evergreen Crush Diver 40F",
-      "price": 1350,
-      "link": "https://www.backlash.co.jp/e/item/4533625155603/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31146,5 +31138,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-24T04:36:21+03:00"
+  "last_check": "2026-12-24T04:41:31+03:00"
 }
