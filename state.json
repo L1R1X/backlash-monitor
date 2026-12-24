@@ -960,6 +960,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759113607": {
+      "uid": "bl4582759113607",
+      "name": "God Hands Fuga Tournament Edition 0.5g【2】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582759113607/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4582211343481": {
+      "uid": "bl4582211343481",
+      "name": "God Hands Fuga Tournament Edition 0.5g【1】",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4582211343481/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4582759114758": {
       "uid": "bl4582759114758",
       "name": "God Hands Fuga Tournament Edition 0.4g【1】",
@@ -1949,14 +1965,6 @@
       "name": "GATE x Lucky Craft Medium Crappie GS2 Heroes Color",
       "price": 1600,
       "link": "https://www.backlash.co.jp/e/item/4514447318469/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570150695860": {
-      "uid": "bl4570150695860",
-      "name": "Anglers System Dohna Heros Color",
-      "price": 590,
-      "link": "https://www.backlash.co.jp/e/item/4570150695860/",
       "shop": "BackLash",
       "stock": true
     },
@@ -4573,14 +4581,6 @@
       "name": "New Drawer Hunt 0.7g【3】",
       "price": 550,
       "link": "https://www.backlash.co.jp/e/item/4570164768666/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4570164768734": {
-      "uid": "bl4570164768734",
-      "name": "New Drawer Hunt 0.9g【3】",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4570164768734/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31129,6 +31129,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-24T11:06:44+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• God Hands Fuga Tournament Edition 0.5g【2】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582759113607/\n\n• God Hands Fuga Tournament Edition 0.5g【1】\n  ¥540\n  https://www.backlash.co.jp/e/item/4582211343481/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-24T11:12:07+03:00"
 }
