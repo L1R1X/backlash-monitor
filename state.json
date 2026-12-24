@@ -18984,14 +18984,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4513907417209": {
-      "uid": "bl4513907417209",
-      "name": "Mukai Fishing Bikaze 50S",
-      "price": 1080,
-      "link": "https://www.backlash.co.jp/e/item/4513907417209/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4548393358132": {
       "uid": "bl4548393358132",
       "name": "▼ [10 colors in total] Disprout Prime Bait 64F DAYSPROUT PrimeBait",
@@ -28240,6 +28232,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4513907417209": {
+      "uid": "bl4513907417209",
+      "name": "Mukai Fishing Bikaze 50S",
+      "price": 1080,
+      "link": "https://www.backlash.co.jp/e/item/4513907417209/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513907420278": {
       "uid": "bl4513907420278",
       "name": "Mukai Fishing　SnaQ　26DRSS",
@@ -31146,5 +31146,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-24T06:11:37+03:00"
+  "last_check": "2026-12-24T06:17:11+03:00"
 }
