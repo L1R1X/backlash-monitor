@@ -224,6 +224,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918228859": {
+      "uid": "bl4525918228859",
+      "name": "DUO RYUKI DART 30S",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918228859/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4570089785915": {
       "uid": "bl4570089785915",
       "name": "Office Eucalyptus BCR Aluminum 0.4g",
@@ -11784,14 +11792,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4525918228859": {
-      "uid": "bl4525918228859",
-      "name": "DUO RYUKI DART 30S",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918228859/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582782395551": {
       "uid": "bl4582782395551",
       "name": "Fishing Area Taishaku Clear Splash 1091 Color",
@@ -18040,6 +18040,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4525918172749": {
+      "uid": "bl4525918172749",
+      "name": "DUO SPEARHEAD RYUKI VIB",
+      "price": 1125,
+      "link": "https://www.backlash.co.jp/e/item/4525918172749/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589454445620": {
       "uid": "bl4589454445620",
       "name": "[BackLash Original Color] Khor 1.6g — BackLash Special Order",
@@ -20285,14 +20293,6 @@
       "name": "Duo SPEARHEAD Ryuki 50S Abalone",
       "price": 1485,
       "link": "https://www.backlash.co.jp/e/item/4525918203511/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4525918172749": {
-      "uid": "bl4525918172749",
-      "name": "DUO SPEARHEAD RYUKI VIB",
-      "price": 1125,
-      "link": "https://www.backlash.co.jp/e/item/4525918172749/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31154,5 +31154,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-25T06:41:46+03:00"
+  "last_check": "2026-12-25T06:47:12+03:00"
 }
