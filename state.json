@@ -7928,14 +7928,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4580363858341": {
-      "uid": "bl4580363858341",
-      "name": "[Pre-orders now being accepted] Lucky Craft x GATE Deep Crappie GS2 Haraori ＆ Hara Color",
-      "price": 1650,
-      "link": "https://www.backlash.co.jp/e/item/4580363858341/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151216577": {
       "uid": "bl4573151216577",
       "name": "Rodio Craft Mocha DR 2 hooks slow sinking non-rattle 1091 color",
@@ -31154,5 +31146,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-25T17:11:44+03:00"
+  "last_check": "2026-12-25T17:16:51+03:00"
 }
