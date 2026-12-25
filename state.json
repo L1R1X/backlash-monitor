@@ -224,6 +224,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632510347": {
+      "uid": "bl4573632510347",
+      "name": "Rodio Craft Fat Ussa Jr XS",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4573632510347/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918228859": {
       "uid": "bl4525918228859",
       "name": "DUO RYUKI DART 30S",
@@ -4701,14 +4709,6 @@
       "name": "Gate × Mukai Tremo Pogo GS2",
       "price": 1760,
       "link": "https://www.backlash.co.jp/e/item/4513907458486/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632510347": {
-      "uid": "bl4573632510347",
-      "name": "Rodio Craft Fat Ussa Jr XS",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573632510347/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31154,5 +31154,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-25T12:21:55+03:00"
+  "last_check": "2026-12-25T12:26:52+03:00"
 }
