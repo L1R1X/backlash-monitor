@@ -12480,6 +12480,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573213089385": {
+      "uid": "bl4573213089385",
+      "name": "Samu Lures Prop Drop Mini",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4573213089385/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4589873970284": {
       "uid": "bl4589873970284",
       "name": "ValkeIN ASTRAR 2.4g  ValkeIN ASTRAR [1]",
@@ -31145,6 +31153,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-25T04:46:39+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Samu Lures Prop Drop Mini\n  ¥1,400\n  https://www.backlash.co.jp/e/item/4573213089385/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-25T04:47:55+03:00"
 }
