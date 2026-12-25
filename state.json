@@ -376,14 +376,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4589454445637": {
-      "uid": "bl4589454445637",
-      "name": "[BackLash Original Colors] Various Khor Frea Models—BackLash Special Order",
-      "price": 550,
-      "link": "https://www.backlash.co.jp/e/item/4589454445637/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632516929": {
       "uid": "bl4573632516929",
       "name": "Lucky Craft X Rodio Craft　 WAH 37F2",
@@ -18056,6 +18048,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4589454445637": {
+      "uid": "bl4589454445637",
+      "name": "[BackLash Original Colors] Various Khor Frea Models—BackLash Special Order",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4589454445637/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4548393362016": {
       "uid": "bl4548393362016",
       "name": "DAYSPROUT Rita DR-SS",
@@ -31154,5 +31154,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-25T07:26:38+03:00"
+  "last_check": "2026-12-25T07:32:17+03:00"
 }
