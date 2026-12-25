@@ -19304,6 +19304,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580363858341": {
+      "uid": "bl4580363858341",
+      "name": "[Pre-orders now being accepted] Lucky Craft x GATE Deep Crappie GS2 Haraori ＆ Hara Color",
+      "price": 1650,
+      "link": "https://www.backlash.co.jp/e/item/4580363858341/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573648243970": {
       "uid": "bl4573648243970",
       "name": "Naburaya Venus Okinawa Prefecture Color",
@@ -31145,6 +31153,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-25T17:21:45+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• [Pre-orders now being accepted] Lucky Craft x GATE Deep Crappie GS2 Haraori ＆ Hara Color\n  ¥1,650\n  https://www.backlash.co.jp/e/item/4580363858341/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-25T17:26:52+03:00"
 }
