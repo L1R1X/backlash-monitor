@@ -232,19 +232,19 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573632515014": {
-      "uid": "bl4573632515014",
-      "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573632515014/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573632515137": {
       "uid": "bl4573632515137",
       "name": "Rodio Craft Blind Flanker 0.5g - FORODOX Color",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573632515137/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573632515014": {
+      "uid": "bl4573632515014",
+      "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573632515014/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31170,5 +31170,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T08:56:40+03:00"
+  "last_check": "2026-12-26T09:02:27+03:00"
 }
