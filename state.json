@@ -224,6 +224,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632515014": {
+      "uid": "bl4573632515014",
+      "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573632515014/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151254081": {
       "uid": "bl4573151254081",
       "name": "Rodio Craft Noah BOSS 1091 x Peach Bison",
@@ -2725,14 +2733,6 @@
       "name": "Rodio Craft NOA Jr 1091 Color",
       "price": 477,
       "link": "https://www.backlash.co.jp/e/item/4573151243474/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632515014": {
-      "uid": "bl4573632515014",
-      "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573632515014/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31154,5 +31154,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T04:26:22+03:00"
+  "last_check": "2026-12-26T04:31:55+03:00"
 }
