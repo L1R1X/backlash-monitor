@@ -224,19 +224,19 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4549769245520": {
-      "uid": "bl4549769245520",
-      "name": "Tiemco x Lucky Craft WAH 37F",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4549769245520/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4549769220305": {
       "uid": "bl4549769220305",
       "name": "Timco x Lucky Craft Deep Crappie Treble Body Single Hook Specification",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4549769220305/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549769245520": {
+      "uid": "bl4549769245520",
+      "name": "Tiemco x Lucky Craft WAH 37F",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4549769245520/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31170,5 +31170,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T11:36:43+03:00"
+  "last_check": "2026-12-26T11:42:05+03:00"
 }
