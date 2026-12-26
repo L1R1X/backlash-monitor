@@ -224,6 +224,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4549769245520": {
+      "uid": "bl4549769245520",
+      "name": "Tiemco x Lucky Craft WAH 37F",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4549769245520/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549769220305": {
+      "uid": "bl4549769220305",
+      "name": "Timco x Lucky Craft Deep Crappie Treble Body Single Hook Specification",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4549769220305/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632514895": {
       "uid": "bl4573632514895",
       "name": "Rodio Craft Noa S (1.0g / 1.4g) - FORODOX Colors",
@@ -3437,14 +3453,6 @@
       "name": "Mukai Shachihoko 28HS",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4513907457434/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4549769220305": {
-      "uid": "bl4549769220305",
-      "name": "Timco x Lucky Craft Deep Crappie Treble Body Single Hook Specification",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4549769220305/",
       "shop": "BackLash",
       "stock": true
     },
@@ -19368,14 +19376,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4549769245520": {
-      "uid": "bl4549769245520",
-      "name": "Tiemco x Lucky Craft WAH 37F",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4549769245520/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl45823671354966": {
       "uid": "bl45823671354966",
       "name": "ValkeIN Black Blast 1.3g - Taniyama Color",
@@ -31170,5 +31170,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T11:11:44+03:00"
+  "last_check": "2026-12-26T11:16:52+03:00"
 }
