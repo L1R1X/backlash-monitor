@@ -224,6 +224,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151257631": {
+      "uid": "bl4573151257631",
+      "name": "RodioCraft RC Drift Spin 37　1.3g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151257631/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151278087": {
+      "uid": "bl4573151278087",
+      "name": "RodioCraft RC Drift Spin 37　1.3g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151278087/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632515014": {
       "uid": "bl4573632515014",
       "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
@@ -31153,6 +31169,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-26T05:11:45+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• RodioCraft RC Drift Spin 37　1.3g\n  ¥600\n  https://www.backlash.co.jp/e/item/4573151257631/\n\n• RodioCraft RC Drift Spin 37　1.3g\n  ¥600\n  https://www.backlash.co.jp/e/item/4573151278087/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-26T05:17:18+03:00"
 }
