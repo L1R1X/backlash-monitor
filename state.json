@@ -224,6 +224,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632514895": {
+      "uid": "bl4573632514895",
+      "name": "Rodio Craft Noa S (1.0g / 1.4g) - FORODOX Colors",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573632514895/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573632515014": {
+      "uid": "bl4573632515014",
+      "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573632515014/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573632515137": {
+      "uid": "bl4573632515137",
+      "name": "Rodio Craft Blind Flanker 0.5g - FORODOX Color",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573632515137/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632510347": {
       "uid": "bl4573632510347",
       "name": "Rodio Craft Fat Ussa Jr XS",
@@ -261,14 +285,6 @@
       "name": "RodioCraft RC Drift Spin 37　1.3g",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573151278087/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632515014": {
-      "uid": "bl4573632515014",
-      "name": "Rodio Craft NOA 1.5g / 1.8g - FORODOX Colors",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573632515014/",
       "shop": "BackLash",
       "stock": true
     },
@@ -2768,14 +2784,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573632514895": {
-      "uid": "bl4573632514895",
-      "name": "Rodio Craft Noa S (1.0g / 1.4g) - FORODOX Colors",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573632514895/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151257433": {
       "uid": "bl4573151257433",
       "name": "Rodio Craft NOA L 0.7g",
@@ -3933,14 +3941,6 @@
       "name": "Rodio Craft Jekyll Junior",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571169084638/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632515137": {
-      "uid": "bl4573632515137",
-      "name": "Rodio Craft Blind Flanker 0.5g - FORODOX Color",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573632515137/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31170,5 +31170,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T08:36:30+03:00"
+  "last_check": "2026-12-26T08:41:43+03:00"
 }
