@@ -224,6 +224,22 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573151278780": {
+      "uid": "bl4573151278780",
+      "name": "RodioCraft RC Drift Spin 32 1.0g 【1】",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573151278780/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4570040672162": {
+      "uid": "bl4570040672162",
+      "name": "Alfred Alf Spoon / ALF Spoon 3.5g 70G Ore Gold Laser",
+      "price": 850,
+      "link": "https://www.backlash.co.jp/e/item/4570040672162/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151257631": {
       "uid": "bl4573151257631",
       "name": "RodioCraft RC Drift Spin 37　1.3g",
@@ -3528,14 +3544,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4570040672162": {
-      "uid": "bl4570040672162",
-      "name": "Alfred Alf Spoon / ALF Spoon 3.5g 70G Ore Gold Laser",
-      "price": 850,
-      "link": "https://www.backlash.co.jp/e/item/4570040672162/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4580847002383": {
       "uid": "bl4580847002383",
       "name": "Rob Lure Barbie Girl F Taniyama Color",
@@ -6573,14 +6581,6 @@
       "name": "RodioCraft RC Drift Spin 32 1.0g 【2】",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573632513874/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573151278780": {
-      "uid": "bl4573151278780",
-      "name": "RodioCraft RC Drift Spin 32 1.0g 【1】",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573151278780/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31170,5 +31170,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T05:36:39+03:00"
+  "last_check": "2026-12-26T05:42:02+03:00"
 }
