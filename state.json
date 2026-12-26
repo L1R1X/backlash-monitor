@@ -6592,14 +6592,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573632513874": {
-      "uid": "bl4573632513874",
-      "name": "RodioCraft RC Drift Spin 32 1.0g 【2】",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4573632513874/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4562299492219": {
       "uid": "bl4562299492219",
       "name": "ValkeIN HI-BURST 0.8g [1]",
@@ -18896,6 +18888,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632513874": {
+      "uid": "bl4573632513874",
+      "name": "RodioCraft RC Drift Spin 32 1.0g 【2】",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573632513874/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838924441": {
       "uid": "bl4580838924441",
       "name": "sauribu　Shaath fe　0.7g",
@@ -31162,5 +31162,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T17:11:54+03:00"
+  "last_check": "2026-12-26T17:17:01+03:00"
 }
