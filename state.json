@@ -2736,6 +2736,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632514895": {
+      "uid": "bl4573632514895",
+      "name": "Rodio Craft Noa S (1.0g / 1.4g) - FORODOX Colors",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4573632514895/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151257433": {
       "uid": "bl4573151257433",
       "name": "Rodio Craft NOA L 0.7g",
@@ -31145,6 +31153,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-26T04:52:20+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft Noa S (1.0g / 1.4g) - FORODOX Colors\n  ¥600\n  https://www.backlash.co.jp/e/item/4573632514895/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-26T04:56:37+03:00"
 }
