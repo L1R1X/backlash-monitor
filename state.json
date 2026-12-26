@@ -224,6 +224,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4573632510347": {
+      "uid": "bl4573632510347",
+      "name": "Rodio Craft Fat Ussa Jr XS",
+      "price": 1750,
+      "link": "https://www.backlash.co.jp/e/item/4573632510347/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573151278780": {
       "uid": "bl4573151278780",
       "name": "RodioCraft RC Drift Spin 32 1.0g 【1】",
@@ -269,14 +277,6 @@
       "name": "Rodio Craft Noah BOSS 1091 x Peach Bison",
       "price": 522,
       "link": "https://www.backlash.co.jp/e/item/4573151254081/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4573632510347": {
-      "uid": "bl4573632510347",
-      "name": "Rodio Craft Fat Ussa Jr XS",
-      "price": 1750,
-      "link": "https://www.backlash.co.jp/e/item/4573632510347/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31170,5 +31170,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T06:21:50+03:00"
+  "last_check": "2026-12-26T06:26:40+03:00"
 }
