@@ -224,11 +224,19 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4549769220305": {
-      "uid": "bl4549769220305",
-      "name": "Timco x Lucky Craft Deep Crappie Treble Body Single Hook Specification",
-      "price": 1500,
-      "link": "https://www.backlash.co.jp/e/item/4549769220305/",
+    "bl4514447307470": {
+      "uid": "bl4514447307470",
+      "name": "Lucky Craft Unfair 26F",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4514447307470/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447304585": {
+      "uid": "bl4514447304585",
+      "name": "Lucky Craft Unfair 35HFG2",
+      "price": 1395,
+      "link": "https://www.backlash.co.jp/e/item/4514447304585/",
       "shop": "BackLash",
       "stock": true
     },
@@ -237,6 +245,14 @@
       "name": "Tiemco x Lucky Craft WAH 37F",
       "price": 1500,
       "link": "https://www.backlash.co.jp/e/item/4549769245520/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4549769220305": {
+      "uid": "bl4549769220305",
+      "name": "Timco x Lucky Craft Deep Crappie Treble Body Single Hook Specification",
+      "price": 1500,
+      "link": "https://www.backlash.co.jp/e/item/4549769220305/",
       "shop": "BackLash",
       "stock": true
     },
@@ -15656,14 +15672,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447307470": {
-      "uid": "bl4514447307470",
-      "name": "Lucky Craft Unfair 26F",
-      "price": 1260,
-      "link": "https://www.backlash.co.jp/e/item/4514447307470/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447308378": {
       "uid": "bl4514447308378",
       "name": "Lucky Craft xGATE　Deep Crappie　GS2 1091 Color",
@@ -15677,14 +15685,6 @@
       "name": "Lucky Craft xGATE　Deep Crappie　GS2 Uchouten Color",
       "price": 1440,
       "link": "https://www.backlash.co.jp/e/item/4514447312931/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4514447304585": {
-      "uid": "bl4514447304585",
-      "name": "Lucky Craft Unfair 35HFG2",
-      "price": 1395,
-      "link": "https://www.backlash.co.jp/e/item/4514447304585/",
       "shop": "BackLash",
       "stock": true
     },
@@ -23840,14 +23840,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447313006": {
-      "uid": "bl4514447313006",
-      "name": "Lucky Craft Unfair 26F",
-      "price": 1260,
-      "link": "https://www.backlash.co.jp/e/item/4514447313006/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447286911": {
       "uid": "bl4514447286911",
       "name": "LUCKY CRAFT　WAH BELL+",
@@ -31170,5 +31162,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-26T13:06:42+03:00"
+  "last_check": "2026-12-26T13:11:58+03:00"
 }
