@@ -152,14 +152,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4537628155264": {
-      "uid": "bl4537628155264",
-      "name": "Forest MIU  1.5g / Glow",
-      "price": 540,
-      "link": "https://www.backlash.co.jp/e/item/4537628155264/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl0022677333601": {
       "uid": "bl0022677333601",
       "name": "Rapala Countdown Elite CDE35",
@@ -17872,6 +17864,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4537628155264": {
+      "uid": "bl4537628155264",
+      "name": "Forest MIU  1.5g / Glow",
+      "price": 540,
+      "link": "https://www.backlash.co.jp/e/item/4537628155264/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4562208061895": {
       "uid": "bl4562208061895",
       "name": "Kahala KJ Jig Spinner",
@@ -31170,5 +31170,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-28T00:11:53+03:00"
+  "last_check": "2026-12-28T00:16:59+03:00"
 }
