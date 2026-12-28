@@ -216,6 +216,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580838923710": {
+      "uid": "bl4580838923710",
+      "name": "Sauribu Nyoron ~ F-DR　1091",
+      "price": 1700,
+      "link": "https://www.backlash.co.jp/e/item/4580838923710/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632516936": {
       "uid": "bl4573632516936",
       "name": "RODIOCRAFT  Lesley 50HF",
@@ -31169,6 +31177,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-28T05:06:45+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Sauribu Nyoron ~ F-DR　1091\n  ¥1,700\n  https://www.backlash.co.jp/e/item/4580838923710/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-28T05:12:01+03:00"
 }
