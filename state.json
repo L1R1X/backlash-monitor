@@ -2880,14 +2880,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4573151256047": {
-      "uid": "bl4573151256047",
-      "name": "Rodio Craft　NOA S 1.4g",
-      "price": 450,
-      "link": "https://www.backlash.co.jp/e/item/4573151256047/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151256115": {
       "uid": "bl4573151256115",
       "name": "Rodio Craft　NOA S 1.5g",
@@ -31194,5 +31186,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-28T16:21:47+03:00"
+  "last_check": "2026-12-28T16:26:52+03:00"
 }
