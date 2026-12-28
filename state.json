@@ -216,6 +216,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4570089786387": {
+      "uid": "bl4570089786387",
+      "name": "Office Eucalyptus BCR Aluminum 0.4g　1091",
+      "price": 550,
+      "link": "https://www.backlash.co.jp/e/item/4570089786387/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838925424": {
       "uid": "bl4580838925424",
       "name": "Sauribu Shaath P 1091x Peach Bison #Green Chart",
@@ -31185,6 +31193,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-28T06:17:06+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Office Eucalyptus BCR Aluminum 0.4g　1091\n  ¥550\n  https://www.backlash.co.jp/e/item/4570089786387/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-28T06:21:55+03:00"
 }
