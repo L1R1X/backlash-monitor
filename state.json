@@ -1184,14 +1184,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582759110569": {
-      "uid": "bl4582759110569",
-      "name": "God Hands　 Stacker Vibe 23mm",
-      "price": 738,
-      "link": "https://www.backlash.co.jp/e/item/4582759110569/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4570089784727": {
       "uid": "bl4570089784727",
       "name": "Office Eucalyptus Minikura HF 1091 Color",
@@ -2877,6 +2869,14 @@
       "name": "Rodio Craft NOA 2.1g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4571385594324/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151241708": {
+      "uid": "bl4573151241708",
+      "name": "Rodio Craft NOA M 0.6g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4573151241708/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18208,6 +18208,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582759110569": {
+      "uid": "bl4582759110569",
+      "name": "God Hands　 Stacker Vibe 23mm",
+      "price": 738,
+      "link": "https://www.backlash.co.jp/e/item/4582759110569/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4525918246266": {
       "uid": "bl4525918246266",
       "name": "DUO　SPEARHEAD RYUKI　110S【2】",
@@ -31185,6 +31193,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-28T10:51:41+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft NOA M 0.6g\n  ¥495\n  https://www.backlash.co.jp/e/item/4573151241708/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-28T10:56:44+03:00"
 }
