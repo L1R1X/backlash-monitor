@@ -752,14 +752,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447320752": {
-      "uid": "bl4514447320752",
-      "name": "Lucky Craft 　 WAH 37F",
-      "price": 1400,
-      "link": "https://www.backlash.co.jp/e/item/4514447320752/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447315772": {
       "uid": "bl4514447315772",
       "name": "Lucky Craft WAH 33F Heroes Color",
@@ -2877,6 +2869,14 @@
       "name": "Rodio Craft NOA M 0.6g",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4573151241708/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151256047": {
+      "uid": "bl4573151256047",
+      "name": "Rodio Craft　NOA S 1.4g",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151256047/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18080,6 +18080,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4514447320752": {
+      "uid": "bl4514447320752",
+      "name": "Lucky Craft 　 WAH 37F",
+      "price": 1400,
+      "link": "https://www.backlash.co.jp/e/item/4514447320752/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4513964181679": {
       "uid": "bl4513964181679",
       "name": "Bassday　SUGAR MINNOW　Drift Twitcher 85S",
@@ -31185,6 +31193,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-28T16:26:52+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft　NOA S 1.4g\n  ¥450\n  https://www.backlash.co.jp/e/item/4573151256047/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-28T16:31:58+03:00"
 }
