@@ -216,6 +216,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580838925424": {
+      "uid": "bl4580838925424",
+      "name": "Sauribu Shaath P 1091x Peach Bison #Green Chart",
+      "price": 558,
+      "link": "https://www.backlash.co.jp/e/item/4580838925424/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580838923710": {
       "uid": "bl4580838923710",
       "name": "Sauribu Nyoron ~ F-DR　1091",
@@ -31177,6 +31185,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-28T05:26:32+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Sauribu Shaath P 1091x Peach Bison #Green Chart\n  ¥558\n  https://www.backlash.co.jp/e/item/4580838925424/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-28T05:32:13+03:00"
 }
