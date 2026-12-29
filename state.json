@@ -216,6 +216,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4562389260087": {
+      "uid": "bl4562389260087",
+      "name": "Hero's Dopamine 1.6g",
+      "price": 600,
+      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4549769296133": {
       "uid": "bl4549769296133",
       "name": "Tiemco × Lucky Craft Medium Cra-Pea",
@@ -18048,14 +18056,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4562389260087": {
-      "uid": "bl4562389260087",
-      "name": "Hero's Dopamine 1.6g",
-      "price": 600,
-      "link": "https://www.backlash.co.jp/e/item/4562389260087/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573151278780": {
       "uid": "bl4573151278780",
       "name": "RodioCraft RC Drift Spin 32 1.0g 【1】",
@@ -31202,5 +31202,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2026-12-29T05:50:54+03:00"
+  "last_check": "2026-12-29T05:52:21+03:00"
 }
