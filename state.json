@@ -19208,14 +19208,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582671350425": {
-      "uid": "bl4582671350425",
-      "name": "Freex × Valkein Shine Ride Beat BackLash Meister Color",
-      "price": 1600,
-      "link": "https://www.backlash.co.jp/e/item/4582671350425/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4514447255535": {
       "uid": "bl4514447255535",
       "name": "Lucky Craft Micro Crapie DR 2 Hooks F 1091 Color",
@@ -24957,6 +24949,14 @@
       "name": "Rodio Craft Mocha DR 2 hooks slow sinking rattle included ecstatic color",
       "price": 1550,
       "link": "https://www.backlash.co.jp/e/item/4573151240220/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4573151250953": {
+      "uid": "bl4573151250953",
+      "name": "Rodio Craft Jekyll Jr",
+      "price": 450,
+      "link": "https://www.backlash.co.jp/e/item/4573151250953/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31193,6 +31193,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-29T07:21:41+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• Rodio Craft Jekyll Jr\n  ¥450\n  https://www.backlash.co.jp/e/item/4573151250953/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-29T07:26:38+03:00"
 }
