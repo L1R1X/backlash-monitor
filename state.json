@@ -216,6 +216,30 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4571637562637": {
+      "uid": "bl4571637562637",
+      "name": "O.S.P Melo DR-F / DR-SS",
+      "price": 1364,
+      "link": "https://www.backlash.co.jp/e/item/4571637562637/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4571637562392": {
+      "uid": "bl4571637562392",
+      "name": "O.S.P Melo DR-F / DR-SS",
+      "price": 1364,
+      "link": "https://www.backlash.co.jp/e/item/4571637562392/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4513907462667": {
+      "uid": "bl4513907462667",
+      "name": "Mukai Fishing Backstroke 55HS Taniyama Color",
+      "price": 1900,
+      "link": "https://www.backlash.co.jp/e/item/4513907462667/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4573632511108": {
       "uid": "bl4573632511108",
       "name": "[BackLash Original Color] Rodeo Craft Mocha & Fat Mocha Jr. Meister Color",
@@ -2117,14 +2141,6 @@
       "name": "RodioCraft RC Drift Spin 42  2.0g【1】",
       "price": 600,
       "link": "https://www.backlash.co.jp/e/item/4573151278773/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4571637562637": {
-      "uid": "bl4571637562637",
-      "name": "O.S.P Melo DR-F / DR-SS",
-      "price": 1200,
-      "link": "https://www.backlash.co.jp/e/item/4571637562637/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31193,6 +31209,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2026-12-29T09:21:47+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (2)</b>\n\n• O.S.P Melo DR-F / DR-SS\n  ¥1,364\n  https://www.backlash.co.jp/e/item/4571637562392/\n\n• Mukai Fishing Backstroke 55HS Taniyama Color\n  ¥1,900\n  https://www.backlash.co.jp/e/item/4513907462667/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2026-12-29T09:26:57+03:00"
 }
