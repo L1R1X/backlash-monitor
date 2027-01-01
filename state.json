@@ -3840,14 +3840,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4514447298648": {
-      "uid": "bl4514447298648",
-      "name": "LUCKY CRAFT　Wah 37F",
-      "price": 1260,
-      "link": "https://www.backlash.co.jp/e/item/4514447298648/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4573581494835": {
       "uid": "bl4573581494835",
       "name": "rob lure　 BARBIE LONG Floating",
@@ -31210,5 +31202,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2027-01-01T15:11:49+03:00"
+  "last_check": "2027-01-01T15:16:48+03:00"
 }
