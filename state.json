@@ -1264,14 +1264,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4582782655588": {
-      "uid": "bl4582782655588",
-      "name": "[Set of 15, one of each color] Deep Paradox Tyson 1.6g",
-      "price": 9000,
-      "link": "https://www.backlash.co.jp/e/item/4582782655588/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4582782655389": {
       "uid": "bl4582782655389",
       "name": "Deep Paradx TYSON 1.3g",
@@ -3837,6 +3829,14 @@
       "name": "LUCKY CRAFT　Wah 37F　1091 colors",
       "price": 1350,
       "link": "https://www.backlash.co.jp/e/item/4514447301362/",
+      "shop": "BackLash",
+      "stock": true
+    },
+    "bl4514447298648": {
+      "uid": "bl4514447298648",
+      "name": "LUCKY CRAFT　Wah 37F",
+      "price": 1260,
+      "link": "https://www.backlash.co.jp/e/item/4514447298648/",
       "shop": "BackLash",
       "stock": true
     },
@@ -18232,6 +18232,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4582782655588": {
+      "uid": "bl4582782655588",
+      "name": "[Set of 15, one of each color] Deep Paradox Tyson 1.6g",
+      "price": 9000,
+      "link": "https://www.backlash.co.jp/e/item/4582782655588/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4580790861418": {
       "uid": "bl4580790861418",
       "name": "【8 colors total / 1 color set of each】Velvet Arts Golem 2.9g",
@@ -31201,6 +31209,11 @@
       "stock": true
     }
   },
-  "pending_notifications": [],
-  "last_check": "2027-01-01T15:31:55+03:00"
+  "pending_notifications": [
+    {
+      "text": "🆕 <b>BackLash — новинки TROUT (1)</b>\n\n• LUCKY CRAFT　Wah 37F\n  ¥1,260\n  https://www.backlash.co.jp/e/item/4514447298648/",
+      "delivered": []
+    }
+  ],
+  "last_check": "2027-01-01T15:36:32+03:00"
 }
