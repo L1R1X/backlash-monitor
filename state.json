@@ -216,6 +216,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4580374768332": {
+      "uid": "bl4580374768332",
+      "name": "rob lure　BABEL Z　ZERO　0.45g",
+      "price": 495,
+      "link": "https://www.backlash.co.jp/e/item/4580374768332/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4571637562392": {
       "uid": "bl4571637562392",
       "name": "O.S.P Melo DR-F / DR-SS",
@@ -2541,14 +2549,6 @@
       "name": "rob lure　BABEL GT",
       "price": 495,
       "link": "https://www.backlash.co.jp/e/item/4560295826137/",
-      "shop": "BackLash",
-      "stock": true
-    },
-    "bl4580374768332": {
-      "uid": "bl4580374768332",
-      "name": "rob lure　BABEL Z　ZERO　0.45g",
-      "price": 495,
-      "link": "https://www.backlash.co.jp/e/item/4580374768332/",
       "shop": "BackLash",
       "stock": true
     },
@@ -31210,5 +31210,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2027-01-02T06:02:02+03:00"
+  "last_check": "2027-01-02T06:06:49+03:00"
 }
