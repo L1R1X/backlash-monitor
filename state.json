@@ -6712,14 +6712,6 @@
       "shop": "BackLash",
       "stock": true
     },
-    "bl4527938074966": {
-      "uid": "bl4527938074966",
-      "name": "WaterLand Alumin LTD Colors 3.4g",
-      "price": 700,
-      "link": "https://www.backlash.co.jp/e/item/4527938074966/",
-      "shop": "BackLash",
-      "stock": true
-    },
     "bl4562389247415": {
       "uid": "bl4562389247415",
       "name": "HEROS KESAMARU HERO’S color Sinking",
@@ -18992,6 +18984,14 @@
       "shop": "BackLash",
       "stock": true
     },
+    "bl4527938074966": {
+      "uid": "bl4527938074966",
+      "name": "WaterLand Alumin LTD Colors 3.4g",
+      "price": 700,
+      "link": "https://www.backlash.co.jp/e/item/4527938074966/",
+      "shop": "BackLash",
+      "stock": true
+    },
     "bl4527938074904": {
       "uid": "bl4527938074904",
       "name": "WaterLand Alumin LTD Colors 2.5g",
@@ -31210,5 +31210,5 @@
     }
   },
   "pending_notifications": [],
-  "last_check": "2027-01-02T07:16:24+03:00"
+  "last_check": "2027-01-02T07:22:07+03:00"
 }
